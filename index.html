@@ -413,7 +413,24 @@ function renderFeed(cat){
   </article>`;
  }).join('');
 }
+}
 
+   renderFeed(cat);
+  });
+
+ }catch(error){
+  console.error('Erreur LE RADAR :',error);
+
+  categories.forEach(cat=>{
+   const updated=document.getElementById(cat+'-updated');
+   const feed=document.getElementById(cat+'-feed');
+
+   if(updated)updated.textContent='Erreur de chargement';
+   if(feed)feed.innerHTML=
+    '<div class="empty">Impossible de charger les articles. Réessaie dans un instant.</div>';
+  });
+ }
+}
 </script>
 
 <script>
