@@ -320,9 +320,26 @@ footer{max-width:980px;margin:auto;padding:18px;color:var(--muted);font-size:12p
 <footer>Les articles et extraits proviennent de flux RSS publics. Ouvre chaque article pour lire la source originale. Les extraits ne remplacent pas une analyse complète. Cette veille ne constitue pas un conseil financier.</footer>
 
 <script>
+
 let allArticles=[];
-let filters={tech:'all',finance:'all',politique:'all',feminisme:'all'};
-const categories=['tech','finance','politique','feminisme'];
+
+let filters={
+ tech:'all',
+ finance:'all',
+ politique:'all',
+ feminisme:'all',
+ faits_divers:'all',
+ justice:'all'
+};
+
+const categories=[
+ 'tech',
+ 'finance',
+ 'politique',
+ 'feminisme',
+ 'faits_divers',
+ 'justice'
+];
 
 document.querySelectorAll('.tab').forEach(b=>{
  b.addEventListener('click',()=>{
@@ -335,29 +352,56 @@ document.querySelectorAll('.tab').forEach(b=>{
 function esc(s){
  return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
+
 function age(d){
  if(!d)return '';
  const dt=new Date(d);
  return isNaN(dt)?'':dt.toLocaleString('fr-FR',{dateStyle:'medium',timeStyle:'short'});
 }
-function matches(text,pattern){return pattern.test(text||'')}
+
+function matches(text,pattern){
+ return pattern.test(text||'');
+}
 
 function renderFeed(cat){
  let list=allArticles.filter(a=>a.category===cat);
  const f=filters[cat];
 
- if(f==='ai')list=list.filter(a=>matches(a.title+' '+a.summary,/intelligence artificielle|openai|anthropic|mistral|ia\b|llm|gpt|claude|gemini/i));
- if(f==='cloud')list=list.filter(a=>matches(a.title+' '+a.summary,/cloud|data|cyber|microsoft|aws|google/i));
- if(f==='companies')list=list.filter(a=>matches(a.title+' '+a.summary,/engie|totalenergies|veolia|edf|amundi|société générale|societe generale|bnp|crédit agricole/i));
- if(f==='economy')list=list.filter(a=>!matches(a.title+' '+a.summary,/engie|totalenergies|veolia|edf|amundi|société générale|societe generale|bnp|crédit agricole/i));
- if(f==='france')list=list.filter(a=>matches(a.title+' '+a.summary+' '+a.source,/france|français|française|paris|assemblée nationale|sénat|gouvernement/i));
- if(f==='international')list=list.filter(a=>!matches(a.title+' '+a.summary+' '+a.source,/france|français|française|paris|assemblée nationale|sénat|gouvernement français/i));
+ const content=a=>(a.title||'')+' '+(a.summary||'')+' '+(a.source||'');
+
+ if(f==='ai')list=list.filter(a=>matches(content(a),/intelligence artificielle|openai|anthropic|mistral|ia\b|llm|gpt|claude|gemini/i));
+
+ if(f==='cloud')list=list.filter(a=>matches(content(a),/cloud|data|cyber|microsoft|aws|google/i));
+
+ if(f==='companies')list=list.filter(a=>matches(content(a),/engie|totalenergies|veolia|edf|amundi|société générale|societe generale|bnp|crédit agricole/i));
+
+ if(f==='economy')list=list.filter(a=>!matches(content(a),/engie|totalenergies|veolia|edf|amundi|société générale|societe generale|bnp|crédit agricole/i));
+
+ if(f==='france')list=list.filter(a=>matches(content(a),/france|français|française|paris|assemblée nationale|sénat|gouvernement/i));
+
+ if(f==='international')list=list.filter(a=>!matches(content(a),/france|français|française|paris|assemblée nationale|sénat|gouvernement français/i));
+
+ // FAITS DIVERS
+ if(f==='enquetes')list=list.filter(a=>matches(content(a),/enquête|enquete|investigation|police|gendarmerie|disparition|recherche|suspect/i));
+
+ if(f==='accidents')list=list.filter(a=>matches(content(a),/accident|incendie|explosion|effondrement|catastrophe|collision|crash/i));
+
+ if(f==='criminalite')list=list.filter(a=>matches(content(a),/meurtre|homicide|criminel|crime|viol|agression|procès|condamnation|assassinat/i));
+
+ // JUSTICE & LOIS FRANÇAISES
+ if(f==='lois')list=list.filter(a=>matches(content(a),/loi|décret|decret|projet de loi|promulgation|journal officiel|réglementation|reglementation|entrée en vigueur|adopté|adopte|parlement/i));
+
+ if(f==='49.3')list=list.filter(a=>matches(content(a),/49\s*[.,]?\s*3|motion de censure|censure/i));
+
+ if(f==='justice')list=list.filter(a=>matches(content(a),/tribunal|cour de cassation|conseil constitutionnel|conseil d'état|conseil d.etat|jurisprudence|jugement|décision de justice|decision de justice|procès|magistrat/i));
 
  const el=document.getElementById(cat+'-feed');
+
  if(!list.length){
   el.innerHTML='<div class="empty">Aucun article ne correspond à ce filtre. Essaie « Tout ».</div>';
   return;
  }
+
  el.innerHTML=list.map(a=>{
   const summary=a.summary||'Ouvre la source pour consulter les détails.';
   return `<article class="article">
@@ -370,27 +414,6 @@ function renderFeed(cat){
  }).join('');
 }
 
-async function loadFeed(){
- try{
-  const r=await fetch('./data/veille.json?ts='+Date.now(),{cache:'no-store'});
-  if(!r.ok)throw Error('Flux indisponible');
-  const j=await r.json();
-  allArticles=Array.isArray(j.articles)?j.articles:[];
-  categories.forEach(c=>{
-   document.getElementById(c+'-updated').textContent='Dernière collecte : '+(age(j.generated_at)||'date inconnue');
-   renderFeed(c);
-  });
- }catch(e){
-  categories.forEach(c=>{
-   document.getElementById(c+'-updated').textContent='Collecte momentanément indisponible';
-   document.getElementById(c+'-feed').innerHTML='<div class="empty">Impossible de charger la veille. Vérifie que le fichier data/veille.json est publié.</div>';
-  });
- }
-}
-function setFilter(cat,f){
- filters[cat]=f;
- renderFeed(cat);
-}
 </script>
 
 <script>
