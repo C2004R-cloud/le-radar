@@ -419,8 +419,11 @@ function setFilter(cat, filter){
  filters[cat]=filter;
  renderFeed(cat);
 }
+}
+</script>
 
-async function loadFeed(){
+<script>
+async function loadFeed(d){
  try{
   const response=await fetch('./data/veille.json?ts='+Date.now(),{
    cache:'no-store'
