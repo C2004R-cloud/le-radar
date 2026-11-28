@@ -1,9 +1,864 @@
 {
-  "generated_at": "2026-11-28T06:59:08.829250+00:00",
+  "generated_at": "2026-11-28T17:38:36.617809+00:00",
   "articles": [
     {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Jurisprudence Czabaj : peut-on encore contester un permis de construire ou un refus après un an ? - Reda KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXF0SEtENDQyLVRtNERRM3BPQ2V0clRhNnQwWlkzVG50cmkzb2huV1I5cHNWWGVUNnJnSXJIZlN4R0FlYzNkdjZDNVA3SHF0b252LVVLR2U1eEY5QVU4NTdGNWtWVFlCNmFpajd4MkpEVklTSTNKMTljTW5xNkFmR05RZnVlMjZEYmNiM2U4NWQ4U0NwNDEyWVpjY2F6NjFpZ2hpaA?oc=5",
+      "published": "2026-11-28T17:27:00+00:00",
+      "source": "Reda KOHEN",
+      "summary": "Jurisprudence Czabaj : peut-on encore contester un permis de construire ou un refus après un an ? Reda KOHEN"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "\"Le transport aérien régional, c’est un peu le Far West\" : une seule compagnie aérienne desservira Gaspé et les Îles-de-la-Madeleine cet hiver - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOM3VkMXktYXdKQVFEU1RBcklZd2s5RTZReTNGOE9udHZzbTJxWENrd19Ud2ZkTkR3UmozWGgxUzRJaUszdXpWRFZ6cmtRRGFFMGFaQUJGbUV3cjZyd2dIX0ZXT2RWWGNRQ0tNMmR0Yk81RTl4OWNJRnE2TWZmdl9PVVBlcFpGeFMzWGFZOTNMRjdhTWNuWDR4Y05SSGVHaVNUd2pUNWE1ckkzbjkycDVQMUhMSmFMSm40RmFPSG9zVGVlQUZyUy1panR3TUlRN3NrcGgwQVZhaENnQzdsVjlMUjVSM202WGZ0X042VkNpcWdPRVFjdzg2ZWFOdnJ4VngxSGhldm1TOGZYcEJuc2dFX2lCdGtsZWQtQWVOUHNjRHpiWFJWV3c?oc=5",
+      "published": "2026-11-28T17:21:17+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "\"Le transport aérien régional, c’est un peu le Far West\" : une seule compagnie aérienne desservira Gaspé et les Îles-de-la-Madeleine cet hiver Outre-mer La 1ère"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Manifestations contre les violences faites aux femmes : 12 500 personnes ont défilé à Paris, selon la préfecture de police - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnlkS3o1NmFmM1J5bnZmX2FpMk1PdmF4MklRN2RyQ0l1MWxSVHlRaDhBR0VxSWhwanpiOE9EMWZ0S0hGa1dhY1c3SGZnYS1Pb193U3JQNDhXT1dSWDdEWm9vdzZHSG9Yb3VfT3hjaDlOdWhqaXp2TXBiQ1pmSk14X3FrR0J1UUpGbEpoT1Jobjg4b2FEc3EtbUphZC1OLWdEZmoxM0oyR0FIX0VzVlFlVm1WbGVHNFZMeWpFZldqUi1DSUhRcjE0Vno2Sm1hVUJpUFdySDFrRU5iNkx3czY3ZVZwNWtia1A4eEV3bUZzNFQ3cS1lZDFoY2lPYnppRUZOeWNLVTk4RVcza1hpRnhienFFM2lPcXh6cHZnbHJqYkEtaDMzMjRFempzT0Nza0E?oc=5",
+      "published": "2026-11-28T17:00:55+00:00",
+      "source": "Ouest-France",
+      "summary": "Manifestations contre les violences faites aux femmes : 12 500 personnes ont défilé à Paris, selon la préfecture de police Ouest-France"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "« Protéger les victimes nécessite des moyens » : à Cholet, une mobilisation contre les violences faites aux femmes - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQNTlJYlFWUDJac2xhRmt4V05TaXZiTWg1LTlRWC1xTk5NM19TU3VPZ3hxNzJMZU5EX3QtWlhWdDh2TVM3emIyUHQxci1GWm82T21jZWRyZlRWWTFWbjlhZkUyODlKYnd4VTFpMnFONDdNX2FvZXh4SEFVRzhfOWFnbmUwdk9uZlUyV2o3UGNRSW1PTVhRU2Y0Q3NlV01qZ3VaRUFZeWtNXzJHSWY2UFlNdXRJRmpYa0Yyc3NYSTRKYUNjbEk5ak5fRWdqcmtsTHo1LW0zck9nRVFjTFVOUnhodlRwY2xvMktSUENxVG1fYWFNeWJiTVFtWU4yUG1yUnQ3VWtFc1JfR0Z0SGdVSldSOVlNX2ppc2k1VEs4ZHFLZ2U1SENra19wQlNVS2tidw?oc=5",
+      "published": "2026-11-28T16:46:07+00:00",
+      "source": "Ouest-France",
+      "summary": "« Protéger les victimes nécessite des moyens » : à Cholet, une mobilisation contre les violences faites aux femmes Ouest-France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Une information judiciaire ouverte pour assassinat après la mort d'un homme de 28 ans à Saint-Vivien-de-Médoc, en Gironde, un suspect interpellé - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPdDR4TmdnclFvWDZHTnVsYXZjVG0xX041c3ZTUmctcW5RUWJjM0Uxa3N2OGlxb011elhvUTRiWVA5WWJnNlZyS3otTXJaWjNlR2pzRHhkTzd4OFQ4cXA0ZlZScXdFUlR5bGE4SHExRWYwVWsySHVYazRRUnZVenFBVWFnbHltdUdsSzBOUXh5MFJSUGkwVjdQdmh3cVRnRy1GYV9zdGEydjJjUGtRcE9pNGhvajN2cXFjem1qangxZ0dPVHA1VWlnSHZUMGdvc01sVDgxdVRZaDBZMkhxeHVpOTk1WTViTWFRc2dpRTZaQk0xdU81NVE0OWRzZkZ4MEpBeG5UVkVtOW84bFFVeXkyMHIzU2VCY0VnejFkcjQwVQ?oc=5",
+      "published": "2026-11-28T16:41:04+00:00",
+      "source": "franceinfo",
+      "summary": "Une information judiciaire ouverte pour assassinat après la mort d'un homme de 28 ans à Saint-Vivien-de-Médoc, en Gironde, un suspect interpellé franceinfo"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Intelligence artificielle: OpenAI contre-attaque en justice face à Apple - RFI",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLTBEeHRPN3czNnktbVV1R1dYeTRvV2lUVV9LUDctNGVVZmZRUjV6RmltTUFBbHZhc0JTMUZHTE9XSjRhNThDQUF1WjYzSjNkYTBrNy1ZVHFBWFNIYUljdUt4dGZCREVHRkhhQ1JQbXUtV29laVNVTGV6YWhETmlWX2xxelc1M3VtN0ZWcUZwSkRmeHRYaEwwbmhxM0V0dDEzMTU3NGhxa2Q0UmUzZzBlaHJaNTYzVjhtQ3JLVHJ6bw?oc=5",
+      "published": "2026-11-28T16:36:32+00:00",
+      "source": "RFI",
+      "summary": "Intelligence artificielle: OpenAI contre-attaque en justice face à Apple RFI"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Une vingtaine de jeunes ukrainiens accueillis à Saint-Étienne, « loin du quotidien marqué par la guerre » - Le Progrès",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLTI0RFM3dXh6SVc1cnpfXzVEQXVZMXdhMmlrU1pocmJvRk1seEdSM3haUGxWWHNsT0lhWE9tc1ZjUUx5SHMtSWV4bTh1MzdMckhwWVZGNlJKTGJqNFMzdWR1YkVZZExZM1BHUHRMLVc5VVllOC1ULUo5N2pNZGdlS3M5NUJqeGRLTjhDUFQ3N0JDYmVnckFfeFJzU21DbWpzZjhvbHpTVjdURzZsQ3NhODdudDhKQjc2OTVWS2JPdFJ5eGZqQlpVcElQMnVWOWZWOVh3ZWRJcV9hTWZNbXJDU2FIUDRGX3BQcnE1ZlNlcUU?oc=5",
+      "published": "2026-11-28T16:30:08+00:00",
+      "source": "Le Progrès",
+      "summary": "Une vingtaine de jeunes ukrainiens accueillis à Saint-Étienne, « loin du quotidien marqué par la guerre » Le Progrès"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Trafic de drogue en Tarn-et-Garonne : huit prévenus, sept avocats et près de neuf heures d'audience... récit d'une comparution marathon - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWENycGprdmJyLXc1NnpXQm05azk5N1BtNW9QdnZZTElGRU9ENDRFT0xrVkhRUk5iTTVFVzJVUjBmcXJTWWtLclMwbWZIaGpTMjdtbVRkM1BLYkFpVmVLaUpuNkRNVDZ1V2ttU0ZzeU9wRlFVYk9xbmJ2dXhGVnBlb0xHLVdtOWlXeGh0TFdJLXdybGVoNHN3ZktUazhucW1UME5lbUEwZi1qN2hqQkRLWUVkSUpXN3dZLWlUbFNSMEgzRDVGeElzRDVFc0dFVGxvOHJ0SE5Damc3U2YyQ3hpUXpXWjVmUnlFR1FjT1BPbW1SbmNOak1CNU1iaXVDRnVHRkpfQWdWOA?oc=5",
+      "published": "2026-11-28T16:01:00+00:00",
+      "source": "ladepeche.fr",
+      "summary": "Trafic de drogue en Tarn-et-Garonne : huit prévenus, sept avocats et près de neuf heures d'audience... récit d'une comparution marathon ladepeche.fr"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Finlande : Le chantier du data center de Google suspendu après l’abattage illégal de 400.000 arbres - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcWxHOVllQnpQc0h1RkFMckl3TGpaWXlTNFpiaFg2S2VlNllYY21JcXNGdXVGd1FwSzlaRllwM0M3Vk13YWdhMnFVb1hPT1dvUE5TMkhEU1FBRVdSVEhsZzZfZlpTSEN2ZmY2dmMySEdkeTEwR3FnX3FFOFcySWlFMXBQYw?oc=5",
+      "published": "2026-11-28T15:50:05+00:00",
+      "source": "Yahoo Actualités",
+      "summary": "Finlande : Le chantier du data center de Google suspendu après l’abattage illégal de 400.000 arbres Yahoo Actualités"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "« On demande des moyens à la hauteur des besoins » : au Mans, près de 400 personnes marchent contre les violences faites aux femmes - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQRlZOWmk1TGZlaGE3MU9WYnY2YXhsVGhNU2FyVHlxZWlJbWp1QlpXaVVBRnR1S2wyZVZ3SnRkWDlvR2RVYVhudzNjNl82Xy1zRDlVY3ZiZTU3RnVhRENYb1l1TjFfdnlKRHFwY0JXeGxrYjhtemdnblFPcGI2OHgwWGpiY3dDdUdkb096VE9JYURHMW4tT0xWSHpkM1VrU0N6ZTlvMUI4eXl3Yk1ScUtxOXEzcmZ3cDBtV253OGgxakxjU3E3enFGYXNSZWZ4TmY0REcwLTNtRU8ySEhSa0VRZmZsNTI1SjZadC0tSWZROGZvd2N6Vk04WW15RC1wYVN3OWJQQ1AxcEZhNEhvbzJKdkFJNmdvXzR5LU5TM1pBeDMySS1CV2szclRSY0JEOWhvd2xKbUdWVWJvRUx1RFlwMF9LRlo2SkpQ?oc=5",
+      "published": "2026-11-28T15:46:05+00:00",
+      "source": "Ouest-France",
+      "summary": "« On demande des moyens à la hauteur des besoins » : au Mans, près de 400 personnes marchent contre les violences faites aux femmes Ouest-France"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Un premier titre de séjour pourrait coûter 700 euros l'an prochain - Mediaterranee.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUFIdE9UVjBlSkxVZWxqa3RHMVJEZDJfa3RFaFJyVWcwZmJaLUktYjNjSFlJbGJnelZwR1ZmdFk5TXNBZjcwVFFiUEdUb1J3S2MzbThjOTRKUTh0dWgzcUFDN0lfWl9RN29hUzRldWdYNU1BYThBSFhwaEM2ZW5mUFpGS2d1X29Hb2NEa042MVVnWTlGOGppRTVKb2RPM1JkRWNRSnluRTdEYXlI?oc=5",
+      "published": "2026-11-28T15:42:31+00:00",
+      "source": "Mediaterranee.com",
+      "summary": "Un premier titre de séjour pourrait coûter 700 euros l'an prochain Mediaterranee.com"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Régional 1 : Le RC Saint-Joseph prend seul les commandes du championnat - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV040NkpQUjJNVWJlV0xTLUc0aGpxYndld002ZWVEVjUtU0pHdUotLXgyTDdlUW9mcTJGblFsc0M3VEVMd3BFQXFjLUJUekxyU1hsSEZPdVBYQjlWbmotYzk0cHRfVURub2hscW1JU3hUaEdBVi1EX3hTV1dUZFdoWDE2YzlNQ1dvejBfSnQ0UzdQRTFHRkhTc2dnVXRTM3g0THdJcElTT0V1dHJ3VG02VDdGYk8xcEw3RXJNdmFFWQ?oc=5",
+      "published": "2026-11-28T15:40:02+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "Régional 1 : Le RC Saint-Joseph prend seul les commandes du championnat Outre-mer La 1ère"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Manifestations partout en France contre les violences faites aux femmes - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRTlKdWVJT0g0TWZlVzVBTVdZcTFYdC11Ymp1bzAtbnk1Rnl5ZHJiOXNEbGlneXFBcjZPQXNva2JPRDJYR0tRdTlLSmVEd2FubVRabVB5aTBCZS1LOXNhZTNGdkZ0bHFRa216MG1iTGJnSnFRbUlEbk9odzBIckVFZ2xMOWdqUVZqLVdSemhaMWIyNERJU1VKWUxTdVg4SGtuc0psZlBsRG1vT2p4TTNwbjVnckoxWkVHbnIxc1JEckx5UHpUS2c?oc=5",
+      "published": "2026-11-28T15:26:31+00:00",
+      "source": "Orange Actualités",
+      "summary": "Manifestations partout en France contre les violences faites aux femmes Orange Actualités"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "VIDÉO. « En souvenir » : pourquoi des dizaines de paires de chaussures ont été disposées dans le centre de Cholet - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZFpPTjMxSVFMak52OGtqY1VLUXFGR2VUcHkzb3B0RjNMa2RoVVVwd01rOXZFRHlvLWV6V1ZGZ1RER2toV3NyUlptQ3ViVkhBby1aVTFncGUzckdaNWxqNlJfMDdZS1RjQWZ1RGFkUTh1STV3Z0l6UW1VWmVvQTEwSlU4SXotS2JoZXNBdk5YdWc4Q1dTX0J1VEwyazRsSFhMS0VXMEhsRVlDdXFFSUVxUnl3RTlJamxJMXFVUG5TTG9NODdleDMwZ0Jxb2hLeFN0TzRFNThXV3VWRW9CYVEzaU5kaEZZdUZhM1lmaDg5Mno5UjdGSTM5a3BnWGY1Y1hXZ3lLb0IzWVFVQkF6YzdnMTdzX1RORTZFNlRQeldUbnc?oc=5",
+      "published": "2026-11-28T15:25:38+00:00",
+      "source": "Ouest-France",
+      "summary": "VIDÉO. « En souvenir » : pourquoi des dizaines de paires de chaussures ont été disposées dans le centre de Cholet Ouest-France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Un coureur de 68 ans fait une chute mortelle sur le Mafate Trail Tour - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDJIV0piMi1uTWxCWU9tc2FRR0c0YldBek1oSEx1UTlJNzdaTU5HSTRVeTZINzQteVpiX1gzRDhrOHRTZkpvTTVWMldmeGFTNnVsZm9uU3B1QzFPb25aYWN4WWtVdjBlSGNzUHFvcWNTQ2VjWF9HRFpIUHJodGZ4S09Sc0lvdmVONWtvVEhKd3d3VHdvbExyYVVHTkdjcldaZ2NsWVBsTmxENnhjQVhzQUZFMGFYdU5HaXBJ?oc=5",
+      "published": "2026-11-28T15:18:49+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "Un coureur de 68 ans fait une chute mortelle sur le Mafate Trail Tour Outre-mer La 1ère"
+    },
+    {
       "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "« La Bourse, c’est pour les riches » : vrai ou faux ? - Andlil",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6aDFmVnhZVUdDb1FrWDJwUkdPb0VJMHZtR29JbUJTSGRjY0p3R1JZdmxBeWZTZ0JkWkhpeXEwSjFuTXgwMUY2aFpwSThKbF93NUo0VF9vcHRjYUNKQl82NEJiakdQc2RqWlg1SmNn?oc=5",
+      "published": "2026-11-28T15:15:11+00:00",
+      "source": "Andlil",
+      "summary": "« La Bourse, c’est pour les riches » : vrai ou faux ? Andlil"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "ChatGPT va-t-il remplacer Google pour nos achats de Noël ? - business-times.fr",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4dlM0NDkxWGZoMTVOcFM5N3J0TVYxRUZ0UTNLaGE5WFBOeXlZQVRjcXFRQnl6VV9FQ1F3RW9ZQjkxX3RSd3pJeUJYcllsWUhBVFgyNnVLbTNta0M0R2Vuc3U0WXcyY1dqOGc?oc=5",
+      "published": "2026-11-28T15:08:00+00:00",
+      "source": "business-times.fr",
+      "summary": "ChatGPT va-t-il remplacer Google pour nos achats de Noël ? business-times.fr"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Roanne : une cinquantaine de personnes mobilisées contre les féminicides, avec un totem du souvenir pour les victimes - Le Pays Roannais",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQODhfcDNJcmRudm9HcnlENDFZaHRwdXhGY2RBTGdNX0c4emdfdFlzMmlEM1poR2FNcm90QVJabnNXWXlfNzR3cmRGdk1Lal80U3pWZmt3OFZYMUEwOU1lRmxfUmpzZzZNcWsxeFF2OHNCd2JZUWFZQl9jQzUxeTdVeDhPQnVwZWtLVkVteHpNNFNRWkZQR0lMbVpTODVmMHVQV29WeWpVR3dfWGt4M2otZzd0S3RwcUJzTHJXQTlHcnlKdTMtcmhsempHNlN3TEdXYlhzRThaQjNpVXduUmtYSzlqei0?oc=5",
+      "published": "2026-11-28T14:47:00+00:00",
+      "source": "Le Pays Roannais",
+      "summary": "Roanne : une cinquantaine de personnes mobilisées contre les féminicides, avec un totem du souvenir pour les victimes Le Pays Roannais"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOT2pZLWpwM3c1Z0EzemhlWmFmYVlhZDZKSUg0UUFaZzAweTdKdVpRTGUyNFJSY0VPUlI1aW40Z3U1RFRYaDBINnZSa1BRTVktTno0dUROMGhSbXNyUTdHNzhQemV5RFZPMDVnbjVtT3dsYnMyWHVLVlZBN2pZX3ViaWdZMmZfYTZ5MGJiTFlxN2dEbm1vWVNRcGNiODRJcDZRcEFHcGl5eTNZczhaZTRFV2pDc0FCM1JWU2NNM3B2a28tWnBtamdVUTdGQXRFMkNSTzZPS1N3Vkg1RjQ2cE1NQ2c4RjBiYnQ1eGhLclBTY1JsekVSTGRpVDNId1FDS2x0MTBYaGgxRGXSAYgCQVVfeXFMTk9qWS1qcDN3NWdBM3poZVphZmFZYWQ2SklINFFBWmcwMHk3SnVaUUxlMjRSUmNFT1JSNWluNGd1NURUWGgwSDZ2UmtQUU1ZLU56NHVETjBoUm1zclE3Rzc4UHpleURWTzA1Z241bU93bGJzMlh1S1ZWQTdqWV91YmlnWTJmX2E2eTBiYkxZcTdnRG5tb1lTUXBjYjg0SXA2UXBBR3BpeXkzWXM4WmU0RVdqQ3NBQjNSVlNjTTNwdmtvLVpwbWpnVVE3RkF0RTJDUk82T0tTd1ZINUY0NnBNTUNnOEYwYmJ0NXhoS3JQU2NSbHpFUkxkaVQzSHdRQ0tsdDEwWGhoMURl?oc=5",
+      "published": "2026-11-28T14:43:32+00:00",
+      "source": "Boursorama",
+      "summary": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes Boursorama"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - tv5monde",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWDZQQkh0YXdJY2hhUjF4SUhxeG5SUDIyclI3VGhscGZBNFZLMXo1VlBVUnJGU0dxdEZqclN6QXFpNXdxbUFCMGRxZUdJQWNZYjFwbjJSUHlpZURzN3RFcU0tVVIwanJsRG9ZQkRKS0ZNWml0aEJlQUV2QmlWclRaa0NfbTJOTHBuQmQxcHVXVkxJckM2Z2lCdHFQa2VsNGhqT29UbmFIS2VVa1BycXVHUXJZdndBbXk2R1d1ZlIzMGkwclQ3WjVhMnJ2dw?oc=5",
+      "published": "2026-11-28T14:43:32+00:00",
+      "source": "tv5monde",
+      "summary": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes tv5monde"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "\"Leur haine, nos mortes\" : elles tracent 86 silhouettes sur le bitume et le nom de chacune des victimes de féminicides devant le Polygone de Montpellier - Midi Libre",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSEMzOHk2SXFUbWRKdUlBNGdyczBuNUFtak5mRV9PcWVOYkp0OWtFTkxhTE1WNGhFdUNkbmRVLXQ0eTVPZm9OalZtbHB6RDJyM3dDUDlsQUlYOF9scTdBY2V5OFBiTmlXV1JGa2NOZVF3SEF4azZQd0Y1X3JQNWV2WHI4N3JHMy1fTFVITmVGaFpoTGZJQUhSNHNSQkhTTE1aMGxRTGJZZUVNM3JWTkptZnk2ZGpTenN1cElIcnN5UkMtQW51S2g2aEtvVm9RS1F2dU9CU3J5cXRPNkc2NU1QWUotZ2g1WTQ4blJpb09mdHM0dk9DTUZEb1dEWlRxQmk2UTV2bGcxZDJ3MV8zcG5tT1YtUVd3eGc0ZFF5TQ?oc=5",
+      "published": "2026-11-28T14:26:00+00:00",
+      "source": "Midi Libre",
+      "summary": "\"Leur haine, nos mortes\" : elles tracent 86 silhouettes sur le bitume et le nom de chacune des victimes de féminicides devant le Polygone de Montpellier Midi Libre"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Le PDG d'EDF en visite à Chinon et Noël aux châteaux parmi les infos de la semaine à Chinon - Le Berry Républicain",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRHN1LTdQNUlDMzQ1Xy05X3pkM0lOTklIVkdUR09tV1Vxd0hMNmU4Nmh3WjZqaVlPZlpCc0R5UnVGdzU4UG9yOVVPWEQ3aXFlNEtHQ1RXbEZoWE91YTl2OU5mYzBldVUwT0FfdlYzWEFoRVB4OGRNRm9wT0FHV2dfd0ZSZnNmYTFXTUt1SkVrNjdnb2tfN3A5bHBlYkljWDcyTHFFUFRrYU9TWEt0VXVaZkN5cl9ydzZIeGU2NEtzM0NIOEx0NUUyeGZ2bUEzd0w2SUVsdFZ0SER6YkpCMnhTVkFR?oc=5",
+      "published": "2026-11-28T14:14:00+00:00",
+      "source": "Le Berry Républicain",
+      "summary": "Le PDG d'EDF en visite à Chinon et Noël aux châteaux parmi les infos de la semaine à Chinon Le Berry Républicain"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Crise persistante : le PIB plonge, croissance française en péril - L'info au quotidien -",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZURWS2xab2hUS0FRbGE4QVc1OFJGNHRqTkhoSzBlNUdQZ2xPZWl2QTROQ0YzM1hqNXVVSlBPM2lXemZaaHdiU1hPaE14U1M3Nm11RGRoRW9LWnNlbjd4anRsMUgzczA0Q2JMYVgxQUNBYjd1bWxJMzJZbmZ3aXRXN3JreHBtNjRtSmxTOE03dmlLOEg2dlctQ0VqdG1NdnUzc0E?oc=5",
+      "published": "2026-11-28T14:06:30+00:00",
+      "source": "L'info au quotidien -",
+      "summary": "Crise persistante : le PIB plonge, croissance française en péril L'info au quotidien -"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Groupement Mousquetaires : Claude d’Anthropic déployé dès janvier 2027, 500 points de vente en première ligne - Revue économique de France",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUi1qRzlGV2lmbFgyRV9mVFZhYV81ckNnZllzLUtfeDktdGllUFY1UkVFWVdJWmdNdThkbGJPYS1mMGgwRFlyS1V1TkQ1Snk5Ni12STF3TU1YNlVmdnlGZWxUVlBQZU5HTFllbTBqMXpDd3ZDLTdydEd1bWljcko5MWYzU0hRVE5ENHRwcEs4aVJTT1hGcG1TbnN4YmZCUVZYc0x5Y1g4QkZzc2l1c3FmMmdSUFJXLTVtWjhFUFlmcHhvdUdF?oc=5",
+      "published": "2026-11-28T14:00:00+00:00",
+      "source": "Revue économique de France",
+      "summary": "Groupement Mousquetaires : Claude d’Anthropic déployé dès janvier 2027, 500 points de vente en première ligne Revue économique de France"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Frank Vandenbroucke propose trois voies de réponse commerciale de l’UE aux pressions américaines sur les prix des médicaments - Informat.ro",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNblJpUWZMbVlOWXgtV0dkX1JuSWNCV3M5U1RRUXpyZGUydUxjWXJfMjZ4VmpKQjV3M3hYSHF3aGdOSW9aVE44aDZEb2dJdGU5ZDl2WGs2NmhnTWpOWWZ1Q2Fod0NpeU9aSDNpS0JQSmo0a3dFX1NKWjNZeWRoUEFpZQ?oc=5",
+      "published": "2026-11-28T13:57:09+00:00",
+      "source": "Informat.ro",
+      "summary": "Frank Vandenbroucke propose trois voies de réponse commerciale de l’UE aux pressions américaines sur les prix des médicaments Informat.ro"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "« La croissance ne rend pas plus heureux » : que disent les études sur le PIB et le bien-être ? - Andlil",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjYnNaN2E4N1RLeTdYakdwek01YW1IV3R1N2dkbGw0R0RMVVQzbEdfaFZnd0hIbTgwRVMwLW1VNFhRd1ZLMUdnSXJFX2RvbEhiYnhjQ2xodFdYdmN2TjlLbmJpY2xPbmNXSTFF?oc=5",
+      "published": "2026-11-28T13:54:42+00:00",
+      "source": "Andlil",
+      "summary": "« La croissance ne rend pas plus heureux » : que disent les études sur le PIB et le bien-être ? Andlil"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3E4UU15TTUzWmZJckNUMjBiWG9Sd0JJUEV0ejZESF9OOUtFUkF1clo2Q3UyMDM3RlRCeGJ0YWxpX2lyNTQ4czluR2ZKd0owdTZSbzNFNW4yMnpvT05BYTJDdDRLbVdVQWp6S1hyUXg5VW5yby1IOG12XzVBRy1HWjhXU2stSU4zeWhNRUllWQ?oc=5",
+      "published": "2026-11-28T13:54:30+00:00",
+      "source": "Vietnam.vn",
+      "summary": "Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. Vietnam.vn"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "« Nous ne voulons plus compter nos mortes. Pas une de plus » : à Draguignan, la colère face aux violences faites aux femmes et aux minorités de genre - Nice-Matin",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWnFOVU00ZEVIT0hlMmNDYzhlWlFickprVGR4cmstZW55SGlaSnNVVGg1Uy0teERUdm5EUFJhVzJ2OU15UHBubDBlZWhXb3J1dVAxbFVXU0dHU0xHNVJJV3ZuN3NUY0Rqb3I0YkNpMTRlclhxcWgwUWxiVjFOWG96WnJKMTFSdDViSnJUZlNFNl9ad1ZQSU0zclBVMGNabGpCNGFZU3FjaHRwQ2c5SllOT3hmenFkZ1pxTjViSGNFLVBPOXlRVUxPcVNDN2NGZGpfLVJnMWFhVzJtZzczNmQ3V1p2cUU0cF9PemtiejIxSTJHVzJacmR5NlRyNnJQQS01aTZPdTZ5cXdlYWQ0QkVGVTFR?oc=5",
+      "published": "2026-11-28T13:53:22+00:00",
+      "source": "Nice-Matin",
+      "summary": "« Nous ne voulons plus compter nos mortes. Pas une de plus » : à Draguignan, la colère face aux violences faites aux femmes et aux minorités de genre Nice-Matin"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Manifestation contre les violences faites aux femmes: \"On a un nombre de féminicides qui est grandissant\", alerte Yéléna Mandengué, membre du collectif #NousToutes - BFM",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZUxXdG43Y3VNNGpZMXZXRkJTZVdCSTJmQ1EwNzE0SGkwbWRMajBZSzY3LXlqX2tUR2xXdmlQaDh0NHRZQ3R2WW5wTV9SaDNmY3hFWHdBRG9ycVZ2WnlGb2tLZEdHanVLUlo0YjV2THNieWlKT0NEMkcxbUV6WDNjOV9Td0xGLWh4Nng4Zl9XOEtqbi1jMncyR0FmeEt0bERKWWNUazNSZnpOWHM2SlRUZFV6emlCNG4zdm1WejhkSjlMQXRGR3ROXy0tcHFjOTY0Nk9qOVlYc2RneGJfN3ZGUG5jVVh3MVpoWmdLaHd4dHJxLW5PVmZMR2t0Q2poOWY0bkdLVkoyLVVYQ1pLS1dDVVgxQkhpUlJpQng5QWR2Rm1qcFY1SXY5Z1kzV1VHU0hXV05fbjF2cWliQXhneGFPalhDU2NFdkpTTDl2dUI5cw?oc=5",
+      "published": "2026-11-28T13:44:18+00:00",
+      "source": "BFM",
+      "summary": "Manifestation contre les violences faites aux femmes: \"On a un nombre de féminicides qui est grandissant\", alerte Yéléna Mandengué, membre du collectif #NousToutes BFM"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Médecins déconventionnés : leurs ordonnances ne seront plus remboursées dès janvier - Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3ZndS1zck9YWkgyYWxsVGxvcjlhOTlXOV9mLVBJNjA3c2hUdXNGUDRxaHY0NHV0OGVNLUx4Mi1CQnZZRG1CQkwtUlFlSVhJclRQVUVQMENsUXVfWGFidElFalBoVjZKODVPQ1BxUUpNb1Vqb2hRSlBMSXhOWG1sMEV6TjlSNmZlNDJ4aE80c0VKVjNFYzlaNS1haGsxTVhTbzl6MlFidTktRFZG?oc=5",
+      "published": "2026-11-28T13:43:22+00:00",
+      "source": "Stéphane Larue News",
+      "summary": "Médecins déconventionnés : leurs ordonnances ne seront plus remboursées dès janvier Stéphane Larue News"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Politique monétaire : qui gagne, qui paie ? - AgoraVox le média citoyen",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3FtM0VObzBSMEx2M0xaOTA4Qi1ZWmo4d3U0SkhhTUU2SlpJU2YwVTJNSWRkV0FNM2psTFRzSF9wLVl4R0J1c3RoVGFiNy1Vb0xUWURITnVXWDJCdzVrSG9PNjF0bnhibmFZQjVKNDJmY0xHN0hnQTZ1bXN3Q1A3ZmlyQmRFQzdJVVc4bFRxSWpXdVRZRVVB0gGXAUFVX3lxTE5pTklsOG1iUmtYZ0dmQm0tbkRLbDA2aVdfQUJOdDRFQ21venpUcWtWNElfMktFRjhGb1JCMWc5OWF2M09SeGlQM25NNTZ5VC1OZzBfUWZpTmsyOUJyMlA2YlRTX0JhLTk5UU5teUlJQTFkTDFsVE1mbUxtMjEwU0FuVjRzSFpZb19BLWFCc3dZUjdEajJfd2s?oc=5",
+      "published": "2026-11-28T13:38:29+00:00",
+      "source": "AgoraVox le média citoyen",
+      "summary": "Politique monétaire : qui gagne, qui paie ? AgoraVox le média citoyen"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Plus de 700 armes et pièces d'armes découvertes chez un particulier dans l'Oise - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOS2JtUWdhZ0NsTVN3c20ycVJYeXJDWTJpd19VemN5aUpmLXBQaUhsSDNfclJrQk9Tc3ExWTFuQmhCZDc2MnVBX3dnLTl0YmNGRTJ6bUhJazZValltZHQzbXZseXNYTldlY3hMcWVyRnkzTHdabzBzM2R4Nm9OVnJQc0t5VFp1b0VrWDBxYVV0NUs0OVFjTk0tSkRjRzdLcnN5cm03a0hQbnd4WHhabHlTYnhvU1QtWlk3TkltVm1zQ01zWS05RWlNZEtzM1hmQzNJT3lvVDZCc2REakhTazF4aUlSQVJEUDJoOWhPZUNQWVJHZHJhbzZkU3lGYkt1TjVCZk92cTR4aDdJQQ?oc=5",
+      "published": "2026-11-28T12:53:23+00:00",
+      "source": "franceinfo",
+      "summary": "Plus de 700 armes et pièces d'armes découvertes chez un particulier dans l'Oise franceinfo"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "OpenAI adapte son API à la santé, sans créer un médecin numérique - Kingofgeek",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM2o0a0FYLWJ4dzZtOU16MkpXamJPU1VXdU5XZmtxZEMxZldROHVTMWppTjhEdTZLYmVBZl94NDc2QUNxMWxwLXMxeDBzOWJtX0R2dHBZNXpDOGdRZHNJOXM2S1p6ZkM4VnpKa2lkd192eEk4blY3WUFLTEE2ejA0VzllMmRXdw?oc=5",
+      "published": "2026-11-28T12:51:20+00:00",
+      "source": "Kingofgeek",
+      "summary": "OpenAI adapte son API à la santé, sans créer un médecin numérique Kingofgeek"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Taux de change: pourquoi l’euro reste bloqué à 27 700 dinars sur le marché noir - Voyagerdz",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zU3RvWml1TE1zZkVTWHdkMV9hS3lxY1M5UTB0dm5zUV9GVXJMcVdPdjdaS1VrTUFybnM2Y1lxSkxBbVlvTFVGcmR4Nnp2c3p0dFFZanE2cWxTcFdmWmpDUUF1TGh3ZHBObHJLaw?oc=5",
+      "published": "2026-11-28T12:25:37+00:00",
+      "source": "Voyagerdz",
+      "summary": "Taux de change: pourquoi l’euro reste bloqué à 27 700 dinars sur le marché noir Voyagerdz"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Plus de 3% de croissance, des milliards de dollars venus de Russie et une réception d'ambassadeurs inédite depuis 30 ans: pourquoi 2026 a été une année exceptionnellement favorable pour la Corée du Nord de Kim Jong-un - BFM",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNbWxCa29IOThGaS1FSEtMYnNXUWRxd2FCSzNidUVOalRsdHJ3QTVCTHBmcUFOaDhhSHhwREl1SlV1WGozSXNYOFFCdzlfSTdXaUJHX1BOV2ZIbmlZdmdDUEZCNXJUSDdQSUhmSjlLUXNxUlJ4V0F1NnBXZU9tbGRjNmpzcUNfUy1mTnlYY0xMRjBjSjBjaUpaNl94M0MzX3N2a0NpWlZHek51RGxzV0txM3VEWHhicUxPS2VyTDFuYUlfZWlkVng0eWFRakJDRGF6aUFWVGMwR1BYVko4RFVOYWVpVGxFR3I3X2tQNjZDX1JuRld5dHFOaXdlLVpKTU9UWjB5X1M3MnFsU3laU1VGWnRIazNyTmdtSmY5WEVGWjVROEtTd3YtYjhuVHJzLURZbV81QVUzMkRPQTNmLUh5QmotQkwxX01RVlJLeHZuQW1Eb0dzRml0cTZRdjBkcUpHRGt0bjZQSkFUR3RJS3dYVlNKOF9iR0tKd3pVNjdzWQ?oc=5",
+      "published": "2026-11-28T12:20:52+00:00",
+      "source": "BFM",
+      "summary": "Plus de 3% de croissance, des milliards de dollars venus de Russie et une réception d'ambassadeurs inédite depuis 30 ans: pourquoi 2026 a été une année exceptionnellement favorable pour la Corée du Nord de Kim Jong-un BFM"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Orléans Métropole : Engie exploitera pour vingt ans le réseau de chaleur, de froid et de vapeur du Pôle 45 - Revue économique de France",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3ZNZE9mcGhUbDJiT0wyTUpzXzZBOC01cW10TUFXXzNSU3Y5TDBraUNHZGJXX3VrUHNqTUQzRnJEVnY4dHdpTlVUcHpXSkJlUkRVLS1jeVMwcXdtS3V6MGtqOTk3T2g0MkV4YVl0SXkyRWppNmRrTTg0Rnd3blkxNXJnaEZ3MFZRRFgwdDVsMU5GQTdIdk1Mb3MycEdKcWJscHpyOFJYeVMzb0ZqT05nOWZtYjNaSVdDYTJ0UVVyRnc5dw?oc=5",
+      "published": "2026-11-28T12:11:00+00:00",
+      "source": "Revue économique de France",
+      "summary": "Orléans Métropole : Engie exploitera pour vingt ans le réseau de chaleur, de froid et de vapeur du Pôle 45 Revue économique de France"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Développement d'hôpitaux intelligents à partir d'une plateforme axée sur les données. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb0FDaU5USVlzU1VhTEZlRDNGUG50WGIzODV5VjNWLURpNTBJdXBLajRRTnhXMjFXM2gwRVZoR1MxcTdoaFhtOGhieGFLM1ZHbzFvWGVsWndYRVdBelB2ZnQ0NC1HNUtCVERkQkw1OEQ4R05yVWFYaldDSF9ZY0VSd0dCSQ?oc=5",
+      "published": "2026-11-28T11:59:09+00:00",
+      "source": "Vietnam.vn",
+      "summary": "Développement d'hôpitaux intelligents à partir d'une plateforme axée sur les données. Vietnam.vn"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "L’AFD salue les réformes de la BCM tout en alertant sur l’effet d’éviction du crédit au secteur privé - Cridem",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZ0hIV2xBRXRaRlEwTXJGZzNKSnpJN3VKQ0l5eWRtX1VDNW13RFlJdE51UHQya0VJQXhxRUJSUlNwMUkyS3JONDZYWVhQcWdmT1pvMWdoclJYRHM?oc=5",
+      "published": "2026-11-28T11:57:00+00:00",
+      "source": "Cridem",
+      "summary": "L’AFD salue les réformes de la BCM tout en alertant sur l’effet d’éviction du crédit au secteur privé Cridem"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "La vanille de Mayotte a désormais sa propre marque pour \"donner plus de visibilité aux producteurs\" - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUldvZTZUZENQalIzbnZXaEtzTkpnU2d3aXJOTGdCQlc5RV9mTXo4MkVjZ21SbWdTc0RaOHlPZjVpNTZUUEc4dGNweTNPcUFhNkFydWxKNzJ4TWtNalowbW1yaUZXNEdEQk1vVmZsbEdaOTJwMzFWY1ItVklHaHF5QllvMUlXV2xmNUs2LWRLWWJmQVY1UjFDbElSeExrQWRTUDJCendNUzBQVkJRdU1NYTdCbjZjLUthVHFldWJTc3p3cUNKSmhGdjNyMHhKVG93UmMzMU1nQU5lUjVEcktZNQ?oc=5",
+      "published": "2026-11-28T11:37:12+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "La vanille de Mayotte a désormais sa propre marque pour \"donner plus de visibilité aux producteurs\" Outre-mer La 1ère"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "INFO OUEST-FRANCE. Un trafic de stupéfiants démantelé dans le Sud-Est de la Sarthe, onze personnes interpellées - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRFVyN1UyaHoxaWlYbWZIY2hlMkpBNU1kTnBzNmlmdnI4d20zLU5YMVlqTmlTb2k2dm1kYWV1QWtGTnpMVnUtb0RYY1BjV2x2bjVSc1g1WVM0ZWRHaENKd0xBSEhsNDhvbHJkWm9iV3FKQkdsZjZmam5zeFdsN2NXRE90STM1R1I4d0o5emlTQXhzOUJKTVNWeUlLZEo2LVBaVjBVYXI4TWlIb0VOcjg1M1FHLUFVNlRBdkFDNkpwMVhqbHo0WlFOdVBxaHFMc25MdS1aMFJhc2pzRG81QkdHTDFIbU1KazlDOTZ5UGxRQlA4eXBINHFKLTY5ajQtNkNEMTRsZk1DME95Nzh4TkdPQjdKWC11NVQz?oc=5",
+      "published": "2026-11-28T11:34:10+00:00",
+      "source": "Ouest-France",
+      "summary": "INFO OUEST-FRANCE. Un trafic de stupéfiants démantelé dans le Sud-Est de la Sarthe, onze personnes interpellées Ouest-France"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "ELIOR GROUP Cours Action ELIOR, Cotation Bourse Euronext Paris - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tX0FiZGt5MC1GeHRYakRfMEhnalg2RkJxOXNzQ3lHZHc4M21vdjZhMW9qcV9Tb1FseG9qUTJVdk1sN29QNnpiN2JiUERRS19aXzBTXw?oc=5",
+      "published": "2026-11-28T11:25:57+00:00",
+      "source": "Boursorama",
+      "summary": "ELIOR GROUP Cours Action ELIOR, Cotation Bourse Euronext Paris Boursorama"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "L’Afrique du Sud retrouve l’investment grade, les capitaux étrangers reviennent - Africtelegraph",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3lJY0J1UnEyeDlJQWxGTnN4ZWphZjZ2Ymk5dnpibHNYTzZrUWN0UE1RdHRWYnVMMGZyRDhzWnFLaDJtQ19DcEFnYkMtb21IV0dCMXZLYTlYZ3N6TlZWSW1mZW9WcFlkTksySnNQWE42OHBEVXJaREhJcnJQVHVYQV8wYk1lRHl4WmFTQ1dSNVd5a1pGMmJ4NnBfdjJ2RUlVdmtZeEJval96THctd1E?oc=5",
+      "published": "2026-11-28T11:17:06+00:00",
+      "source": "Africtelegraph",
+      "summary": "L’Afrique du Sud retrouve l’investment grade, les capitaux étrangers reviennent Africtelegraph"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Actualités d'Israël et du monde juif en espagnol - Aurora Israel",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRhTUxYU1ZWUWZVOVJUV0t6NGdqZl8yRGNsZUhoSi1YY1phT0p6Rl9tVWpGQmlxMVlPSlFVSm0tZVRJcmZucjE1Q1VvQjQybm1aXzlyMEw4al90N09CZE45OV9WUjdlTmNwUDhhQmdNLTU0SWtSbXBhbHFkMzBkVVZXRGM5MUhnNFNVZEg4QUdrVWltOXZKZTFBdTEzRzZLY3c?oc=5",
+      "published": "2026-11-28T11:16:42+00:00",
+      "source": "Aurora Israel",
+      "summary": "Actualités d'Israël et du monde juif en espagnol Aurora Israel"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Au bout de l'enquête, la fin du crime parfait ? - Programme TV Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNUtZVllFR1YtSUpzeTZHZnBsZmMyb2dEMDI3R2pJX2xGMk5PdGl1UkR5ZUVZMVRuNkVzdlVCZTlCUGl6U2dlbTFuMVFselhnVVFMT1FSUXJtU0R3RkIzUHdFUW9tZDBTR0JBR1htQUJXN2RjYTIwU1NGNWxXTTJlZ0hiV3VHQnJMd0ZZekN2SnRjMlpGdzRCZTNhTGJSUUpWN0NFOFhUZHk2aEJOakhqVTdJMWZyWFhraU9tV1V3by1HOVRnUEpqT08xajJwZWFRX0F5aDlwRW50eVFsbDc1OHMtelpISGxjekVURFJFUnlqdE8xVnZCNS0xSjNJc2xsb3lFSk90dWpSNlhTS1doaGViV0o?oc=5",
+      "published": "2026-11-28T11:14:40+00:00",
+      "source": "Programme TV Ouest-France",
+      "summary": "Au bout de l'enquête, la fin du crime parfait ? Programme TV Ouest-France"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Intelligence artificielle : la course folle à l'électricité - Tinynews",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSjJEdTZHWFltcXdXUWhxN3N4LThlU1Y0bVBWU0c2Z25rbGk4SkhEVzU0NVNwck1KaEUwY2JhRmQ5cGdjbFloaUtlajNMRkpsSGRhUV9XU2l2b2I3bmVlZEVQOWZfMEU4a0VGblVnbUZvdzNaNlg1MGtpcE9BNWRzdDNCekRnU0hKS0E?oc=5",
+      "published": "2026-11-28T11:08:47+00:00",
+      "source": "Tinynews",
+      "summary": "Intelligence artificielle : la course folle à l'électricité Tinynews"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Ce que dit le casting de la nouvelle BCE de sa future politique monétaire - Atlantico",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelZFU0M0Wjg2UHhoTE4yeUNfSTYwYl8wUDhUTFdMb0w0YVpaSzE5Z09LdnJ6MnRZZENCUEszcjI4QzhCdS1LcDVOSjg2d1lXbUE1RHhza2xUREhaOGhxMllvLXo5SFZUejY3TEVlc2NVd19QNzBOVEdxMGR3QXAyYlI4WW92WlZwU2VQMF95T2l2ZXE5MkNib0paWUk5YTAxOHN5OU9wNS15YXpuazJOQlh1MEYyQ3JzUnc?oc=5",
+      "published": "2026-11-28T11:06:53+00:00",
+      "source": "Atlantico",
+      "summary": "Ce que dit le casting de la nouvelle BCE de sa future politique monétaire Atlantico"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Disparue avec ses deux enfants, une mère de famille retrouvée après 15 mois d'enquête, elle se cachait à la campagne entre Haute-Garonne et Gers - ladepeche.fr",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOdFNUQTlUOVV3dWtXRHhaSGlEcXJfOWxkVF9XMFZOY3ozWWRlVXdWQ1dEeHJ4a1ctTloxT2dqYUZDbTBMVFVtVmdIVmtEbzBTY0lYd09HbEstNl8tbXE3S2pZc2s2V0xPSFpTdXpzcElEOW1FS0tsTFY4Zll3STBreXZBakswRE9xOVhDdW5kVWNXSWxrVDZqTlpEZFhzWHlBSDBxanZsY0kzQTRCV2ZrbHA3VXJ0ejlhV0JkeGJpU1BMazZpblJGVDNfeWVkNnBWUlU3bUhuMnd4NHZfMnlpLXo4a0hYdG5UajRxeS1PR1VSNW4tMmItbXBxY3dRUjEzaGRUd1BnN3pIV3RaWWZpZnU4VkxybFoxWFE?oc=5",
+      "published": "2026-11-28T10:56:00+00:00",
+      "source": "ladepeche.fr",
+      "summary": "Disparue avec ses deux enfants, une mère de famille retrouvée après 15 mois d'enquête, elle se cachait à la campagne entre Haute-Garonne et Gers ladepeche.fr"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Femmes entrepreneures : 75% ont vécu une situation sexiste en 2026 - Compta Online",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84TXJlbVRyWTlkb2hWOFRfVU1sNEZ0UjlGSHk5WEpveVpxcUUyYUtzUXl1eXhBUHBpNmZTOXFPQlJqS0t0QnhmNWtxZ3JzbGtxa05XTExZektBd0JnZ1dRS1VGVmRxclkzdF9YNjlod2NKQy1RWmdnM21n?oc=5",
+      "published": "2026-11-28T10:52:01+00:00",
+      "source": "Compta Online",
+      "summary": "Femmes entrepreneures : 75% ont vécu une situation sexiste en 2026 Compta Online"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Alpes-Maritimes : un homme tué dans un parking près de Nice, un individu cagoulé recherché - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNE1wMURwa0xkZklydG0xTmtxYTBGbVBIcS1oQjRJWVVfRzdKTXc3WFo1RnlnZUdTX0Y0QkpEVVdMZzJ5YnJiZGo0U0FpdnAzSTJXaFM0Rm9KQm0weThpdXFqZ0Q2bnBhNlpXeWR3ZU54ZFdTOEJoLUl0b2tlR1JvNGdDbS1tdEpQSy10Zkx3T3hLUWNpLXlPeVI3b1laSWJidWtUMlhxejhPQjBaeUpvam9tNW9uNVE3Y1ZYZ084MFY2Nm1NN2pvTWtVSThNdVJ4UDJ5UUp0NTBRREF0?oc=5",
+      "published": "2026-11-28T10:50:29+00:00",
+      "source": "TF1 Info",
+      "summary": "Alpes-Maritimes : un homme tué dans un parking près de Nice, un individu cagoulé recherché TF1 Info"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Électricité au prix du marché : en 2028, de nouvelles règles et plus aucun plafond de prix obligatoire - LaboMaison",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tTDJHd3VvQkZWeHI4ZlkzeDNjY1l6ZnJ4M2UzOXlkbzFfRVczTmNTQ01jWXZDSEkxVkVwWXBaUXczZWEycU0wVmJleE1USzdjVHNyVXl1Z1pEMEVrOGt2RXRzMDktOWVXRlJwdXF4ME45bk1hWTFhRDVR?oc=5",
+      "published": "2026-11-28T10:47:00+00:00",
+      "source": "LaboMaison",
+      "summary": "Électricité au prix du marché : en 2028, de nouvelles règles et plus aucun plafond de prix obligatoire LaboMaison"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Actualités d'Israël et du monde juif en espagnol - Aurora Israel",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmxaR3lSWnJOX253ZWVEbDBSTHQ0dURoS0tRUUQ5TXY2bjBkVE9XUGdza3NjNjhmemRmVFlmTzhXbVdVaThBaVRhRGUwSElOMENON0VHY1hNU3pSTU9MZG5SZWdkY19kVWUyN3pvSzEzTnRudXh6Uk9wUHY2Si00UHozblE0MHNSNV9PWEhxSmt5dFlsTlE?oc=5",
+      "published": "2026-11-28T10:46:25+00:00",
+      "source": "Aurora Israel",
+      "summary": "Actualités d'Israël et du monde juif en espagnol Aurora Israel"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Un homme connu pour trafic de stupéfiants retrouvé mort dans un parking, une enquête ouverte pour homicide en bande organisée - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPWE4tTkg4NWJ2SFpTQnNHVGV2X2JNTFZxYjJ1RVlsSUEwQVpTd1BmazBoM0RCRlh6bnVqQWZlLTFJNFJxT1drTmZFRUpEVjZBVXVidGxqUHU1WlN6Rmt2VTRVN0ZUeDFUN0F3YnRSdGNQMG0xZGdCZ2dpdGJxTml4dTVuSUNRTXBKZmxsVEZXZ3EzUEFZdE5qN1E4V3AwbktYQU5HQ19JU2dtYnRpNndXRWV6ODNCWmFuQlVfTGFodUx1dm9fMW1JaFVTNHJwRVpxSHAxUmFOMXp2SWV6MzlCdVJrOTJFRFpaZkhiMFlYYjVZU0hja3FqQkhFQVNGV0t5QlJJTjRueHVjdDhFZE1adGx3bmJjY0pmUGczMWhwYVRRbEhiYTdnam9oeWR4NE01ajVyWmhRaFFvTm00OUoycnd0RVRrUQ?oc=5",
+      "published": "2026-11-28T10:42:29+00:00",
+      "source": "France 3 Régions",
+      "summary": "Un homme connu pour trafic de stupéfiants retrouvé mort dans un parking, une enquête ouverte pour homicide en bande organisée France 3 Régions"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
+      "published": "2026-11-28T10:38:56+00:00",
+      "source": "Boursorama",
+      "summary": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris Boursorama"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "La Banque centrale de Russie abaisse le taux de change du rouble face aux principales devises - وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZZ1NDaE9ZNnZOTGh2eWwtay10cmp5OW5qczZuTTBvTEFSdW9hQ0lXQ3BIWkx1ZDQ3eDQ0YkIzb1ZQZXhhWGczS0ZB?oc=5",
+      "published": "2026-11-28T10:22:20+00:00",
+      "source": "وكالة الأنباء السعودية",
+      "summary": "La Banque centrale de Russie abaisse le taux de change du rouble face aux principales devises وكالة الأنباء السعودية"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "France : nouvelle mobilisation contre les violences faites aux femmes - Orange Actualités",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzBoakYwZUN4Q2ticW5qRkRJWnFValhqZ2pHZlZhQVZtV2ZxR2t2TzB4T012UG1sVVVjTjhMQmJsaHJfc0JMREFHQTAyaFNBam1JbDBXRDJ5ZWE5OEhxQU1qZElHOUV4aWZzWFQ4SHQ2eUhpb3BPa2IzblJISUdoWlVBa3pxNFJWb01SUXZjZlhVLWF3aEwzX2FpcEFnRlNhZDg5XzluSzlxeTg4eGlaZzExWUtYYzlKSVNRcllvQnQ?oc=5",
+      "published": "2026-11-28T10:16:08+00:00",
+      "source": "Orange Actualités",
+      "summary": "France : nouvelle mobilisation contre les violences faites aux femmes Orange Actualités"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "France : nouvelle mobilisation contre les violences faites aux femmes - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2dpU3JmMW14NDRITk9WWjdEV1B4TU94aXhteGpNR3h1M3prWTBrZkNidFFjMS1TUWtyZ3cza00zR2MwbEdPLXdSQWFFZTBNbWlUNUVnNmlmemt0V0dwaVY4d05vSEs1eDFRVWZIbUhWUEVpU1VfRGJmQ2Rrb3Q4Uk8tOGptbVJaX01vWWQxQ2NkR291UHVj?oc=5",
+      "published": "2026-11-28T10:15:02+00:00",
+      "source": "Yahoo Actualités",
+      "summary": "France : nouvelle mobilisation contre les violences faites aux femmes Yahoo Actualités"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Deux blessés dont un dans un état grave après deux accidents de la route survenus dans la nuit de vendredi à samedi en Sarthe - maville.com",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOd05JYUlRNTUtOU40ZXJ5QWVtekJFVmZ5dUJmcFltNWlXU0J3ZHFtLVhlYmRZb2o4UUgyQVhocTNOSm5xd3dUVFJnclpoM00wMF9qbFkzOEJsa1NRd1lXMmlXN2RZRTZqS0lTWGN4eGl2V3lhNVRLZmZZZkxWMTVQalgtbjVnNG9ZMWJIcC1yNmVDMjN1Y21FVHAxTWk0SUtFNzZLQlIxTDdUZmRzNGZpbWdJdFR3WlRiTkthTVNYNzROYm5TQWJyY3ZQUmZKUmdjc3VBYWRNTEZnLWZ4dnBGR255XzExbXFhbGg4eWstMV9INUFHQzVkc0pmeVBjM290V0szdXlmeEhUVUt3T0E0VERn?oc=5",
+      "published": "2026-11-28T10:11:00+00:00",
+      "source": "maville.com",
+      "summary": "Deux blessés dont un dans un état grave après deux accidents de la route survenus dans la nuit de vendredi à samedi en Sarthe maville.com"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Quatre ans après ChatGPT : l’intelligence artificielle redéfinit les métiers de la communication et de la création - Mon Carnet – de l'actualité numérique",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZk5RVXI4TTNXVHRNZGdjNmc4Zi16aVlUaUlNQ1dNNWhrWlV0dHhLS0ZTUnJQQWNIOHB4RlhRcWVSWUVVQ3FYUjRHVERKY05KQWx2U292aUwwZ01UNzg0S1V4djloa0V0c05mYWZWX05xZmpqM0FSREduWE55ckVaaGNxVjlwQUFUMUtobERnZWxrOHdlYi1yODJTQTBQcVVqQlZvTC1GYTJrYzBQSGZwQXoweWYtd1hBcDFZZ09GbVlscExHaHlNSXlDS3JUbE5fMVJNd0RhaUQxeWthNWc?oc=5",
+      "published": "2026-11-28T10:10:00+00:00",
+      "source": "Mon Carnet – de l'actualité numérique",
+      "summary": "Quatre ans après ChatGPT : l’intelligence artificielle redéfinit les métiers de la communication et de la création Mon Carnet – de l'actualité numérique"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Abonnés ChatGPT : à partir de décembre, Codex va se servir dans votre abonnement - Journal du Geek",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0FUQ19kejVnVHQ5dXNsc0ViZzhyMGFrQ0Z2X0loMTVkRXdBYk1zY0RoQThST0lWeF9uZHJFdGxwbDlabTBhT1JORGFkcjN4S0ZfQ21sYUl2NURZWEp5OVljbW04cEdTejRISDcza1JrZFdQSE9JaWpzbzZZOWU0MWFQS0dNV2VWWl9oNU5Cb201Q2lpZ2RVdGYxdmVWbFNieXlVX0N4ak9RQXB5UEo2VTJhR0lpWkpfeExF?oc=5",
+      "published": "2026-11-28T10:00:50+00:00",
+      "source": "Journal du Geek",
+      "summary": "Abonnés ChatGPT : à partir de décembre, Codex va se servir dans votre abonnement Journal du Geek"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Entrevue avec Giuliano da Empoli | Le romancier du chaos - La Presse",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYXItckpQaXhCUnhiNjg4TGIyRlc0dWs4QTF4eTNIajVNM2E2S1VRemNUdUR4QjNwcFM5NEw2MTQwbW9Yd1RlcE1aQl9VQmdFZ2JyQVF5WkR5ZHV1UjFvTkgxMEpEMXA2c2NVbnJlSVVSZFdHUElZdlFsWExYSDRqVUN0Z2pVWDVBb2toZjQ0a1hmQ3MweWlaNGFETHFqSW5fRTg0RUUxaWlxbHFLQ3c?oc=5",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source": "La Presse",
+      "summary": "Entrevue avec Giuliano da Empoli | Le romancier du chaos La Presse"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Sogenial Immobilier fusionne ses SCPI : cap sur 455 millions d'euros - Presse Agence",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN196ZW9wOFU0Y1lpU3FYWFhfSVVOYTlxVEdxalZPVG1pcnRxNVpKM2N2WXhfVFBGX2pFNmFsc1EtWXpRU3NxR2xUZndFb2VscjEwY3k1b2pwbWxkUjl4dlVDZm10alJhcndBWEFUNmFEWnV4aHpWczVqaXNyLTRlYXFtQVJBc2s2ZzFhNzVxS3VFdUNLQU9DUzRjczUzclBiT0trQUh2cl9SN2dyTFJ5R0Nrd0U?oc=5",
+      "published": "2026-11-28T10:00:00+00:00",
+      "source": "Presse Agence",
+      "summary": "Sogenial Immobilier fusionne ses SCPI : cap sur 455 millions d'euros Presse Agence"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Hélicoptère, désincarcération, embouteillages : un grave accident sur la Pénétrante paralyse la circulation à Melun - Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaUlxWFM1ZkhjY2U1TU5oeTVFNzNNY05YQjBNaVlETl8yT1Q0YkVCUHl1M2t1MXNXeTB3Qmwwb09hN2dOek03VWxsdWxiTzliUUo5ZkhZSW9SSm9BX1NRbzFicW42cFZ2Sk10Q3hsM2FCMVN5OG5MNy16bkhkeHRFYnFkR2N1MlBiS1piU3lpckVEVDNSeW9JVHg4TmJkYUdUeWpIUzREekVtLVU1QVpmWXVlLTRDRjVuQkxNR3J5UkNfQVQwRWo1UXotYk5EdEljelVLQUhIcEVsSHRmUk9kMWQyRXpUUWhZTjB3LUdvU25rYWp1LU5KMXdmRQ?oc=5",
+      "published": "2026-11-28T09:50:00+00:00",
+      "source": "Actu.fr",
+      "summary": "Hélicoptère, désincarcération, embouteillages : un grave accident sur la Pénétrante paralyse la circulation à Melun Actu.fr"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "PGRI 2028-2033 : consultation du public, compatibilité du PLU et effets sur votre terrain en zone inondable - Reda KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDB0TjRBXzgxZW1zU0c0XzBNbV9JS0ZtTjdsQTRpSUQyM0ZrOFBwbkdBeHpFZmdCUzV4cHl0d3pJTnVkX0tIN2EzenZCaEVwNlBwZTBCRnlsWTRvbW1TT05OZ1BkWVZrM08xUHNaVVEyUFdRbldYeGVUQlYtYjN1SjJ0Mjk3LXNtOG5IcmUzaEk4aEZqUy1lWXVBYU9nSFJGYmQtVUJGZnNLWnNtMU1GRA?oc=5",
+      "published": "2026-11-28T09:29:00+00:00",
+      "source": "Reda KOHEN",
+      "summary": "PGRI 2028-2033 : consultation du public, compatibilité du PLU et effets sur votre terrain en zone inondable Reda KOHEN"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Vivre à l’abri de la violence commence par la santé, la dignité et la liberté de choix. - United Nations Population Fund",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOGk4OXlUR1gtWTJjQXBvQktMaks3TTFtRklIQU1hUXFpb0hrN3MydmFsWkJJOFhKRllNd19CcUtUcVZ2eXZoeEZhNnc5eTlPU2JjRktFUDMtNTVQSGxFWlozQ3R6ckdrTUw3bmZhcWFXaHNoRmszQl82LUx0ak5oWXl6SzhfUHZ3YUZJQmRteFFaWVhCQUVGcnlQOWFTTU9QN2tTQ3pTMy10LWsyc2NGWF8zdmdCc09Od2RubjZtY1JqY3VyZFY2MTdEbzM3Z183SjNzNC02S0gwY3Ax?oc=5",
+      "published": "2026-11-28T09:27:32+00:00",
+      "source": "United Nations Population Fund",
+      "summary": "Vivre à l’abri de la violence commence par la santé, la dignité et la liberté de choix. United Nations Population Fund"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Manifestations à Lyon : parcours, horaires, interdictions, le point sur les mobilisations de ce samedi - Lyon Capitale",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWVg1NC1XRFVwNHRxOXNfR3JMdWhXU2NsOHkzM0FLdmVrWTBwVXQwSkdmVy1IdDRITGV2ODIxX3h4QVliWVRXN0U1YlNRcks1S0p0NHRITVJpV0lzZVU4Q0p5dEJScmxhdEVJa0F4Zmh6ZHpNX2pxdkloSTNNY2VpakJZSDNBRzllYlNEQ3puSzU5QWR6czFaT2JrQlBLS2hVTjdielVZcTBuZ1E2eUE3ZGwxZzZQV0ItNzlOQmtRYkVvWFNrUVFYN3NuaGw2M3cw?oc=5",
+      "published": "2026-11-28T09:26:00+00:00",
+      "source": "Lyon Capitale",
+      "summary": "Manifestations à Lyon : parcours, horaires, interdictions, le point sur les mobilisations de ce samedi Lyon Capitale"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "J'ai testé Claude Sheets sur trois tâches, et ça m'a permis de gagner des heures de travail, en seulement 10 minutes - ZDNET",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTFo4ZHF6TWdkV1ZFVEJRRlBfOFg5QlZybXlPYjU1UXdZVF9Mdk1Ud0RCakxQV2dRX3dGTWY5S1k0ZmhNN1lBY0pfc0lFTm5GcGh5TG5DY0ZZeFhBWHVnWDhGbm92WjVNaWQwZlktbXM4ekkyRVBVcV85ZUZ1VmFXYzJVSWdxcUFkdE5XYzBPZ3oxMzYxSGRBN0lRLTRzM1NTZEtFTDd6NlctdUZCQ1QyWkhGdXhEalJTUm5CRkdXMHlyMEhVQm4wd3BRamd0MEt0eUdaQnNrd19ydTJ1UThOZFdqV3pja056?oc=5",
+      "published": "2026-11-28T09:24:49+00:00",
+      "source": "ZDNET",
+      "summary": "J'ai testé Claude Sheets sur trois tâches, et ça m'a permis de gagner des heures de travail, en seulement 10 minutes ZDNET"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Algérie-France, accord d’association avec l’UE, Sahel et crises régionales : Ahmed Attaf explique tout - El Watan",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXdvaThOekJCRXBycjVrU2J5TC13ZVU3U3lVZ0dOX3QzckYxSGFLNGVNS1FOWkRnVjRMdkI4NzhYMWM1aVhReUYyR3RnUERhaGJxTzVaVWUzUEc2aWUwdjNBaVVxWW9IZXM0NFBlSXdFbDJ6aTZfbkZWUUZmemI0Q0J2RzlFUVlQQVpfNGRzYlZQcGZhWERkWUQxTUVTYWxZekphdmZyVTF4YWpCVGhfRzE2MG9MNkE?oc=5",
+      "published": "2026-11-28T09:14:21+00:00",
+      "source": "El Watan",
+      "summary": "Algérie-France, accord d’association avec l’UE, Sahel et crises régionales : Ahmed Attaf explique tout El Watan"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Gisèle Pelicot : images intimes et psychanalyse pour réécrire Mazan - ActuaLitté.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXpZNGstZ0tkQ21Ga1FhdnZBYnBDNTZNd2hMam5fYVBOeXFRRy1kc29MaDRXZWVwZkZ0SGU4emVJYlpSXzdDNUhqZlN0SklmcXE1ZnJNLTBRbk1yVmpBbG1fUUU2TlNPa1NuSy14d25xZ2ZTNzc4MlozX0FKNXZjM2tUMjV1ZXU5M003WlF4UkN5VjEyVGJCQzNFcENqVkxhMzhROW4xU0p1UG1aZWtXNw?oc=5",
+      "published": "2026-11-28T09:13:26+00:00",
+      "source": "ActuaLitté.com",
+      "summary": "Gisèle Pelicot : images intimes et psychanalyse pour réécrire Mazan ActuaLitté.com"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Liste des Bitcoin Treasury Companies : ces entreprises cotées qui accumulent des BTC - Cryptoast",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWkhlOHZSanV2N2hPNlZTSDVabGtMaEpxa1ZNYjhyZVNKR0JlSUFyNVhfbThvdnZMcmdHTEJnUXo5c3NQYUI0dWkwLVNGaUo5aWUwcXp2NkQ4YXVKRkI0U1BKd3pVN05UTUIzY1VhU1JQc0lWTkhsMnJBcDFwNUFIS3FfYmdQT0R2dEJNWXAzNno2NERZSmlBWTlxYTM1UjlJb1ppN3hPRQ?oc=5",
+      "published": "2026-11-28T09:02:24+00:00",
+      "source": "Cryptoast",
+      "summary": "Liste des Bitcoin Treasury Companies : ces entreprises cotées qui accumulent des BTC Cryptoast"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aNk9jNWFDR3JXdHhEUlpXdEJMbWJKckYwSEpwak5uT0Zhek44ZGV4LXY2U0IwR3lENjFWOWF4dU5jdXRaNmNaZHdxUlZmcmJYczM4?oc=5",
+      "published": "2026-11-28T08:54:06+00:00",
+      "source": "Boursorama",
+      "summary": "AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris Boursorama"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "La France et ses clowns - Algerie Patriotique",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QNHo2aG9tSWhDX3k5R2RaM1E3UHNIMlhUdnNjbGJnR1Z4aXNpTmk1WUVjVkQzbHM0bjR1dDNlS0JrNWlTVFJuc212cS1oMU5taU9MMTFvUC02ZmM1dVlkb09DVGEzbGtOUnBUeTFfZGtTbWdS?oc=5",
+      "published": "2026-11-28T08:49:28+00:00",
+      "source": "Algerie Patriotique",
+      "summary": "La France et ses clowns Algerie Patriotique"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Les marchés financiers récompensent-ils vraiment les entreprises qui s’engagent pour le climat - We Demain",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOUh6SmZMSFdqbU9TZEVVczR0NTh1cnlvVFRka0RzcmdCbXRQeHEzZkNXR0pDUWZBLXI4WHJ0YkwwbTBxX3JpMUtVU2lNcjVBS3JnM29mTFBqM1pTakZPeEJNRldXeHBBWFFGeFl1RG44QUtGOVA3bHVZWDlpbjAzcjZGSlBKV1VnM2QyNU1salhWdnl0OHU5Ym5uYWN1WlRWUkMycFFzVWZkY2syN3RGbDJTMzdpcXFqbHItZTlHYTFJc0Mwb2VITm9GbE84MGNPN19pam1KZVpQY3JlMkgw?oc=5",
+      "published": "2026-11-28T08:36:55+00:00",
+      "source": "We Demain",
+      "summary": "Les marchés financiers récompensent-ils vraiment les entreprises qui s’engagent pour le climat We Demain"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Finances publiques : 150 citoyens ouvrent leurs travaux au CESE - Libnanews",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFd2Z05wTWZhR2NfT1JaaHU2ZUxIUGl4OTVxUF9UUjhDbFZDZHJqdkYwa0Q4NnNYYzkzTjNuRlVKVGUyU1hKWnNObWdMRG9GQ2QtLUp2VXFEdXFOSkluM1llMXYwbFIyQmg1ci1wa3VjSlJkYXVJWFI0dVFqQWZHUi1KcEtQZFoxM2o2ZA?oc=5",
+      "published": "2026-11-28T08:33:51+00:00",
+      "source": "Libnanews",
+      "summary": "Finances publiques : 150 citoyens ouvrent leurs travaux au CESE Libnanews"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "OpenAI et Anthropic bloquent le copiage de leurs IA par la Chine - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NWR0cWk0aUtqeW9weGNXYkFmSkFka3pGYjRsTFVralBXLWttdEs3SkM5U0JxSWhod2RRbFNfbm5QcFNucHd3cHZUdHRtRDRRVW42Qnk5ekpjenJuTldFbWRqY1pDQThKZkU2MQ?oc=5",
+      "published": "2026-11-28T08:30:00+00:00",
+      "source": "TradingView",
+      "summary": "OpenAI et Anthropic bloquent le copiage de leurs IA par la Chine TradingView"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Kaspersky dévoile Keenadu, le malware Android préinstallé sur 220 000 appareils - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbGtyUFBnRlhRcXhjMHRKR0xqNUozeWZYaXpacFktRFJxV1JjU0VjNE5xU18yelZZeVBiZ2t4aUpfQkl1SC03alRDbUo5ZXJGYzg2M1A0UWREUTlOSzEzMFNlS1ZEQTZ2TzItbXVYUm80N2ZtLVVqc09jX01aaFlBY2k5Y1QxbU44cFQ5Y011dkxYdHNST3N3bXprN1E?oc=5",
+      "published": "2026-11-28T08:26:02+00:00",
+      "source": "Pasquale Pillitteri",
+      "summary": "Kaspersky dévoile Keenadu, le malware Android préinstallé sur 220 000 appareils Pasquale Pillitteri"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "« Je suis une miraculée » : Isabelle Nanty donne de ses nouvelles, un an après son grave accident - Soirmag",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOamRhZkZPdTZsN0FFTnVGLUwtNzQyUzRrWldBdXcyWUFjb1pqTmRRemF2cVJuMTlDRGpyeWNvRTZvdGx5TEtQX21kSzFQamtmTlRLcW5ya3AxdTFRRmVJSS1LTUJBM19kMW1KZXlUdnpzclY3ZW1oR1Y3UTA3UlN5S2dpUWxDWWs5bi1DNFNYTU94QzJUZGx3XzgwaDBwd01vSWlVYnNJMHVaYkwwZ3N3MnlSNlhBNW9qVjY5bk1IZXFESHpSWXBKSnF3?oc=5",
+      "published": "2026-11-28T08:22:34+00:00",
+      "source": "Soirmag",
+      "summary": "« Je suis une miraculée » : Isabelle Nanty donne de ses nouvelles, un an après son grave accident Soirmag"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Wall Street : quand la croissance devient l’ennemie des investisseurs - Le Revenu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNODhZU2haN1hZbWpwajFQNVZUcWJOSjNnNi1lb29mUEJPNlhuNlQ1Q0JtUjViUHRCQkp3eGNfTHlxN0RyNG5KZ0FFRjlzZWxwTXVFcHZQMEQtaUlSRWJMT0dabi0xaUNoTlhFRjRBZ0hncFNVaEExNi0wN0daMExUMEVETlNwSVlvWWRmT2NUX015cXNrdEt5SVBoMVl4YjlrNWFQeERmMlZmbGpMUk4zVlZNZTY?oc=5",
+      "published": "2026-11-28T08:16:00+00:00",
+      "source": "Le Revenu",
+      "summary": "Wall Street : quand la croissance devient l’ennemie des investisseurs Le Revenu"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Aide à mourir et clause de conscience : les incohérences du droit appellent des recours - Le Salon Beige",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUm0xSmJ5anBjbEs1Q0JlMTktWmR1WHVEZjhhMm1SNTJVZUhWT0Y1VHNtWlBEckphY2pjc0dzd3BuRTh3bEVncllWQ1g1ODBaSzcxSjJkcUMtZmdiREVVdmRqRzFKS3FrNF9TLXF4Nk5obnU4VTJ5Y3dQQVYxQVIzdU9YWGNENEpXcjNMQ2VIall0TllfSEt6MEM0a25hYWhncjZLZTQ2Qms2MUZNZURn?oc=5",
+      "published": "2026-11-28T08:15:08+00:00",
+      "source": "Le Salon Beige",
+      "summary": "Aide à mourir et clause de conscience : les incohérences du droit appellent des recours Le Salon Beige"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Sur une facture de gaz, 4 lignes de taxes se superposent, dont une TVA calculée sur une autre taxe : le détail - JeChange",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSjVJbmV6V3Z3Q2xiSng3cTFpZV9YeEExeWFPaXRRZGVvSnF3aXVzanZIQnVOem1weHZzVUN4dGJHb2RGRG1QcWU3bzd6SnFqS1pZekNCY0FoU1ZwRzFGeTFFM0hBTnV5LXVZdkU4eHQ5eEpDd1V4dkhpMWJBMFp0U2QwUmVZb0E?oc=5",
+      "published": "2026-11-28T08:15:00+00:00",
+      "source": "JeChange",
+      "summary": "Sur une facture de gaz, 4 lignes de taxes se superposent, dont une TVA calculée sur une autre taxe : le détail JeChange"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Intelligence artificielle : le Maroc à l’épreuve de la rivalité entre Washington et Pékin - Atlasinfo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQTgzTE8tcVloanJOZmJiZElTZGNUZklQeWJQUTU0ZjlaeHBDSE5uWThaZlJSeHBZa2NOdmp1YUZaaDhPVVJVTkpRNnJyNGRwWExOamRTalZ6MGRpbEF2SklSQlgyMEZOM3lNU0NvY25SWTdhR1Jkd2Q4QjhBSFJ1ZFJyTTZBNlRycnF6LUVCWjNleXJGOHhlNWRMdzJQN09fRGNvMzRpZEl4LXc?oc=5",
+      "published": "2026-11-28T08:08:42+00:00",
+      "source": "Atlasinfo",
+      "summary": "Intelligence artificielle : le Maroc à l’épreuve de la rivalité entre Washington et Pékin Atlasinfo"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Montpellier : comment l'IA peut faciliter la vie professionnelle des personnes autistes - Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYTZTQzZReG1rc0dUd3Zlb2lnOHhQdVpKdVdWNTVncENRWGZ0UWp5Ynd1VnNVdXl6MlVleFp6QUZUbC1zekI5cUx6STFXa05aVU1FSXZpS3lDT00zaWpGWE1saEV4b2JGeUV4UmdBTm1WMk5YaVUwLVFwTC1SUVB3Sk5hRFJ1YTR3WnU5Vl9qeXNGdG9pa1VsZmNVeWo1RHZIaF83VHEycE4xNmxBVlhTcXFkU3k0dFlQS0swSEVyRDBaWHFhWG9sM2ZvZHdKalZqYTNEM1Ziei1ycTA?oc=5",
+      "published": "2026-11-28T08:07:14+00:00",
+      "source": "Actu.fr",
+      "summary": "Montpellier : comment l'IA peut faciliter la vie professionnelle des personnes autistes Actu.fr"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "«Un raz de marée féministe» : nouvelle journée de mobilisation en France, sous le signe des violences faites aux femmes - Libération",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWnNmLTVpV0Rod0RQN0NWMDhXNUo4YUZaaFFyNDBYOHJQVjdObVhvMVFQX1Q5NkFLUmlMbGF4U3JOOFVsdUZYdHVsWlBPZEJPeU5fSGhLOWxPZm04QVhBc2pCSms1aV9DdV9NNkZ0RWFsZUVCQzFfQTU5M3lWdUFCVXBzMHY5NlJuMlVZeWFJY0ZKZ1c4SUlPMnU3RUpEQWU0OWk2QXczRnZFakJ0R0EtWjUxZVRsbUd0M21KQU51RDBqWHVCUGhNSTd6TVNOcVB2OER4UmdtZ0JHenpVYU10UFF1aEtMWmUxN1BTaHZ0UnNCSnJyeTRpNFVzRGNvVWd2REVRa1BIRW5yaUlfOXI1ekJKaEhZMEoxMmhTckxHTlo3S3h3LWd5Z2Q4bw?oc=5",
+      "published": "2026-11-28T08:07:00+00:00",
+      "source": "Libération",
+      "summary": "«Un raz de marée féministe» : nouvelle journée de mobilisation en France, sous le signe des violences faites aux femmes Libération"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "\"50 % des féminicides ont lieu en milieu rural\" : cette association d'élus de l'Aude veut mettre fin à \"l'omerta\" et \"l'impunité\" qui entourent les violences intrafamiliales - L'Indépendant",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVkV4V25IbURYTU1tM0M5eE9JaVExQjhYdUhCbjgxdGNyckFEYjNvWWM1aGlDc1Z3VFFBVm5IdEYwaGNNaGZoSnBUeDNPNnVCZGR4N3AtRjl6TTRoMUhVZV9JdzlVV0o4UmZMSldBWUhEM1l5bnI1STFiRE01Z2FVaG1INFQ3OVFvOHZRU1VDWFAtUTkxMFQ0UDRhM3BmVkgySlFEblZLbFR6V1JvLV9GNm5aYl9ZNFZ3MURtNjNta2V1X0JuSHZTQVVYSDRQN2tNZV9qRGRuQi05SXlhU3Zid1MwNXhBZE1DT242RkFhWDhyZmwxTHJ5aWFnSkVIQnM3SHFSOVJwWFF1bGZxbHpxZi1UYktoQjVIV09rWDRBRG4?oc=5",
+      "published": "2026-11-28T07:54:00+00:00",
+      "source": "L'Indépendant",
+      "summary": "\"50 % des féminicides ont lieu en milieu rural\" : cette association d'élus de l'Aude veut mettre fin à \"l'omerta\" et \"l'impunité\" qui entourent les violences intrafamiliales L'Indépendant"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Gemini entraîne son IA avec vos conversations : la case à décocher sans perdre votre historique - Selectra",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1gxSXJPS0JtLTdxNlQ0c3R3cF9zMzlKdUxtNzNFYXQtV3dDWnRYRWl5VTFnNGV5MWpqeGV2MmpkMXg5VGh5ekNjQmFOS1Rrc0V5QVRQNncyTUtRVlpSYlRKRklPdEVBM1NSQlh4by0zaHBFMmtwcjczRGUtM1F2NUxwVjQ2S3B4RHBaVFl1UHNOeWRCOGVRakFR?oc=5",
+      "published": "2026-11-28T07:51:14+00:00",
+      "source": "Selectra",
+      "summary": "Gemini entraîne son IA avec vos conversations : la case à décocher sans perdre votre historique Selectra"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Un accident dans le Pas-de-Calais fait deux blessés graves de 24 ans, un homme de 88 ans impliqué - Actu.fr",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVE1PR3oyTzZfbFNvMlktbzZEWG5STENLcXdoUkFva0dRUDNoc29Ub2RmaHJGUHZ2WTl5UDhBTmlDbHhRVk8xYjhOUzMzeFh2MEJrRGR3dGJtS3pKNFlHR21zcFZnUzkxUEw3MkJiVExiT0YzVkQ0Y1doZWd2d1NxMmlyUTZES081TVRzTXRMVEY5OHk2NlVDZ2JKZXVZT0xVUm5XYXRlWk1JcDZBeEE1aS1rUXl6LW5xTElZcGwtZDZQT04teHZuRDNmbDI3SzRHd2MyTHhIOGVoaEM2b2FQcjFjYmRYeExOUUpKaUFB?oc=5",
+      "published": "2026-11-28T07:48:46+00:00",
+      "source": "Actu.fr",
+      "summary": "Un accident dans le Pas-de-Calais fait deux blessés graves de 24 ans, un homme de 88 ans impliqué Actu.fr"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Google Workspace, les agents IA passeront par MCP ou la CLI dès 2027 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYThsdkRjclNxdFpkMXV3eVNsY0xYLTMtZlg2c09qUFdUYWFGd2FJbHMwZy1GODBHdndhU3FiLTZ6VXNzVzRrVnBjbFJLT2F3dnZUVVZ5TFZHQzdVSFUyRzVzaVFzMk8yNkRjRzEwYWZaWjhhNVFLdTBaVWpyd1hqVEZQVUI?oc=5",
+      "published": "2026-11-28T07:42:04+00:00",
+      "source": "Pasquale Pillitteri",
+      "summary": "Google Workspace, les agents IA passeront par MCP ou la CLI dès 2027 Pasquale Pillitteri"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "OpenAI accuse Apple de lui avoir volé des secrets commerciaux - Clubic.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX010NWhvenVLaDVaZEF3cFR1RjI4Q0U4VTEyXzFDY2dUZ2szdHhuZXRIR1pVYmFwU1VIajRieDRreFRKOWY4LTBFRUtRN29CMWppT0pJWUZOcF9ZRXJ0aC1QNlJYQlJKQ0pQc2s0Vnh5VHJJX1pvS1dwYWZ2SHFtNnUxaVJ6ZkVvY3dyc091SUNlNHB0dU5ORDFRRkw1V0pKTmp3LXFCZ1hRZw?oc=5",
+      "published": "2026-11-28T07:30:00+00:00",
+      "source": "Clubic.com",
+      "summary": "OpenAI accuse Apple de lui avoir volé des secrets commerciaux Clubic.com"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUVJYYl9zLWVSZUROQUVya3BHaC1Udnh1N2dCdm1QRDJFYWhfOWc5emdneF9WWW96YVZ1MGRPNE9WTnJkSEhXY2hkS3JfWU96d29SODJHVmpzMEk1cEZUY1ZkbTNGRTVPbU4tTkVaSDBmQmc5dnpGREhvTGFJb2Zia0dYczY4VFVLWTlzanpXUTRjNUhKN2FaM0k3WF9RWmJOM0dEM1h0a3NuYzlnLXIzZWR3VFpUMUtWWm9SU20ycW5WS1RQZU12R09peTRlNEY0WTVTejE5cFQ?oc=5",
+      "published": "2026-11-28T07:30:00+00:00",
+      "source": "Capital.fr",
+      "summary": "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum Capital.fr"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Présidentielle 2027 : les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse des candidats - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQcUppYjdOSDhBRFZQcVJ6dnpic1pYLUh3eWxZMnFZNkFUZDA0UjdmdDhISEctZFhGQ3ZtR0dhSXozaTh4UE5qOU1VX0pRXzk3d244eVFzU0hkNUYzWWtRajh3Qnk0LWtyMk4xVktNNWFCZVUtbDc5dUh2NTBaZEdFVW11NDlfZ1lqb0s4amk3U1ZTSURQclZDOTRiU0xjQXR4VWRZSW4wTzNMaHl0eWZkV0JlR2FETjlZcFRvRDQtWjRnM3lualJabTIwZ1h3TjVPekRzdVdxWEtsa0R6bGNmbTAyaVdDUWltRlA4WEEtOG11ajgyc3phMkg0eDZNZ0JrRkdwSk9hcDViUQ?oc=5",
+      "published": "2026-11-28T07:26:04+00:00",
+      "source": "Sud Ouest",
+      "summary": "Présidentielle 2027 : les modèles d’intelligence artificielle deviennent les nouveaux terrains de chasse des candidats Sud Ouest"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Au Canada, 25 ans de prison requis contre un vendeur de \"kits de suicide\" - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVHZTbXppNjk4N2dmRTBkZ0tVemFza1l3TExoOFQyME1zMF91MFRmRmpaaVFuZjdGeUEyX3l0T0dZRkZpQ0lHWlFmTlE4Z2pROVFMT3c4T2VrUTlWeE91Tmwwa3NYeGtNSXZDeWNpU1lSYjF1NjJKTzFPdWRWRTdpeHF6cWQxNHhuSFU5WFhlSERtTjF5emVVWEVjODF6dlhGNTMySEdqRnFMZTNDdjdnNEdHeTVETmw3N3dkNXAtZw?oc=5",
+      "published": "2026-11-28T07:20:42+00:00",
+      "source": "franceinfo",
+      "summary": "Au Canada, 25 ans de prison requis contre un vendeur de \"kits de suicide\" franceinfo"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Dette française : S&P maintient la note A+, mais menace la France d'une nouvelle dégradation - FranceTransactions.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2NRaGNPZlBRWHVTRWQ1bXctY1h5QWtEUlFZNlVLLTlWOUp6OUd4d01NbmFMRmZDWjdRMVRSSUtfenU5VGpFZW9KZmZ6UU1ZaEh3UXRFbFRaaDlDaVRvbHhsS3hYVmhiZ3RrTzEyR1Bxa1dSeWxnXzJ1ZnoxTi1zc19nVHRRdEdSemc4MTZZNkxwWG5QYVE?oc=5",
+      "published": "2026-11-28T07:13:32+00:00",
+      "source": "FranceTransactions.com",
+      "summary": "Dette française : S&P maintient la note A+, mais menace la France d'une nouvelle dégradation FranceTransactions.com"
+    },
+    {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Comment ne plus être prisonnier des géants américains de la tech ? Les réponses du patron d'Odoo - La Libre.be",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNay16c2VMd2xGQnhTMFdpdFFJTGJVTWlicWEtZDJTbU5UbFRRYzhOX1BPWUlqdk1LZXRSeUpLYU5vWDNITlRvZ29GVnQwZGdCcXRvUHRXdDZEd3pWX2NXUnRISXRsOTMzRUowOXlGX0ZEVlhaaVhvWnZmXzhuOWxtbU9tYUVfQ2loSFpPSWU1Wnc2T19xVlE3UzlNQmczZEJyb0NCYkJWNVhtbUx4cmNsUGlabUwwSUZCbU93Q1FZNGs2RzRqNWlYLUx0OTduMTQwZjlqODBQTFNBY3lWQWY2Nmw2TmJHNUFYcU40LWptdXFrZVN2RGwxQXg3V2Jyc2hKLUE?oc=5",
+      "published": "2026-11-28T07:08:00+00:00",
+      "source": "La Libre.be",
+      "summary": "Comment ne plus être prisonnier des géants américains de la tech ? Les réponses du patron d'Odoo La Libre.be"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Violences faites aux femmes : de nouvelles manifestations prévues samedi partout en France - Sud Ouest",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0NVdF95RGtvcVVsVDRtSDNiSnBqSmRNaGY3dFVxYXNDaXhONXIwRThTNnhlXzNYY0RVTWpNQjAzSkNDdnN3ZkFYa2VxZDFsRTZKZUlCUXU1dGttSjgzM3lVeDBqTTJNYlNydG80ZUJzSUUxWFg5T1JraWdvSng0M3pMb2ZhOWZyek1NMk90azdDUEV0SDRDaG12cTlCMHNjVnlNTzdBMExUbm53N185eVdEbVFNUExMSWdFQmQ0ZGlNaHAxUmhIS0tDX3J2SmhXb19ic0N2M1o?oc=5",
+      "published": "2026-11-28T07:02:37+00:00",
+      "source": "Sud Ouest",
+      "summary": "Violences faites aux femmes : de nouvelles manifestations prévues samedi partout en France Sud Ouest"
+    },
+    {
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Violences économiques dans le couple : une femme sur cinq touchée - Capital.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZWFEaDd4bkVDdFQySDZGR1pwczVGZ29TOHVIaTNiU1JyTm9rM1FmSGFVLTd0em1nZVJkQTBTODg2clRHQ00zSF9uNHpSZjhSdEFya3N0ZHdmZ0NhS1FwOGpzRXZtQzdtbmxCTU1EcDdUTmdLYTFaelI4MDd3WmpCeUdlOXRuWnZhUHp6SnNkZDVOanNPY01vMnNiVkFFSFdqbGlVc1ZtUVdnTXM?oc=5",
+      "published": "2026-11-28T07:00:00+00:00",
+      "source": "Capital.fr",
+      "summary": "Violences économiques dans le couple : une femme sur cinq touchée Capital.fr"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Budget 2027: que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser? - LCP-Assemblée nationale",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDVFa3lfWkZMUUF2SXozdUFCTy1GTDZCX2xIQ0pwTjBwaC1ZMFVBdlgwSkNPekFHM3NFLVpQYTRpYV93ZXRZbDZPWHpBY0xIOWpuOTNGd2Rydk1fcUdMeURsdUxoNXBja3loRDFlV0hyeVlGREhxcWs1QlNyOUNlMFpKQWtZWDJ3cV9PTGdVQ3pOTEtDdzBNd1VkVnZQTG44UDQ2R1haTnJzYVh6?oc=5",
+      "published": "2026-11-28T06:36:06+00:00",
+      "source": "LCP-Assemblée nationale",
+      "summary": "Budget 2027: que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser? LCP-Assemblée nationale"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
       "title": "France : S&P maintient la note souveraine à A+ mais abaisse sa perspective à négative - AZƏRTAC – Azərbaycan Dövlət İnformasiya Agentliyi",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2JyLVhpaUJxcUVreDBZREFETlNFanRzdHVYVlo3ZEphckVzZkpwX1ZHdm1DQUhjVGNqdUhGcS1Ta2pjdmhpOFhtdF9vSTZwU213Zm1RSWl5dXhDYjFXdDVFMDBLOENweDdQLTViaWRMYVU3X2Z0Q2xUdFhnTkVzSGRxQWUwLTFBa3FQbHRpcWM5dU5YWWd3c1FPWWNOZ1BWVTFfY3ZrcTFJbGhSbDlReXB6VDZxQnlnUmhTVEtzaw?oc=5",
       "published": "2026-11-28T06:36:00+00:00",
@@ -20,6 +875,24 @@
       "summary": "Manifestations féministes ce samedi : comment expliquer que les violences faites aux femmes continuent d’augmenter en France ? Ouest-France"
     },
     {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Règle d’or budgétaire : « Ce qui discipline la dépense, ce ne sont pas les règles, mais la croissance économique » - Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZVBadzV6Ny1DWGxidDhVNnRVZGxPWktJYXUxNk9yT2Z4akdNeU53YXJTeWxYbzU1Mzhvc1d0UHZaci0wOWxoVTNwUUI3dkNYT2NmZXNYa0VpTkhGa3JnaC0yZDVlVnpHYXl1VnB3ZU8yeWFDTzhmSDZxTWRoMEk4cVoyQnQxV3ZtLTlJMUV3OXVnOHlsUnVnTjRiVjV1SFBfWldySWk2NXFiTmNxN3UxaVIwOG9RV2dWUV9JTnhyOVFTQUcxallUanVvNUt3b3pHbl9jbkFTV2FVY0FvS296QTEwZ0s3SENaNnFLWmoxN25aYkp3RTVBWVkxRUxsTUF1OFE?oc=5",
+      "published": "2026-11-28T06:30:11+00:00",
+      "source": "Le Monde.fr",
+      "summary": "Règle d’or budgétaire : « Ce qui discipline la dépense, ce ne sont pas les règles, mais la croissance économique » Le Monde.fr"
+    },
+    {
+      "category": "finance",
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Les actions liées à l'IA rebondissent, Wall Street enregistre sa plus forte hausse hebdomadaire depuis avril 2025. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTJOdUQ3ampSSk1vM1hLODhuUEFXZ2xuT1F5SC14VXExdHVVODdXZEd4bHJ4WTg1UV9iREo1b3JYcTV3emQ1SE55cXgyVUZvLXh3MDRwbnZzTlJsc3RXTDJ6Nzc2RFVSb3lWWEVqa2U0SFNOWHBJcHEwODVHSTUteVpGNEtmRE45SEh2bzZzcExHYUNYWE1uN3FjaE9Cdw?oc=5",
+      "published": "2026-11-28T06:13:06+00:00",
+      "source": "Vietnam.vn",
+      "summary": "Les actions liées à l'IA rebondissent, Wall Street enregistre sa plus forte hausse hebdomadaire depuis avril 2025. Vietnam.vn"
+    },
+    {
       "category": "feminisme",
       "topic": "FÉMINISME",
       "title": "Les femmes enceintes devraient subir un dépistage du VIH, de l'hépatite B et de la syphilis lors de leur première consultation prénatale. - Vietnam.vn",
@@ -29,13 +902,22 @@
       "summary": "Les femmes enceintes devraient subir un dépistage du VIH, de l'hépatite B et de la syphilis lors de leur première consultation prénatale. Vietnam.vn"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Allonnes. Cérémonie contre les violences faites aux femmes - maville.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd1dfOTNSc0NHc0RONnhuY0twM3ZLU3AxenQ4OS0yQ05qRUFDSXByXzZhMkUzTXJhQ3UwaHZvNkQ0Ny1aWUZacnliUjJfYUpTVF9JZEN2b1JqS2pJZ1J4aWQ0aVhWT2lTRjEzVzZodDV4QTRFRzhlZVFVLTVRdHpLWUdNUUlsNXBCeEt6WHpnYU5sUXczTlBZTzljR1Ixd3RpeGtoTzJPNlNWQW5zSWVzbjRkalNUR2hCUUE?oc=5",
-      "published": "2026-11-28T06:02:00+00:00",
-      "source": "maville.com",
-      "summary": "Allonnes. Cérémonie contre les violences faites aux femmes maville.com"
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Le jeu trouble et dangereux de Lecornu entre fake news sur LFI et raccourcis sur le mouvement lycéen - Le HuffPost",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWEZtdzlPUVplcmh1UENBNE1ac2dsQUh2OWs5M2tScTdLT2E2eGN4Z1ByWG1wbmtZYnBCRVUwbFl4UjhyZ2dDbHBHVFRBLTN1UXVNcVBXbFF4ZTNBN3V4NXRRbUpVVWtyTlQwTzdVMERNOWNwa3JEVllHZFBLcjBEcVhzdjNwdHhMSGJPekhhQzBmZ1JpMHhOWWpUa3dxRk5aRGpGWnQ1dVdYYllKQjVVT1B4UGlZMXJwWXNrbEdIemxQaVVfLVpCM0pwUzI2RlRWU1BlUjFFYnlZZWozd2wwWE4yVjRxR3djR1lFczhfSnhSZw?oc=5",
+      "published": "2026-11-28T06:03:02+00:00",
+      "source": "Le HuffPost",
+      "summary": "Le jeu trouble et dangereux de Lecornu entre fake news sur LFI et raccourcis sur le mouvement lycéen Le HuffPost"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Copie privée : pourquoi le Conseil constitutionnel impose de revoir cette loi importante pour les auteurs calédoniens - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT2lxSjFZd0hBclNZNUlXSmNYbVdNdEFxakdKNzlabFl0NUt1a1Q0NElKUk9uN3VsTlNaYlVUdVRYU2xnV1lqZC1WLTY1TGhrSmtkN2RhRTFRZFJ6VWYtR1htMS1WTVpCdWhCdzZhMDlyclJPdF8yVlpRdXpaMHhZX3cxRUxFbTB3SjBlOHgwMlJzMGRGbEZKODBFeFUtSk1KTVcwMWozM3RWTmZFZ24zRFZXbkxwZ09DUG9qRThlbkdjOEVWbnFSMks2NF9TREk3NGlrOGhJRHNRM0VJNVlrejd2SVJZdzhsS3pydHJmQnFSbTgyTWdJYl9oTWs4VGNtMGlGTFZ3?oc=5",
+      "published": "2026-11-28T06:01:52+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "Copie privée : pourquoi le Conseil constitutionnel impose de revoir cette loi importante pour les auteurs calédoniens Outre-mer La 1ère"
     },
     {
       "category": "feminisme",
@@ -47,22 +929,22 @@
       "summary": "« Que faut-il encore faire en France pour être reconnue comme une femme compétente ? » Valeurs actuelles"
     },
     {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "\"J'ai voulu aider\". Un quai de chargement, un conteneur, des voitures volées : l'agriculteur de Plumelin remis en liberté avant son procès - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNdHpRUTJ3eDB4VVNseTVKX2JqYUVKWXdUeWg2bUZPS2k5ZjQ2OEM3cjY4bXozX1pwUnRxN3RMdUtVMmtISTdkakVyaTF3bzZweU1VN2FLWm4wUWduRzh3b3BQa1ZOTW5DTXNsREE5N2RxUnM1Vk1odTBRMFUwZzBhRVduWDVZaWk0MWxyclI5RzJJbUttajRhYkZwdE9UZEpYTDEwRWpnYWRqMi1GeDN0WmRPcjdvSDlSLWI1WUVZcXI4c2RhZGhhQlJwQkpCYms1MXJQU3RMSS1yREQwZDlhUzlTUDQ4SGZJOUo0dlliakNicHJlUUc5ZUJDS3N0MkFka2o2NjUxY3EtTl9xS2VSNkpiWEVmUDVaSldHSVVYSEltcEcxUEpNOWRjY1dsY0Fz?oc=5",
+      "published": "2026-11-28T06:00:07+00:00",
+      "source": "France 3 Régions",
+      "summary": "\"J'ai voulu aider\". Un quai de chargement, un conteneur, des voitures volées : l'agriculteur de Plumelin remis en liberté avant son procès France 3 Régions"
+    },
+    {
       "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
+      "topic": "FINANCE & MARCHÉS",
       "title": "Hermes intl : En chute libre depuis le début de l'année en Bourse (-40%), Hermès risque encore de souffrir sur la fin de 2026, les analystes tablent sur une croissance de seulement 3% - BFM Bourse",
       "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPOWh5QWpESE0tRmlsbXJwZFRuQnFxN2tuamNxR2JhdV9VNTF6SVB4S0hQdHpXa2pUcjZaTW9PX3JsZ3djWHBtZmo5T01KVnZVN25iNG1tZUlyU196RmFudW9XQkdBSHZteG5iX25fZ3k0NmJzRFJtQ0o4cFd3VFhLME9UaW16c2ZKZ3VrUWpjX1RibUExYzd1RWFKdDhrUl91Q3o1UkFOU0RESlE2aEwzWE1kY3RVYTdtUDlVYTVBcjg4LTR4cGRpR2xDZnJDQkFaeE1XOG5hV2l6VnBicV9ScVRyWjQ3QTM2Z2lOS1JrbmZsLWVQS3BmelRyM01ieFVWWXlwdVBUVjBVYlRYeUR5clRTTEZfQ09FQ29KcXBUMjlkVVJmeGh0ZUZiTWs2MDlZOHcxSUJNX3lkaGlXZHJycFJReEpoS0hub29YenJ2YkpUcHJqNEhKc29VajNzVW9ZQ2xlbXZvNWc3dw?oc=5",
       "published": "2026-11-28T06:00:00+00:00",
       "source": "BFM Bourse",
       "summary": "Hermes intl : En chute libre depuis le début de l'année en Bourse (-40%), Hermès risque encore de souffrir sur la fin de 2026, les analystes tablent sur une croissance de seulement 3% BFM Bourse"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-      "published": "2026-11-28T05:53:43+00:00",
-      "source": "Boursorama",
-      "summary": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ Boursorama"
     },
     {
       "category": "tech",
@@ -72,15 +954,6 @@
       "published": "2026-11-28T05:49:50+00:00",
       "source": "Stéphane Larue News",
       "summary": "Cloud One : des pirates infiltrent le cloud de l’US Air Force, radars et munitions en jeu Stéphane Larue News"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3X2xHSUdDQmNGajdkdTRNUXZFZU5tTGpDcnFUU2p1S2JucGVpYVFrbTNuSk1Vc2hiYkx5VjJlZU9yYnZVVThpT2o1NG01NGxfR1E?oc=5",
-      "published": "2026-11-28T05:48:34+00:00",
-      "source": "Boursorama",
-      "summary": "VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris Boursorama"
     },
     {
       "category": "tech",
@@ -101,35 +974,26 @@
       "summary": "Réveil Courrier du 28 novembre 2026 Courrier international"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-      "published": "2026-11-28T05:16:39+00:00",
-      "source": "Boursorama",
-      "summary": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris Boursorama"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "La procédure Dublin en France : le transfert vers l'État responsable, le délai de six mois et la fuite qui le porte à dix-huit mois - Hassan KOHEN",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTVqOUNOcUtqM3MtaHRVUF93Q0toX3FLZFpKNlJ2YjdJMHdvSVdpZm5mLS1IUmI3SUd2RGI2TzBjalFQdjl2cEIxYk9kdWR5ZFN2dEcyZ0xhVlN5RWFyWC1pOE5YWXFhZVFCVnVidElJWGtXVFlNWm1PcExIYktWVVlWNDEzZGJlczI5UU5ac3FEcG9HeFhQcko4V2dYNXFRY3pyVzYxZw?oc=5",
+      "published": "2026-11-28T05:40:00+00:00",
+      "source": "Hassan KOHEN",
+      "summary": "La procédure Dublin en France : le transfert vers l'État responsable, le délai de six mois et la fuite qui le porte à dix-huit mois Hassan KOHEN"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "\"Si un jour tu retrouves une vie autonome, ça sera un miracle\" : deux ans après son grave accident qui a failli lui coûter la vie, le phénix Cyprien Sarrazin retrouve la compétition - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNOU5CTjkyRU1wNGlfWmJLa3NCS2VBUzdXZkdGQUh3V3NONTQtOHJ2RVN5Z1lVbG01OEdkNjdkZzV2dVRYaVVBaU1EMFhMNXNYT0tZZlVEUEd1bElyRWM2bUctaDgzQTJ3bGQyNmFRQzVXZ0lVSDFjZHQxazdWejlCbS05U2ZueWd0Rjd0TXFPVEhQTzg5NnJxTXhjOU5mV215Q3pIdkc3R3FGTjhMaDl3Vi1rNjBTb0VHY1c1NFNIRzY3UTNHZGwtalhoeFE4X3JfWmljcHUxQ3UyUU1qNVVWaXdkV1lJd3dfZ1RWdWhNWVZDRmpBbWZsN2pueks3WHY3cUF3X0JVd2syeldPOG5QU0gzc1Byamd3aDhncFNCVkJCVG11OGEyNm52MzBuQzRkY0ZrXzc3THYtTTF3Y25RenBXZ3k4VHREUV9GZ20wZ2pNN2FQR3FjR2dEeXQyblg5QkdB?oc=5",
+      "published": "2026-11-28T05:15:02+00:00",
+      "source": "franceinfo",
+      "summary": "\"Si un jour tu retrouves une vie autonome, ça sera un miracle\" : deux ans après son grave accident qui a failli lui coûter la vie, le phénix Cyprien Sarrazin retrouve la compétition franceinfo"
     },
     {
       "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Gabon : 407 milliards FCFA de créances reprofilés en titres du Trésor - Africtelegraph",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY0lMNV9VZXFNNzczUFVUcm9qTjFfaHk1REhMakVSNWlaTTNfVVIwU2hCcUtWSllOemlERTc4UW9ScFRqNEVJR1RWaV90c0luSUJFSE1uN3lsc1dGSGRTaVFORnYzcVNPZ3Z1cFB2LTB3TjhtcHVoUkNvdk1aZ3ZxajRaZm9WSk5VSmJ6cEZlc053T3IyektRTzB6WW5IaTdzaGc?oc=5",
-      "published": "2026-11-28T05:15:00+00:00",
-      "source": "Africtelegraph",
-      "summary": "Gabon : 407 milliards FCFA de créances reprofilés en titres du Trésor Africtelegraph"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-      "published": "2026-11-28T05:14:58+00:00",
-      "source": "Boursorama",
-      "summary": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
+      "topic": "FINANCE & MARCHÉS",
       "title": "Électricité : en 2028, EDF, Engie et 7 autres fournisseurs devront proposer un prix qui change toutes les 4 heures - JeChange",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDdVWXVUSFdoZlBaSTdvck9LNlJhVmNRREcwX3dwZHBuclRRMG85Nk9YemlOQnVWUF9pMV9OZnV4TWl6bXhhR2hkcnpJNW1fekxxM091VTNad0lCSDhpVzgxVTdJMnBXUTlwRk1QZFFlLVlVM2JiY01VS0tUdHNhNHl4dEZZT0xqTVVVa0xzdWtFM1ZMNXZtQ3A3X1g5bmd2Rlp2NTNoa2t0VmY0YzlrNUN5WENIMFV0Y0E?oc=5",
       "published": "2026-11-28T05:14:00+00:00",
@@ -137,20 +1001,20 @@
       "summary": "Électricité : en 2028, EDF, Engie et 7 autres fournisseurs devront proposer un prix qui change toutes les 4 heures JeChange"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-      "published": "2026-11-28T05:03:21+00:00",
-      "source": "Boursorama",
-      "summary": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris Boursorama"
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Alternatives à Gemini, gratuites, code et images - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb1FFRGNMblNHSzVqbW5PNndMR3JXbEx1VlZabTQtdEZVS3o4ZlVnT1ZsRm1wYXZkWElMUV9fSU9FZ2k2SlVndUI4dk9UNDBUc2hNX0pJbUhHd3dpd1QtYm9LYU54T3lqUFAxemNyVjRhY1E1VkJoYlJqb3JOTkN1cVRFLTduOThmMzVOZFk2b0xTdmNKb0huYWNPZXFvWU5SbzN0VmdjazVKRHlGRUYzemFZUDFmVE9WMlBFWGYyMDFKNnV3R2c3M0pETjA?oc=5",
+      "published": "2026-11-28T05:12:40+00:00",
+      "source": "Meteora Web",
+      "summary": "Alternatives à Gemini, gratuites, code et images Meteora Web"
     },
     {
       "category": "politique",
       "topic": "POLITIQUE",
       "title": "Guerre en Ukraine : Kiev assume l’extension du conflit sur de nouveaux fronts - Le Monde.fr",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdFRrQVpyaEMtc05wRGc4LThpcDZZR2hrSlpWMS13Y0hEdTE5djE1cjdwRHp1WGtXTUR3Ul9xN0p4UGc5LXkyYVhudno3dEh4QndLNWtPU2xMZXRRMVlPcFdsNUM5ZjVfWWdNUDVGU1pSbE1LMm8yOXR2aEVoSmZwRmJrektraUl2NkFkbWEtVjdncFlwRW9CSXBjZlIyU3NwdGVCUW9OWlNoVXhGUGMwdEY4clp4MWxjdzU4Q1prcXlxZzF3NV9kMldnVkZPUV8wVGZEWUhJX2hTVHNMVTdlbWlUaw?oc=5",
-      "published": "2026-11-28T05:00:14+00:00",
+      "published": "2026-11-28T05:00:09+00:00",
       "source": "Le Monde.fr",
       "summary": "Guerre en Ukraine : Kiev assume l’extension du conflit sur de nouveaux fronts Le Monde.fr"
     },
@@ -164,31 +1028,22 @@
       "summary": "Tiers-lieux : l’avenir du lien social s’assombrit La Gazette des Communes"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
-      "published": "2026-11-28T04:57:31+00:00",
-      "source": "Boursorama",
-      "summary": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris Boursorama"
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Grenoble : deux nouvelles manifestations samedi 28 novembre et mardi 1er décembre 2026 - mesinfos",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOENSR0poa3ZCSG52VEEtTHJkUEpsbmtrX0xGREdJVWZyOWFFWGJ1SXNaOTBkOE5LZEpoM2dwamVjRWlmblpIS3Y3MmMwNGdCdTlZaWM3anVWN1ZIejBkVXoxYk84Ri1obzNMOHRncXZuTmNzQi1QcDY0SWVhaHZIbmE5emtjTUxUcm1QRXJ3MUpBbUZBMEo2dG0xVmRNUUlZQ2pzMndRR0cyRXBMRkRjZEdqUURObUxWaGp3NzZPelRSSEc5a05tT2dDbw?oc=5",
+      "published": "2026-11-28T05:00:00+00:00",
+      "source": "mesinfos",
+      "summary": "Grenoble : deux nouvelles manifestations samedi 28 novembre et mardi 1er décembre 2026 mesinfos"
     },
     {
       "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Norme Euro 7 : ce qui change pour les voitures neuves dès le 29 novembre 2026 - Roole Média",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNODNBU190UzNaaFc4dmhRRUlrNWotTHgwY1FJUXAtZ1NpcUVNSEFYdmd4NkxVQ2ZQclRpdGFmZGRjZkRjN3pEazNucHFYdXZyb2c4VjIyc1BaZEw5TzhNQXhOMmJ3SW55akFBV09Gb216ZUQyN2o4d2hZT1V5R1BObjh6dk5nZlJCdUUyZ0lmU3kzcFpkeVZBUEFpNzdobWxLeThncmxyalVGQXRkU2pTZ1hLbGstZ1Z5SGlyTGFReng5dw?oc=5",
-      "published": "2026-11-28T04:39:59+00:00",
-      "source": "Roole Média",
-      "summary": "Norme Euro 7 : ce qui change pour les voitures neuves dès le 29 novembre 2026 Roole Média"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "TESLA Cours Action TSLA, Cotation Bourse NASDAQ - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kTGgwYk5pRXFadTRrWE55LXFBNVNmQUp2N2JxcTJJWnhpN2tteGg2NnVkT1gxWjBhVDRPNGFEbVJIdWxtVUFfZ3BUQmZtOEk?oc=5",
-      "published": "2026-11-28T04:37:36+00:00",
-      "source": "Boursorama",
-      "summary": "TESLA Cours Action TSLA, Cotation Bourse NASDAQ Boursorama"
+      "topic": "FINANCE & MARCHÉS",
+      "title": "Chamath Palihapitiya alerte: l'IA pourrait pirater le Bitcoin - Bitcoin News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcV9Uem5nZ3plbklJN3J2bndyb1I4Y3FXSEdEY3pTSG5CY2RuRlhaYnkyS2tXY09uTndGdEV6SHlKQnJDU1pFQ09EZ1R5NHdoaGpNaGE0RFhsa2I1dXFTcUFzVjVtOWdrOFhrVVI2cE96MWswZWFGV2dadG5COHFEbHAzZVZhUDJJOTNQTEp6WDlsQi1TMnN2UWtXR0Q1T1U?oc=5",
+      "published": "2026-11-28T04:32:00+00:00",
+      "source": "Bitcoin News",
+      "summary": "Chamath Palihapitiya alerte: l'IA pourrait pirater le Bitcoin Bitcoin News"
     },
     {
       "category": "tech",
@@ -209,40 +1064,13 @@
       "summary": "Anthropic nie avoir entraîné Claude à saboter le travail des utilisateurs Unite.AI"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Injective exhorte la SEC à autoriser les actions tokenisées en bourse - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSEZFZEV3c200eU1rdHU4X3ZKSjRWSHJMcXlNOWJJcVFCVnd5eWtpR3dhT3NWSUZYU0d1UG95TWJHRTEwM29KanpJU2h4b1ZUZmQwN21hdm9ldjlQMTJFMGx2OXY1OXJMZDlYbjRFSndGZXJ3N29Fdzh4d1kyMUlBMDNlYlZRMFlNaFd4XzRtVlMyemNodXlXZTRyOFV1YnpsUHNtQTZENW00T096ZHlsbjZITGdlTE9oS2N3?oc=5",
-      "published": "2026-11-28T03:47:49+00:00",
-      "source": "Bitcoin News",
-      "summary": "Injective exhorte la SEC à autoriser les actions tokenisées en bourse Bitcoin News"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-      "published": "2026-11-28T03:31:32+00:00",
-      "source": "Boursorama",
-      "summary": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "ELIOR GROUP Cours Action ELIOR, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tX0FiZGt5MC1GeHRYakRfMEhnalg2RkJxOXNzQ3lHZHc4M21vdjZhMW9qcV9Tb1FseG9qUTJVdk1sN29QNnpiN2JiUERRS19aXzBTXw?oc=5",
-      "published": "2026-11-28T03:26:12+00:00",
-      "source": "Boursorama",
-      "summary": "ELIOR GROUP Cours Action ELIOR, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-      "published": "2026-11-28T03:26:11+00:00",
-      "source": "Boursorama",
-      "summary": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris Boursorama"
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Le Maroc a de bonnes raisons de s’intéresser à David Lisnard - Le360",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0Myc3hfTjNTMzdYNUR0eks4NU0yOEw3Q0dnZEExVGhnc1hsc2hXRHFGMEZhMDIzaHpBNWNIVGZLTl90YThORmxFcS1JazVLZGk3YXoyRTRrbW1ZUHdQMS1EdXdpcFZpa0VSZ180eFZJZGVfNVRmOUxkanBCYm1ZMHlsdThjUUw5dTd0ZkJWQWQycnoxM2Q5NTZySm1wR3EtNDJWbHFSUEp3Um0wdkhuaEJXeXVSbk8t?oc=5",
+      "published": "2026-11-28T03:00:00+00:00",
+      "source": "Le360",
+      "summary": "Le Maroc a de bonnes raisons de s’intéresser à David Lisnard Le360"
     },
     {
       "category": "politique",
@@ -263,31 +1091,22 @@
       "summary": "Meta’s Credit Swaps Cost About Twice Microsoft’s and Alphabet’s, per JPMorgan Data. That’s a Problem for Its Capex TIKR.com"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Bitcoin et or : corrélation à un niveau record, selon Galaxy Research - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTm9uODgtTVhhdlM4ZlhGamhYekJSdlM2MkV0M2lqSzZCMFdJTEpSRlVRbHQyeEd5bnVFZ25tWjlNSm5nc2NCazJJZGZRX3ZYdGFqMXVnaWc1LXhQZVR1TjJITG5RRWFIRFJ1V2NkYzdsQkE2ZGFweXJNZHduWktvRDVWMVhVLXN6Q212dEItYlhkS3F3blRnMGZINXp5U0VXS0x3VExldw?oc=5",
-      "published": "2026-11-28T02:32:00+00:00",
-      "source": "Bitcoin News",
-      "summary": "Bitcoin et or : corrélation à un niveau record, selon Galaxy Research Bitcoin News"
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "La Cour suprême valide la loi québécoise 21, mais les élus peuvent garder leurs signes religieux - Entrevue.fr",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VOcDVMTjRHUktvczBscXlkSk1nMm5QS3J1Y3p3SndzeEw1Y3NSZHlhR004djZnWFppSWU2STdWRW8tM1IyYTY3Q0dRMGNyNExIUnI2NWxBTERUZWZhTGFuUUpCMW9Sc1M2TkFHU0VWbkJ6REJvZjlxQkhGMHk0ZkFPdU5Jc1E0OGNkZ05qRzl5VTV1V3p4ZDdsTGRLNTVPOXVxaFlR?oc=5",
+      "published": "2026-11-28T02:31:00+00:00",
+      "source": "Entrevue.fr",
+      "summary": "La Cour suprême valide la loi québécoise 21, mais les élus peuvent garder leurs signes religieux Entrevue.fr"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-      "published": "2026-11-28T02:31:28+00:00",
-      "source": "Boursorama",
-      "summary": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Hoa Phat (HPG) crée une société de matières premières avec un capital de 100 milliards de VND. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSGhuX25CZjR6Smtzc0Q3ZkY4UmpMOTJidjkyRVpra1h2eGk2WkdNT2JjQy16OFdLN0ZSdGNxR2tsRmUxUTlJVFE3YWxQY2d3cjlrWFRtamZVOE9rX2NqQ3ZwYnZZdmZxUG96REJyRk1JUzVpZzhsMEZSbGNSZ21ZaTFiZXl6dWZpTmdkRWZ0Zk54VDc2Qnc?oc=5",
-      "published": "2026-11-28T02:07:21+00:00",
-      "source": "Vietnam.vn",
-      "summary": "Hoa Phat (HPG) crée une société de matières premières avec un capital de 100 milliards de VND. Vietnam.vn"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Direct Assemblée Nationale : résultat motion de censure - ina.fr",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPempzTms0VXMweUM4ZjFoY3NQU0E4ZzR0QkVoN2ZIeC1may1tR0dMM09sQXdiY3h2cEFYazNodW1zTVNVNDBfT09TWUhJSjRVemx3SEthNEtLSy1sRGpPNE83Q3dWNkd0WE11X0ZTOVliVGlCSHZrSE5fUVdQeEVIZ0RFX3R2NElpOVdUN1NEZ2NlSHJHNTFnMXNObVFndTdKNUc0cHg0Yy0?oc=5",
+      "published": "2026-11-28T02:27:42+00:00",
+      "source": "ina.fr",
+      "summary": "Direct Assemblée Nationale : résultat motion de censure ina.fr"
     },
     {
       "category": "feminisme",
@@ -308,31 +1127,31 @@
       "summary": "OpenAI, le créateur de ChatGPT et son concurrent Apple s’accusent mutuellement de vol, sur fond de course aux objets connectés Ouest-France"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "RUBIS Cours Action RUI, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Gd2JydjFTVzJmNmtXNkx2UDA2TlAwb1MtWjVtbEhpVEd1QTduTXF1UFZHdHFhaTBCWmN4Wmx6OU5LUTZDdWwzTmJGMUNIdTV1UlE?oc=5",
-      "published": "2026-11-28T01:35:09+00:00",
-      "source": "Boursorama",
-      "summary": "RUBIS Cours Action RUI, Cotation Bourse Euronext Paris Boursorama"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Copie privée : le Conseil constitutionnel donne un an au Congrès pour revoir sa copie - Les Nouvelles Calédoniennes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0wxbUZTRndPZHlMcVBNaTlmYkNreDBtUVhJeFV6NnlJSy01OE8zNGpRY01OZlRzSHhiakJDdHZlQ2xKVUVCc1dQYnNtTmQzekVNZHRwYzVCZ2JWMDFENzhSdU1ucGxjSUprLTUzMjhQOXhKanVWcExhVlUwTTRIaGtqVlROWDhvcHoxeVZOWmQ3XzQ1TG96b21DSTZZbTY5dXM2eTRNcnJWQ2Nod080?oc=5",
+      "published": "2026-11-28T01:27:28+00:00",
+      "source": "Les Nouvelles Calédoniennes",
+      "summary": "Copie privée : le Conseil constitutionnel donne un an au Congrès pour revoir sa copie Les Nouvelles Calédoniennes"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Bitcoin : les baleines accumulent 121 117 BTC, le cours chute de 30 % - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ1Z6ZVdVelgwRmdRaVJwczI1UzNzVGhSa1k5WGpwTnVaNmJqMmFyUjZkMDZobDVMWktPYklmY1hUMDNvbTFJM3RjYmduamtTeU82UDBYUm1uWWVyS3EyQ0d1Q0k5eHFLLUc3cVZpX1poa3Q5clEteXFBNDZHNkswdURXV1VORzdIV0dTUnRLTll4VDZIcDhJMk1rQVZ1aks1NnFTOWV3dmNETVJJa3BaRU1kUm8wVUk?oc=5",
-      "published": "2026-11-28T01:17:00+00:00",
-      "source": "Bitcoin News",
-      "summary": "Bitcoin : les baleines accumulent 121 117 BTC, le cours chute de 30 % Bitcoin News"
+      "category": "feminisme",
+      "topic": "FÉMINISME",
+      "title": "Le monde en images - La Presse",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiU0ViSWF1YXotamdWeDR0aVhoWWVVclFDcGIySkdCTVpHWVVOU25vNm8yNUttbzQzZ1lNZHFpU2QxWWlKRnZGcXRzazAyQXhoU21VaENTMjBpdzZseHk4WU9KSDZkc1ZJeWFFN2FtSWJuLXpHRlZVeFZnQQ?oc=5",
+      "published": "2026-11-28T01:00:00+00:00",
+      "source": "La Presse",
+      "summary": "Le monde en images La Presse"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Trouver des solutions concernant les matières premières et la technologie de production du SAF au Vietnam. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOW5GQXBFdWRkc0RJUFBNamZFVjFIdThUbGVRcm8wbWRSdTZ4djJoQ0NhTkU5ejNyVXRkSjIxd2RIYjZQOHUzM19nYTg0OHMzVWF2YWY5aUFvLXpHX3JKZ3d6ZWh5elpfMGpYa0tJYUtrT0tzZFUxWElycjRobDZsVTJoVVZFM3hpQlhLSDFiMnpZVzAxd2RuNC0yTXBNVU0?oc=5",
-      "published": "2026-11-28T00:33:10+00:00",
-      "source": "Vietnam.vn",
-      "summary": "Trouver des solutions concernant les matières premières et la technologie de production du SAF au Vietnam. Vietnam.vn"
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Basket : le Vautour Club réalise le doublé en remportant les deux finales de la Coupe régionale - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzhqaWlTelNpSWl2MlBlTkVEOXVSYTRXLVdNWVNQdXhQQUM3Ni0wbFpVTWZONTdNcXRwVld2ekx0b01FNERBdDdxdklXU2w3RmtTbzEtZzRONWNRTFBqLVlaMGRSdzAxTW9SWGIxUkh2MjBFZGNralBzZ1c4OUphUkg1YTJicHdaQkhWS281ZmFyYnUwVFlscEdHSHBGR18yazhwWVRRRGNuSmtxc2Rtd2s0TDRJNGpX?oc=5",
+      "published": "2026-11-28T00:52:00+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "Basket : le Vautour Club réalise le doublé en remportant les deux finales de la Coupe régionale Outre-mer La 1ère"
     },
     {
       "category": "tech",
@@ -344,76 +1163,13 @@
       "summary": "Apple et OpenAI s’accusent mutuellement de vol de secrets Le Devoir"
     },
     {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90ZzVod2I0UkczbkNGZnVDSWV4WGhKLURFbVU1dVRSVGNPY3hYZ1Fnb096aG1MZFB0aWFDYXdSRTRKZWRveUU3TnVHdmxVSEpUMDVF?oc=5",
-      "published": "2026-11-28T00:27:06+00:00",
-      "source": "Boursorama",
-      "summary": "ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15WlZRN0ZxanJKSXNxYmE2WlgzcGRVNGhublZBWjhxS2YwT19NSzh1aWYwYWdTWlltRkdiZ3VjRlhvMDlmRFRDTndhY0ctc3U5U2JV?oc=5",
-      "published": "2026-11-28T00:17:04+00:00",
-      "source": "Boursorama",
-      "summary": "VIRIDIEN Cours Action VIRI, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
-      "published": "2026-11-28T00:13:10+00:00",
-      "source": "Boursorama",
-      "summary": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Dakar Bitcoin Days 2026 : cybersécurité et réglementation au cœur de la première journée - Social Net Link",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjFXelFNWlhnQmpCNk1XZDJSeklIVkNWRDlsQ1FpbEJnR0RmQjNYX0xPOVdEWXZXenF0bmNqZDVsc1cyZlFYTVlZWHpGN1pjWW9BVzdIMk1ZRkNZaEdHWnJnQ0FMWHhjUXhCS1RCVTdsQjRZTnZrenpJRDNQN2ZaNnE0Q1dQTGF6SC1qUGlJVkZDVkhKMVkzV3JZQ3RPZXE4VmVkeURKc2lNWUVLdzEyMw?oc=5",
-      "published": "2026-11-27T23:48:22+00:00",
-      "source": "Social Net Link",
-      "summary": "Dakar Bitcoin Days 2026 : cybersécurité et réglementation au cœur de la première journée Social Net Link"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Binance : dépôts de XRP 11 fois supérieurs aux retraits - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakE4Y2pteWFDVFFyal9IR1pGWVNKQmotUFluNi1DcGIzUTdWbnYwWTk2ejgzNk9UYXc4ZnNBX0xQbEE2VHJocGcybFRLMTRSanFGQ1dGdkxOQ3BiOUlZSzRPeVhCV2lXN1gyU2VGQ1FpS3lwVEJBajA1MTVXaXZMQVYtSm1UT1pFVktrRl90eXVjOVZPZWhPUXFxVENGZw?oc=5",
-      "published": "2026-11-27T23:47:00+00:00",
-      "source": "Bitcoin News",
-      "summary": "Binance : dépôts de XRP 11 fois supérieurs aux retraits Bitcoin News"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-      "published": "2026-11-27T23:22:27+00:00",
-      "source": "Boursorama",
-      "summary": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "Ethereum : test « Glamsterdam » prévu en décembre malgré des craintes sur smart contracts - Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMno0RHFPMmVXcGt1Y0FvTVhqREFqd1JwaS1BUDRzdHRhellBVVhtUGNHcHhKRUhCYUZiaWxMdGNMTGNmSUhJbGd5R19rQmlRWHVydEhzV0piTFZXNjJKZXlMWmRtMDF5N3BKWm9oOUY4bG9LcWdxRi1IT3VyQ3R0RmpNejBxMG1UOHpROHNpLVFJU1RjWFQtamdHcTFZN3FVY2d1TWxxb0dWRXY4WlZIZlc4REpIaDBlUEw2U3M4cEM?oc=5",
-      "published": "2026-11-27T23:21:39+00:00",
-      "source": "Bitcoin News",
-      "summary": "Ethereum : test « Glamsterdam » prévu en décembre malgré des craintes sur smart contracts Bitcoin News"
-    },
-    {
-      "category": "finance",
-      "topic": "FINANCE & ÉCONOMIE",
-      "title": "TECHNIP ENERGIES Cours Action TE, Cotation Bourse Euronext Paris - Boursorama",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wMExpbk5zQUNLNEJpaUtlczNubWYwTXV0S1FMamVmR1VkSV9jc3V4dVIzR1JqeEFLOHAxZ1BOVTZZbE51ZExySlYtZHRVWElf?oc=5",
-      "published": "2026-11-27T22:58:47+00:00",
-      "source": "Boursorama",
-      "summary": "TECHNIP ENERGIES Cours Action TE, Cotation Bourse Euronext Paris Boursorama"
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "OpenAI attaque Apple en justice pour vol de secrets commerciaux - Nessma TV",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWlNsWjFzeEVwSFR0M3dRMTkwdC02ZzhlZ1ZacXJ2RmU5aGhCakdtcnlhY2pyWm93Z2ZVU0dnV3l1bmpMaVFBbGVpNl85V2ttYVpZWDJhTnIxOWplRTZfR1lsVFdSYUVqcU9vMjM5SjZ2VUg3Ny1Lb2F0THVBR2ZMb3gzVDEzOHJndHdCQzNBX291ZzNTM1BRZEZjU1FlcFd0anJIYzNEVFZpYVZwaWpR0gG0AUFVX3lxTE5EOVlyMWlpeTNfNkh5T0RmaExuX19Oemo3dXFjN2RFcndPenROQVZBOEp6UFNJX0xDQ1AwdEZFSUNLOEw3MjJWQ2Fidy1xcXE2N1RDLXpUWkl0RzBILTd0NjlDM3h3WDBXNGt3XzB4Q1pwc1QyaHFrTUJwWkltOU9JOVp4a3pyVWk1d1ZJdVEzR0NVZXBqQnNjLVlnd3IyUWNYLUNlbHNjWlJ6dFVPMmdQRVh0dg?oc=5",
+      "published": "2026-11-27T23:23:50+00:00",
+      "source": "Nessma TV",
+      "summary": "OpenAI attaque Apple en justice pour vol de secrets commerciaux Nessma TV"
     },
     {
       "category": "politique",
@@ -443,6 +1199,24 @@
       "summary": "Conférence de presse d’Ahmed Attaf — Afrique, Sahel, Moyen-Orient et relations avec l’UE : l’Algérie assène ses vérités El Moudjahid"
     },
     {
+      "category": "tech",
+      "topic": "TECH & IA",
+      "title": "Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs - La Libre.be",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdnVPdWR2ODlCNi1FLWhjVVVJazhKZFVYNjdlNWUtZzZZSWExUjlxZVo1R2t4dlFIOWxGZGNuV1M3dEZ1WFllZmlrSW5DdkFUZEdrVU9idnBENC1XemVPNDFCYnB6S3lRbEctYlZKclpfTGpjTXVEVGFZZzVmOU5GdWE4ZzE4Um00aGU1THRvQXFUUTFXcFBJSWRjQnlEQ3RwcUpNVXdvSDMyVUJHbFZQLURhSmRxOE51NjJLeG9pdHBLZkdrYkdQTmlUR1BJWDgxR1RKUnIxaHdFSFBQMm5fY1pxeWI0RUFWZ2JJTXRlaTB6REwyWDU5ZzYwNUNWenV3ejRHYWdqUUNnQVU2Q1E?oc=5",
+      "published": "2026-11-27T22:01:00+00:00",
+      "source": "La Libre.be",
+      "summary": "Le créateur de ChatGPT accuse Apple de vol de secrets et de pressions sur ses fournisseurs La Libre.be"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Trafic de stupéfiants : Kalash en garde à vue à Paris, une dizaine d’interpellations, ce que l’on sait - RCI",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUVlIRnBhWGR4cDUxQ3dUeHpjTzFjY25fY1JYV2JZT3Q3SEJ1bE9BN1Z4dG5GZlNGTlRoX3EzVzE1WkpxbnJtSG9YMkVZZnVTZWVUc2ItdGx4T1R3dHNmSDZ5bEd6M2ttNHNmNGRMVnhIb29YeVRrZ1BISHQxWWcwS0sxNDJDRGZtV3ZtY3BoSnRaNmdNZTlpd05VSXU0ZkN0ZGxYS1N6ZDhRS1FVeGphRjVqNldSQnJNSjBpZXJR?oc=5",
+      "published": "2026-11-27T21:45:05+00:00",
+      "source": "RCI",
+      "summary": "Trafic de stupéfiants : Kalash en garde à vue à Paris, une dizaine d’interpellations, ce que l’on sait RCI"
+    },
+    {
       "category": "politique",
       "topic": "POLITIQUE",
       "title": "“Ces relations sont très précieuses” : les interprètes, les indispensables du convoi humanitaire nivernais en Ukraine - Le Journal du Centre",
@@ -452,13 +1226,13 @@
       "summary": "“Ces relations sont très précieuses” : les interprètes, les indispensables du convoi humanitaire nivernais en Ukraine Le Journal du Centre"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "OpenAI poursuit Apple pour vol de secrets commerciaux et obstruction d'accès aux fournisseurs - Daily Beirut",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSjNYaE0xRjkzTWtOMEd6RFNCOExSbmYzMGJEdmdUTjFBMklTUzlxUnFXXzVlcHlFZldmR1V0NjN3TFl4TDZYYXNCLXdRVXR4RnJvS2QzTUZtdEtPRE9HNHVkSnVqdkVVeU15QWxoTGJvNmkzZmRvNV8wV3FlNHk0VVhhajNUSklpdnFsb2NvNTRBdElHb2V4aEJtYTJMc2N4bkREcV9Zb0NDVnEwZGhad2ktWnNZZWFqVURKREFzYmNwZw?oc=5",
-      "published": "2026-11-27T20:34:15+00:00",
-      "source": "Daily Beirut",
-      "summary": "OpenAI poursuit Apple pour vol de secrets commerciaux et obstruction d'accès aux fournisseurs Daily Beirut"
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Meurtre de Sarah, victime collatérale d'une fusillade à Marseille : trois jeunes condamnés à 20 ans de réclusion criminelle - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSkUyV05XTXZ1cDV6akJpeXZvazBxa1hwS01LQUd5TU9RZl92cUhuZlRCNXB1d3RKQ3pkZk80X3pWUFlaRTVrZkJBT3YwVmdZc1NLa3dDRUZFN3R5NXMwcmQ1b3gzQVpRc3JTWEhpbFhySF8yeWFqbWd6TEJ2Z3hnck1FYVFOQ0FhNE1wRVcxQlBia0dSUjlZRy1zbHJjYk5McU9lcG9OYmxWTGVQazhQNHJkbkV4YTk4LW9CM04xSjZ4cXNXams2a3JndGNaZF9OVU5OenI1LXZTTlhkWWxibXUwaEs3NERqUHZkRVVKUDNtbUVZVGNIdDFRNGFabjBIa1dIRHlyVG4?oc=5",
+      "published": "2026-11-27T20:44:31+00:00",
+      "source": "TF1 Info",
+      "summary": "Meurtre de Sarah, victime collatérale d'une fusillade à Marseille : trois jeunes condamnés à 20 ans de réclusion criminelle TF1 Info"
     },
     {
       "category": "feminisme",
@@ -479,22 +1253,49 @@
       "summary": "Rafles de Marseille en 1943 : une requête devant l'Assemblée nationale pour une vérité historique ici.fr"
     },
     {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Un sursis pour la confiserie - Le Pharmacien de France",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PSGtkZmFnVjVqMHU0akQ0akVuOXIzREFPODEzczgtYVB4d3NtZDNDTkROdkVxczRTNHc4dkhMc292Q3d4NzFjQl9TRDhuNFZaMkVpRGdSWkgtNnhNRWdNZWxCZC1BYmlWcjBpTU9B?oc=5",
+      "published": "2026-11-27T19:51:42+00:00",
+      "source": "Le Pharmacien de France",
+      "summary": "Un sursis pour la confiserie Le Pharmacien de France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "\"Elle a besoin d’être reconnue dans le regard des autres\" : au procès d'Emilie König, un expert éclaire la psychologie de l'ex-\"égérie\" de l'EI - franceinfo",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQ2xtSjRpQ0x2SndGaHNGSm16X0VUckx1Q2ZfcHVmaldZc2Vrc09DbjE1ZXNZWUNNYXlXeGtzclVNQnlqWHpmVWpfR3ljSW9oSGVNWXV0bnd6QjRjOW0yVEZ1LXFzdDEtRkFDaDhOX3R5aDE3U3hOWkJodDQtSVJuUUVoaGx5YjNoMkNBQko3TjR1UkI5am8zeEo2WWVTSWNBemtjYnV2cGhKR0VQYUZYOHltOVMwMTUydHVXdndnVFBJZ3FaRGxGUWFCTWNXejd0aEtBb09OU09vX0lIUDhDdTI1V29yRDE4V0h2d0JNdjBYR2drWjNLRnVSUHBoYVpYZE9lWE9IWEVJSXFSb0dQSEUtTlBaMUdfRGE5dW5nZHBVTUxoeU1oVzQ1bEhoWGZPQXRfNFBNSQ?oc=5",
+      "published": "2026-11-27T19:48:13+00:00",
+      "source": "franceinfo",
+      "summary": "\"Elle a besoin d’être reconnue dans le regard des autres\" : au procès d'Emilie König, un expert éclaire la psychologie de l'ex-\"égérie\" de l'EI franceinfo"
+    },
+    {
       "category": "feminisme",
       "topic": "FÉMINISME",
-      "title": "L'IA, atout ou menace pour le travail des femmes ? - Orange Actualités",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHUwbEJ3NWFyelFscHNsai1YemNQRFp0R3Z5VkZxZWxHRHJaRTdXOENhLTNnM0FTdDZISjBWbXp5VEVOZEZwMUVSRVpPWnI2ZXQ1Y0dYNmcxV3ltSlo3U3dTOGdKWW9uNi11TWllSWJxYTJEU2c2SnE5RGNNZElEZHI0Y2hMdEhMaGxPcEpWRlRpWklpMnRxN25rS0xmMERWSDVyQWJ3?oc=5",
-      "published": "2026-11-27T19:17:28+00:00",
-      "source": "Orange Actualités",
-      "summary": "L'IA, atout ou menace pour le travail des femmes ? Orange Actualités"
+      "title": "Des milliers de femmes ont souffert d'hémorragies importantes après avoir été exposées aux gaz lacrymogènes en France ; certaines ont même perdu leur bébé – Free Press - Слободен печат",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV3NsT3BCVEI1WlJFTXVMWXZpYU53VjRyQUhnSThoSGdhdG5qOGItSko2ZV95NjRVcFA0ZVpSVk9PVlFfWmJ0RGJDYWlIZ0NoNTYwQ3JTRGszNFgtOG5ONTFySk93bGROQkE0dHpab2tIeUxlMzB5MEVqQUhoNmYtOUR5UzhJTWp2b0tqbWVVeUtaMkpUc3JHQXdDaldlalRyNDNHN1B5NG9ZbV9wclR5TDg5TkZUdERoZEliaDRMVkZMR21WSVBxSWFfQVJWNHVQcVlyQ1lXVUg?oc=5",
+      "published": "2026-11-27T19:47:09+00:00",
+      "source": "Слободен печат",
+      "summary": "Des milliers de femmes ont souffert d'hémorragies importantes après avoir été exposées aux gaz lacrymogènes en France ; certaines ont même perdu leur bébé – Free Press Слободен печат"
     },
     {
       "category": "politique",
       "topic": "POLITIQUE",
-      "title": "Luca Niculescu, plan pour la diplomatie économique : investissements dans des secteurs stratégiques et soutien aux entreprises roumaines - Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEFuWjM5dUp1T0xVMkl1UzBacHlmemdUNklsc2NTQUZjVUhXN1AzTkFyU2U0cXVsWnp2ZW42TDh3MVByTmp5WkduNXZfSkxERDgzMnZmVGRDN1lpcTFvY3RZeEZHaFpudl9oNkI0WHMzNzNwMEgwaExVa05wbktSaHR1emROemE0Z0RjR0ZuQmJNYlc1c3drTld1dGItcnEtZFVEWk5CSVljeWpPclFzVjNUOTNDTUlPTGpmS21ReVVpbHlZNjVjd1h3?oc=5",
-      "published": "2026-11-27T19:01:05+00:00",
-      "source": "Informat.ro",
-      "summary": "Luca Niculescu, plan pour la diplomatie économique : investissements dans des secteurs stratégiques et soutien aux entreprises roumaines Informat.ro"
+      "title": "Violences sexuelles dans l'UE : les chiffres d'Eurostat en hausse - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXBkR09BaF9oSC05dDNveDBTVmhlRmRmTVkxMXpnT2ZjQmREcXM3dTdLOXVvSEJKT2hRVTBIRGV1bW5KbElSRExyWGctVlJFOGtiU01RSkloTm1NZVpwdEVLV3ptMVVqYmIwNGxwb3dPd3JsWUpKN1Y1M3p3ZjRoam8tc1ozZGFVaU9URV9kMmNEM3dWcjhWcDBqSTg1Z0RzSFBsR1FqZTVyZw?oc=5",
+      "published": "2026-11-27T19:18:00+00:00",
+      "source": "Dosya Haber",
+      "summary": "Violences sexuelles dans l'UE : les chiffres d'Eurostat en hausse Dosya Haber"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Un chef d'entreprise entendu dans l'enquête sur l'arsenal retrouvé à Propriano, le dossier relié à plusieurs affaires criminelles - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPbFJndDdJSmhCNEM2d1N6NFZZamZGQ29XV0x1TXd4X08yVmRWX0VzVVNPb3pXNkttSGgweXVURDQ2enJDM2RoMXdraW1KeDdDVURMTWJDazZ4SUwzNzhqcDJlRXA5XzI4ZDY2amM1eGhrUGk5UUx4S3dLMXc0dGQxVWxwWnhQMXRFdU5TcFZ4VHAyRTBXdEY4eF9wN2p6Y2xEZEpUSFJiYWJLWjMwUWo4SlJlMmJRNGtBck1SSDB2aXM4Z3p6QU00cmg0ZTUwcmVObHQ2ODR1eVJCNkhWMkIyUTV3ZkxZMTlxLVZ0b1hGZmo3UUtQTmsxcUh3dnVIS3FnSG13cG45QXIydEpRVWNHYmZwbF8xUzlSVUVPY1FVR3U1djNqVEtweWJUOVh3R1BGNl8wTHhEdw?oc=5",
+      "published": "2026-11-27T18:50:54+00:00",
+      "source": "France 3 Régions",
+      "summary": "Un chef d'entreprise entendu dans l'enquête sur l'arsenal retrouvé à Propriano, le dossier relié à plusieurs affaires criminelles France 3 Régions"
     },
     {
       "category": "tech",
@@ -506,49 +1307,22 @@
       "summary": "Microsoft signe un accord d’inférence cloud avec Cerebras Dataconomy"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "VBG et santé reproductive : Le Réseau Voix EssentiELLES appelle les parents à mieux protéger les filles - Linfodrome",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWlRJNGM4eVEyZWFDZk9JRHBiNS1yb2poNEhyelhIVmlWdlJfYXpMQWZGYTRqT0JMbkRaUy1oc0VlUDlzQkRIRmc2MWFHLXE3ZmdzVjBJdGVBcmlfdlhQeWhtN0Y2b3F5bjhVM002alU0eGMtajJkTVNKN3FLSXJzMzdWTmFDUWs1dHRKdllfSHo1UUdudjYtVTJweHJtNV9TbFVlRS0tYVJISWtCd1pOU3FBcW9yQ1MwTjZMcW9iR1BpcktsVWZQMnA3endEZVNUR0swdThYZGNWT2c?oc=5",
-      "published": "2026-11-27T18:40:58+00:00",
-      "source": "Linfodrome",
-      "summary": "VBG et santé reproductive : Le Réseau Voix EssentiELLES appelle les parents à mieux protéger les filles Linfodrome"
+      "category": "politique",
+      "topic": "POLITIQUE",
+      "title": "Actualités d'Israël et du monde juif en espagnol - Aurora Israel",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2pLdGNDZ2FYdl9MUVR2Smk1T2Z6bExpdzZuMVBGT1F5Z1hpN3pVMVM2R2QycFFjakpOYmJMVWNBNEljRDhIa2c0QUpFd1NrXzNUT0dKeW8zdzBTUmtYQWJxbDNCRktUeEJES2I2amdFNHlwc0I0ZkFyU0xLWTQ4R0EyYktaQTFtTmstei1nd1pBWkUyVjFOMUd5UHpIYkhGS1JR?oc=5",
+      "published": "2026-11-27T18:17:46+00:00",
+      "source": "Aurora Israel",
+      "summary": "Actualités d'Israël et du monde juif en espagnol Aurora Israel"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Alerte maximale sur le cloud militaire américain après une brèche critique ! - Génération NT",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTGhtYzFzTTNfT0xYSlNXM0Noa0JOMkI3X3lQNmVXSUJtT2lISkZjdjZqbU5WdXJ1dnJ1clo5UnNGeHNtdzZ0UGRBSmp1RE1fcjN0TEZpZ2pyVG1xTEJXa3pWNUE0Ukh4elNFeTlDUkZmVUtDbGxQWkxCdG5BOXB2U2hWMTRfX0NkNk9Cc2lXN2dpbS1YVHVkTTNrbUIxR0tfTDFRSdIBpAFBVV95cUxOTGhtYzFzTTNfT0xYSlNXM0Noa0JOMkI3X3lQNmVXSUJtT2lISkZjdjZqbU5WdXJ1dnJ1clo5UnNGeHNtdzZ0UGRBSmp1RE1fcjN0TEZpZ2pyVG1xTEJXa3pWNUE0Ukh4elNFeTlDUkZmVUtDbGxQWkxCdG5BOXB2U2hWMTRfX0NkNk9Cc2lXN2dpbS1YVHVkTTNrbUIxR0tfTDFRSQ?oc=5",
-      "published": "2026-11-27T18:25:01+00:00",
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Google Russie fait saisir 1,9 milliard d'euros chez Google France - Génération NT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjZGbVRYXy1mX09fejluUS1jeHMzaEo3aHJzT3FBY2hhNlhMRUlBeXMtRzBSdU5KaGcweDkwMGIzWGdvRHBwbE40UlczcmNGQUluSmpoOUF2UzIzdUdiclZHS09XdElhcjJVY1FFWnkwSFBOcGoybWRPblpOUzF5YTBaX29LRmVFd18zemh0NkV1bXZDeE5Hamp0ZFHSAZwBQVVfeXFMT1I2Rm1UWF8tZl9PX3o5blEtY3hzM2hKN2hyc09xQWNoYTZYTEVJQXlzLUcwUnVOSmhnMHg5MDBiM1hnb0RwcGxONFJXM3JjRkFJbkpqaDlBdlMyM3VHYnJWR0tPV3RJYXIyVWNRRVp5MEhQTnBqMm1kT25aTlMxeWEwWl9vS0ZlRXdfM3podDZFdW12Q3hOR2pqdGRR?oc=5",
+      "published": "2026-11-27T18:05:01+00:00",
       "source": "Génération NT",
-      "summary": "Alerte maximale sur le cloud militaire américain après une brèche critique ! Génération NT"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Polsia – Plateforme de gestion des opérations d’entreprise par IA, génération de code et automatisation du marketing - quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRmZSMXYyM0Mxck5nM19LVnMzMjVFZENhNWZqRDRhV1NGUkplU3o4dk92ZXJBc2lNdVM5N21PcEVpSE91X29kM2taMXJDNjJfQnY3YmNmRk5FVGZZQmJXc2kzZDFnS3pSUEg2S0VLa3liUFByMmxJTGd6NWR4MFp1bjVMYm9LWDlyUVlQWi13MXZONHE1X3dYZmFoR2tac0hCd3loYldRdEdwV0dKQ3NUYS1McWZ4N0ZVLUlpZHpvQ3E3eTFDVlVKcFZ6Y0U1Q3RQcVJxUHN3?oc=5",
-      "published": "2026-11-27T18:10:51+00:00",
-      "source": "quasa.io",
-      "summary": "Polsia – Plateforme de gestion des opérations d’entreprise par IA, génération de code et automatisation du marketing quasa.io"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Anthropic lance Claude for Manufacturing : l’intelligence artificielle entre dans les opérations industrielles - Baron Mag",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtdXE1NVJ5N2huc0dIUXE5TGUxMGpuSFRsT3FwcHBydFFUUVhCLVV0emdiemRpNmZJMGk5NzU2UkxBXzNiX3VmZThzSUNYQUp3ZE9aWlpheGxtd0FGLVl1SHZ5dU9NUzQxUldkaW9NZjlQZUlJN0IxUzZB?oc=5",
-      "published": "2026-11-27T18:09:12+00:00",
-      "source": "Baron Mag",
-      "summary": "Anthropic lance Claude for Manufacturing : l’intelligence artificielle entre dans les opérations industrielles Baron Mag"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Anthropic a développé Siren, une \"île de la tentation\" pour tester la sécurité de ses modèles de pointe: deux bacs à sable, 1.700 scénarios et des IA poussées à réussir leur mission en ne respectant pas les règles - BFM",
-      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPVVZBX2xqVldveVNxSWpaRG9zdmxaYnpHM2FZOFI0dDRzaTBfLVBVV3Vrai1zd2NlVk8wMDdvWE1ZWkpvaDhyeGdXcjBtQl9QbVM0eWR5XzBpeXpKRDQxR0F5TmF5aU1sMGpGOXdKQWdPSHdIdVFENmk3ZllQWFNtQl9pOWU5YVpqRVd2Mm50eDJQREdwQ3V2aGs1N085MXVMRWtHdzlPUWhNd1pDYTg0RVBWVHhTQlN4Z3FyeHZuZ1dxb1k4VGNfN0tSUWFiYlFkeVFLS1hacExiM0NWZEMzVm96dlFvaGFYbHliQzNvei1paWhPYkFvbjkzZGVRRXpHd3RfbUl3MFBtbzVxcC1zNTVPMTZPd2J5UzRkLWl0cjlxY0JCVTgwM0pHS3A1YklZY2otSVhvaXkxc2RHTEFVVjREZ3lSdnZoem5MdjFTNDNtdWdNV0N6Z3BuSUpIdFBHNTdtbC16VkdDam5vWXlveVVKajI0WUhMZWpyLTg1M3ZDOTBsYmFlSER1V3h0SndlMVVqQw?oc=5",
-      "published": "2026-11-27T18:07:29+00:00",
-      "source": "BFM",
-      "summary": "Anthropic a développé Siren, une \"île de la tentation\" pour tester la sécurité de ses modèles de pointe: deux bacs à sable, 1.700 scénarios et des IA poussées à réussir leur mission en ne respectant pas les règles BFM"
+      "summary": "Google Russie fait saisir 1,9 milliard d'euros chez Google France Génération NT"
     },
     {
       "category": "politique",
@@ -560,22 +1334,22 @@
       "summary": "Entre Sahara et Sahel, Alger confrontée aux incohérences de son discours diplomatique Hespress Français - Actualités du Maroc"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Violences faites aux femmes : des mots aux actes - Mouvement Réformateur (MR)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcE9aYTUxQWJKdEtPLUtCbW9hTUxPZWJDQjBRNk1WSWFwTnFuR2xMLTRuaVpWTEI0d3hramxENnZUbWtTcU56Y3c4aW9xMUQ2SzhDNldrOU1hb3NuaVVqX29xQUhnY1EzcjJRaWVFMUgyLTZoeFMzbzN3d3ZIUHBGX2VEb01pRnBOWUdQUHQ3REc?oc=5",
-      "published": "2026-11-27T18:01:13+00:00",
-      "source": "Mouvement Réformateur (MR)",
-      "summary": "Violences faites aux femmes : des mots aux actes Mouvement Réformateur (MR)"
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Le parquet de Lille démantèle deux vastes réseaux de blanchiment d'argent en France, dont un à Roubaix - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaDBkSzlYbEc5bHRBMDItVnF3RllFb3hQSFRmemFobnJEM3NNNzQ4aWR5NWZxMmJCTUlESEpFbXFOenNydng3ejNXOE51cjMwcTlLRVRpZV9WSUhBR1N2aGtZOFIxVGZmellQbzYzZFNGWndPblR0NGpmZUtldjhOSWIxMjRnNndPajBFdFgtbDVLaTZRTU1tNU00Y2pWV29qZjNPRXRhWGJMZ0dFS1FUMVBYdGthYW1zMXVqaWZzeXpuYS0wX3dZR3RkbWNVU0xWUTFLbzA5dzMyeDRBcWg1VFhyZlA5WW1Xd2ZGWkdoMHZNTG9FNDh4bnRuSWVoR0c0VmVtTUdydC1SN3Vjanc?oc=5",
+      "published": "2026-11-27T17:55:01+00:00",
+      "source": "France 3 Régions",
+      "summary": "Le parquet de Lille démantèle deux vastes réseaux de blanchiment d'argent en France, dont un à Roubaix France 3 Régions"
     },
     {
       "category": "politique",
       "topic": "POLITIQUE",
-      "title": "\"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes - Franceinfo",
+      "title": "\"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes - franceinfo",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxORGk5SXhSdnlaTjBoYV8tdDBwRllhY19xcmJ4THNwa19LYlBBdG8tbVp0TWd3cms4SU9RaGtYOFhCMWJua2JHZWN2UTZSeVBPQlZFMFpPQ2F3TGZfTTB0cEloZkpaOXRVcDZrYmNqaHpPQmxsY0tPaF9fLVR3UXZBak5sZHAtOV84T2phSU04LUtvLUdwSUFXZzM3X3JtMzF6aGZNT0dPLXJNUHRrSURUZWNuVHlfS3dIV0s2S0R5eEEyc01ncFR2aGF5cXlocURDM1J0T2tzeXRfVzJnS2dVek92N1FTbDI3dUdZUlloNllydkwwT19Rd3FrN1JLM3FoaFg1T21PeWxwQ3BuT1Nzc0pWRUdOTXNKRUpjSlh4NVVONktLTjdMaW9EVzZyZjRYa2dVSUNfcGI5MjRVVDhRZUt6ZTdIUTdmdndpbTZsRTVFTzF3VUE?oc=5",
       "published": "2026-11-27T17:30:02+00:00",
-      "source": "Franceinfo",
-      "summary": "\"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes Franceinfo"
+      "source": "franceinfo",
+      "summary": "\"David Lisnard, les secrets d'une percée éclair\" : regardez le documentaire de franceinfo consacré aux coulisses de l'entrée en campagne présidentielle du maire de Cannes franceinfo"
     },
     {
       "category": "politique",
@@ -587,31 +1361,22 @@
       "summary": "Défense, UE, rigueur budgétaire: comment Jean-Luc Mélenchon est-il perçu en Allemagne? RFI"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Cloud One piraté, des hackers dans le cloud de l'US Air Force - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYTQ3eGhIYV9CUzdXR0MwdkxDZFFZNE1fWTlGV0lDSEZ4Sk1xa1A0WTZMNmdLaEV0N0RqRFpxSzFHUVhaRWhVTS15eWF3Y05fOHdtVUtENlNjR1J2M0JCb1VDMFpsR0RxVlFEa3dWZWNkRzhzMndqTDc4OGZ4Sm1JU19rVzIxb2lZZmQtRWdNSQ?oc=5",
-      "published": "2026-11-27T17:24:29+00:00",
-      "source": "Pasquale Pillitteri",
-      "summary": "Cloud One piraté, des hackers dans le cloud de l'US Air Force Pasquale Pillitteri"
-    },
-    {
       "category": "politique",
       "topic": "POLITIQUE",
-      "title": "Francesca Albanese refoulée au Costa Rica : elle exige des comptes - La Télé",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTN4VGphekhZRjUzbi03bHpfdnhURW83dHpZX0lwZVFfUUhKVHFSaWJ6djIya19qRVdDdWY2dlZXcmUwbEtYWGVZUS13ZmdzRXBaOFpXRk84TkpwcThZVUFmMUR5NXdDYzdPamRvTUlxcXhXXzc1SjE1UmplS2drelN1VU95MDNpcG9nbjcyV0J2bVBVTUE?oc=5",
+      "title": "Costa Rica : Francesca Albanese dénonce des accusations de terrorisme - La Télé",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZEZwQVA4aExjR240cGZZWV81ZTNOaUROMXlzRjlJWXgxT1phMmNWcmlQZlBTMG9mWngzd2doQjJqcDR2TXRSM1FabG05TndBbXotakMxcGV1ZUZSNlR6dWFVc3A5dWQ1N0prSnZYNkJrcGdGb0lpWWJpNnk5NWFnY3lpUUtQbWNWVXhtVWxB?oc=5",
       "published": "2026-11-27T17:21:00+00:00",
       "source": "La Télé",
-      "summary": "Francesca Albanese refoulée au Costa Rica : elle exige des comptes La Télé"
+      "summary": "Costa Rica : Francesca Albanese dénonce des accusations de terrorisme La Télé"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Un banc rouge « à la mémoire des femmes victimes de violences et de féminicides » inauguré ce vendredi à Saint-Laurent-du-Var - Nice-Matin",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQYVdTd0NwQWxMb3Uwb0c0NGsyNVVlQ0U3TnZudGREZkdxamRBdzJPZ0VjbDFjRUdITHExT1lvTldFYU9nQWNEV3QzbjNsMEwtZWpuTHpYVFFxcTM0RHA2elFIeG43akFTcGFuNWJZeU93aVd4N2haSjJxRGR6cm1BNV9tSm02SF90OEhxR0YxcGR6aEphclhEZ0JMZERoOTRrUTlhLVhuTGR5ejhBYTd2WE1WSGZrcnZwSzI5SzZLaFdza3hKYndFSHRlNWlZWkZaUzRBcU1Ubl82WXpBOVk1WmVFUzRaN2FXMVJpX1F4YjF0ejAzeXhv?oc=5",
-      "published": "2026-11-27T17:15:05+00:00",
-      "source": "Nice-Matin",
-      "summary": "Un banc rouge « à la mémoire des femmes victimes de violences et de féminicides » inauguré ce vendredi à Saint-Laurent-du-Var Nice-Matin"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "L’homme d’affaires mettait en cause la légitimité du tribunal : Vincent Bolloré échoue de nouveau à faire annuler son procès pour corruption - Le Parisien",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPRF9CNXFlc2owRjNqaTRWVjFVQmxIYm9PZnNKYXBnQ21BM3A3YXhMS3VFcXlXdjdKOW15WEZvcnRhbGZ1eXY4ODZjY2FPM0hLMDd6SlV3bUFDZ2d5RnFua0pUZy11R0s4aE9zZ2tBSll5TWpyV2tTUWxIR2dXLXd6bzZlSzdjcm8zbWpaeUVWRWFVZFN5SjcwZ0NOaDFMYlloby1UWmFhUDQ2ZlhaaXRzYjluUEVEd3Zkb3JsY1RodnN5RjFYYk54TVZJdmtzUk9SQlBPMXdHdExzV2U5clZmXzZsNmNMWEpob3JTM1Jyek9hWlZyTzBlVU1hdTE3dmE3WVlwQ0xSZDNjZmI5dmNSa0EtTDZXWEFBZUlqb3dWcjN5STlTRmFVX2RiV1dYaDJQQ2twaUExVllVMzRu?oc=5",
+      "published": "2026-11-27T17:10:33+00:00",
+      "source": "Le Parisien",
+      "summary": "L’homme d’affaires mettait en cause la légitimité du tribunal : Vincent Bolloré échoue de nouveau à faire annuler son procès pour corruption Le Parisien"
     },
     {
       "category": "politique",
@@ -632,13 +1397,13 @@
       "summary": "Hellfest 2027. David Lisnard candidat à la Présidentielle, est-il un hellbanger ? Plus depuis «quelques jours» confirme Hellfest Productions Ouest-France"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "“On a fait une erreur de facturation” : OpenAI rabote d’un coup les quotas de ChatGPT pour ses abonnés payants - Les Numériques",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRXlLS3BMSWJUaTN2Mk5JTmlZV1YydHIxYWpSMno5eHN3c3NJVXRiWVZIU05fNDZFUUxHeEVCTjNRRFdjLUZIeGt3RGFDcUY1LWtITmtFbHRKYzFJOWFYalVSMTFVc1Y5Z0hYbTBCU2RqcjMyeEs0OTlxTW1VdkpfMHBwbDFqSmk5VkZGQWFCd3lxM0VQOThCN005VmZucWtuYTNwaHFwRW5lYjNmZjRYejY1a0JQYlV2emRkMlNtNXBPSkR2eG1McTZlQkZmWmxVN0hZ?oc=5",
-      "published": "2026-11-27T17:04:00+00:00",
-      "source": "Les Numériques",
-      "summary": "“On a fait une erreur de facturation” : OpenAI rabote d’un coup les quotas de ChatGPT pour ses abonnés payants Les Numériques"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Chahinez Daoud : la cour de Périgueux confirme la perpétuité pour Mounir Boutaa - Stéphane Larue News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnczUEtGbzFyMWtlZ3pGd0V6eW1PdXp4MUo5NHZzMDhOMXd3ZEVNbm5BY2MwSUtPRF9ZUEJYRFFlZ1Qwa1hwSDJvNkFmaU5RR0ZPRjI4d2hjZW5MeUFXT000SmVORnpQd2o4NlBKNWVCdTBleFh4dFVvdHJqX0V0bTQ3cFlKVWVLaXpXRkQ3UGVpbThQUWxZNzgtMTJESHgzN0xFT0Y3VQ?oc=5",
+      "published": "2026-11-27T17:04:18+00:00",
+      "source": "Stéphane Larue News",
+      "summary": "Chahinez Daoud : la cour de Périgueux confirme la perpétuité pour Mounir Boutaa Stéphane Larue News"
     },
     {
       "category": "politique",
@@ -652,6 +1417,15 @@
     {
       "category": "politique",
       "topic": "POLITIQUE",
+      "title": "Le gouvernement français pris en étau entre policiers épuisés et étudiants en colère - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRTdpaHFJWmd2QUNVaXNDZkFTTERveW94b24wZGU1U3QwRXdsS1JBWFpDei1MX0hpSTkwYlhjMndLRzdmTmp0T2xBd2ZYMjByemRubkRwU1RBdmxyaHlvYndzTFB1ekV2NXdBelRBN3pBeFZ2eEtpQkVYSlN0cU4xcVEwVk1PWGVKTmVINlhPZW1WS0MtZ0p3Vy12RmluNFlEN0JuWFBfZDMzclBTa3c2Mzg5NG03T2s?oc=5",
+      "published": "2026-11-27T17:00:30+00:00",
+      "source": "Euronews.com",
+      "summary": "Le gouvernement français pris en étau entre policiers épuisés et étudiants en colère Euronews.com"
+    },
+    {
+      "category": "politique",
+      "topic": "POLITIQUE",
       "title": "Invité international - Football: «La police géorgienne n’a pas fait preuve de retenue» contre les supporters du Besiktas - RFI",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcVl3ZnprTlZwOW1OMXVhcWNnRHUySkNLbTJDNWpaVE1ENEFSR0hLQWFmWnBmZGZYaDh6SVJQbF9LZEUxZmZNWEFxNHJ5V1FpeXJ2Sk1XV0JxWTBMejl0SkRSUXR5WU11TlpNMFNqMDliRXFEVFdFTjVObm54THVsYnVva1FoV0otVkxMSVhEZ3F6UXpENWFfQTJsRktGWDBjMGRJQl92MG9oM3d1RXVDbFhuS3RWQzRfa2JzSnVMT19VRGFkdWNpODhFb0NHX0dmNmZZc0pZYW1sWUFBLVhnM2x5QmlnQ29fLUtPREg0aE92dFBJckNFYQ?oc=5",
       "published": "2026-11-27T16:57:20+00:00",
@@ -659,58 +1433,13 @@
       "summary": "Invité international - Football: «La police géorgienne n’a pas fait preuve de retenue» contre les supporters du Besiktas RFI"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Yoodli – Plateforme d’entraînement aux compétences par IA, pratique de la conversation et coaching personnalisé - quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcmE2SkxIaldQNVhMUEpFWVp6MW5DZ011cG4zVWd4dktTRzVtMGFRM0JjaDlYNG0wcXByVWt6T21QNlVOV0xzblg3OWpHeW5SZjRVVERwSXdhZ3N5R28wU1p0ZDZfRnV1N1FLQ0h4TVIzQkxWc0ZVZEZwV1dhMlQ4VWtFb3pZM2xaVlMyTzhQcUpaT0YzaTFQMDFKcGVQMnJkUXZic1Z5OEVwbnNPT29Fb3E2aExOU3haY1BDTnR0MldENHRZNE1rb213dWp6TTA?oc=5",
-      "published": "2026-11-27T16:50:25+00:00",
-      "source": "quasa.io",
-      "summary": "Yoodli – Plateforme d’entraînement aux compétences par IA, pratique de la conversation et coaching personnalisé quasa.io"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Mort de Jean-Claude Vannier, “l’arrangeur des arrangeurs”, dans l’ombre de Gainsbourg, Barbara et Brigitte Fontaine - Télérama",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZzU5SFlJU2l6SEZVaGx2OTRUbzMzNUVTZGtGQUdFYk1PelN0QW53Um92dU1aOUFzZ1AyU1NBelRxcHRwZmw4M1VxTl9EOFRwaDZpQXE3eVhERm1LRVBvcm9mQ0NKUlZPVTFGN3ZNSFJ1VmJUMW5ta0kwYUtReklnOVVqSXl6ZlhmSlk1bVBXNGhWdWlZdzdtWldvT3Z6R0JNNjZhMkpNUzRzRlhWNnhEajBRUEJrdm9QREtaNG55Qi1ibXk0TUpYNzA4LVByYnVQbExRMnpBeEp0U1Z4b05ncFdsRU93a2pScFhuQnpNV0M?oc=5",
-      "published": "2026-11-27T16:50:12+00:00",
-      "source": "Télérama",
-      "summary": "Mort de Jean-Claude Vannier, “l’arrangeur des arrangeurs”, dans l’ombre de Gainsbourg, Barbara et Brigitte Fontaine Télérama"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "On vous explique ce qu’est Éclats de femme, cette association invitée par le maire RN de La Flèche - France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQR1NYLXlTYkE1bk1GV01LRXFzQTBwLUh4TThjUGZNaXFmYk5zN0lLa0cyM210Y0o1X0lyN2x5aDh2ajBTR1czemo2YkY3LTlSOVlHSG5kWE5KTHBVT3BKVzlLZzYzNHBiVFlTbjVfV0FqcUJZekhVUlhIUFdlV1NzUktyY0hCWG9JZUdsa2VWZTQ3eWs1T1BydDN5d0x3UG94MjZKNmNuZ3Y0V3RLbVMzTzRJTTVFLW5JU0hoOWxsdkx4N0lqcjJndjBQTnh2TDhIeHA2OGtjWW9BQjRTTWlGRDZoRXJVY3VfYXRLb083RzZoSksyeWNkZFdoQ0xxOVdXVmt3?oc=5",
-      "published": "2026-11-27T16:45:35+00:00",
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "\"Une immense tristesse\" : victime d'un arrêt cardiaque en plein trail, un homme de 52 est décédé à l'hôpital de Besançon - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPUkxkaFlJOXdtWmdqWnF5QXdlODgza3FZZzlqdmRlSW1uenNLWkE2SnFrU2JBNHR5anJWLURXQ3BoTFh2MGxqTmRFYkU5MU5LWnlPYk1yTlZ3aVhxV3N6WU53QlpzcWY0R0dYelY4bENEbU5qTXJ6VHgwelJoRkxnZFB6X21zcWFBSlZIVFpia2ZuTUhZVFNaLWtLY0xad25kN1BMYzdXbHpCcnVOOWJ2VjdKN1poZUp0SWNINEFXZXBVU294TXJfOHpFLXJlMGpodkNaZ1JQblVYWEdsWTRmdXRPX19YRGdfdTJWWDBMWEpfbUJnRlM0Tmd1dGNmUVA3Z3h6RnlLd0JHTjgzeklvdEJydGNIQmh1VHlsVjJEa2kwOXBfOWd6RnJNZUVuUQ?oc=5",
+      "published": "2026-11-27T16:38:12+00:00",
       "source": "France 3 Régions",
-      "summary": "On vous explique ce qu’est Éclats de femme, cette association invitée par le maire RN de La Flèche France 3 Régions"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "L'analyste le plus optimiste sur Anthropic vise... 300 USD !... - Fortuneo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdS12QWRUZUNKeWMxQXlhR1ljbDh4bkEtZVN5RE1EaW1fT1lhblJseVE1WEt1dktsdzA3cUtYVElPN0FnRTRiOWloRHkyRXoxcEtGaktscFBubFk1ZDFNZlREWnltSk4taGJwakJUeHlfVFdSWUhWS2lRWGwyX3g4WE01YWdpNXJVY1hSYmZZU1FpVjh2R2ViY3AybEtCUm5S0gGmAUFVX3lxTFA3YXoxRFJiOHVNWHZJd09DR0UyemRPb3dVOUl4Umc5RVczUHBobTVpYlhUU1ZEWkFmUmZUVExYc3hCTEttYTZsN1pjRk9TWXQtbUFseWVLR2IxM1lNMmxuX3MxRjRsVTVDa1d5UjE4QjhkeUIwWmNobWxXY21aQzFBWFJ0Wm5mTFdua2EweGtuQ2RFT2VpTXZvMHUzTVR3MTdhMWlOLVE?oc=5",
-      "published": "2026-11-27T16:40:00+00:00",
-      "source": "Fortuneo",
-      "summary": "L'analyste le plus optimiste sur Anthropic vise... 300 USD !... Fortuneo"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "SmallTalk2Me – Plateforme d’anglais par IA, évaluation du niveau et formation en entreprise - quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZTZfUmdQY3VEVTFTTFdzZ2luT1dCSElGRy14UC04ek83UW9ISjR4TWtlS1pnUGxDay1JWHBpT2thSnBMQWdDa21XcW1xS2dERXYzMGlaTGlKVWJtUWtDZEFpbWRfUl9QLWJxTzZBZGQwbHdldVZ5T0VkYmhSUXg4TjA2ZDQtMS1rWkdieHhobmh2ZkxlaU5lMFl1NjNYWXEySFlSQ0JPRG56SVJ4VU8xWDI1dzA?oc=5",
-      "published": "2026-11-27T16:39:22+00:00",
-      "source": "quasa.io",
-      "summary": "SmallTalk2Me – Plateforme d’anglais par IA, évaluation du niveau et formation en entreprise quasa.io"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "CARTE. Marches contre les violences sexistes et sexuelles : où sont prévus les rassemblements ce samedi en France ? - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdWhTWU5TVHA2X1VlbHZpcHF2bnNsbTBYYWF0SV9pblJBOXVUdDBTMVBDM05pSU1WV2gwdlpud00wLUFJTzRPUlRzc1dtbTg0aTlVZUxGMUxJZTRDLVVIYzRmbXVTM1I3Qk5pdGlIc3hvWk5vVERyTGFNclFXaGRmYWxYMXJHUGpScjFoanBWaXpZcU93cVlabFFQZXkwclhzdGFhM1dyVWtkVzFRaDh3ZTQ0NC1VeXFyMzAxVDk2UUMtMlV2c0xma0tjV3lWRW5ZNmhkamFPUWZqa2pmLVN3bTRpVy1uYmRKT0tBeDlLcmJzaUV3NE92SjVESnZkcTFRNnEtMGtoV3pCYzNrMEZTbzNQRldCLTQ0eGhCLVJ3?oc=5",
-      "published": "2026-11-27T16:38:20+00:00",
-      "source": "Ouest-France",
-      "summary": "CARTE. Marches contre les violences sexistes et sexuelles : où sont prévus les rassemblements ce samedi en France ? Ouest-France"
+      "summary": "\"Une immense tristesse\" : victime d'un arrêt cardiaque en plein trail, un homme de 52 est décédé à l'hôpital de Besançon France 3 Régions"
     },
     {
       "category": "politique",
@@ -722,371 +1451,184 @@
       "summary": "Au Sénégal, Ousmane Sonko demande à Bassirou Diomaye Faye de dissoudre l'Assemblée France 24"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Féminicide de Chahinez Daoud : son ex-mari condamné en appel à la perpétuité - Libération",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLWFUVllzM3oyZFFTN1FINHMwdVNZVTdvTU9YQVh1V3ZPWEJ6R2pOU0U4bFU1T3ZFVUw3Zm9peFZYcmZxZVItd05EVzdMZmtOQ3JpblZhRjdWN3NkOGZoelJzOWR6dkltOHNRRV82TjdWX0hVSndUanRrN19zVWx2dzFfdzMwcm5HXy0wbXlzVzNLREdscWx5dHpvOV9VNFI4YWNObkptbVhFTFpaNTVvbTRvOC10b19wLTRqRnY3QkxTdFNIcEpyenJ6UV8zMUpyVXRzRTktN0J3Y3UtZ1cxdzhkMHdESldNTjF5N1NjeWd3RGxEZnc?oc=5",
-      "published": "2026-11-27T16:30:18+00:00",
-      "source": "Libération",
-      "summary": "Féminicide de Chahinez Daoud : son ex-mari condamné en appel à la perpétuité Libération"
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Affrontements en marge d'un banquet du Canon français à Biarritz, plusieurs blessés, dont des policiers - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd3h1MlV6UlVJZ3BIY3JqVUQzN2ZNa0J2T1lITHVUdzcwcm55VkYwVHVtc1pTWDhLdVJLN2hBaHVOdXJXNHZQVnVPbGtNeGRVTTV4RmRwbklrTXI1bV93R0ZOc2o0Z2ZtTkh3cXFaSE9XZllpSFh6OFlaY1ctMzV4cjRQTm56Q0pCMUpnTUozMHVKa3RKNWljUXh4LVhRN0Q5LVh6U296bmpCQ2JtNURETFc4OTJUQlZDM0pOZGQ0aFlOekwxNTRaVGJyQzA4MTZhMXAyaHdyb1UzQ0t5WU4yckVaMEJRODg5TVlGc25mYw?oc=5",
+      "published": "2026-11-27T16:14:38+00:00",
+      "source": "TF1 Info",
+      "summary": "Affrontements en marge d'un banquet du Canon français à Biarritz, plusieurs blessés, dont des policiers TF1 Info"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "\"Pour quitter un conjoint violent, il faut un toit\" : à Bordeaux, la ministre Aurore Bergé annonce de nouvelles mesures contre les violences faites aux femmes - France 3 Régions",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQS3JOdmVaZ3Jvei0ybHpoQ2I0Y0syanM5eVZpQWFWTzRCc2wyRVBzTTJaVFkySG9zaWF1NWIybUtfUDl6OWJXRnZySTNzVy1hbWpJYVotSUJ0OV9xTXd1cTdOUVRIZU9jeFgyRnE0MGtDS2NlV3VTVVpuSzdfUG55aTNtUUhrekljWjlUcWtvNFo2ZVpBX2tZX0RnaUNTMFpvMFE0ZEQ3Q2pnMXR1WlpudFJVZHRCOXVNZ1NMemR4RFp2OWUyeWlzVjNZZUIybHAyemJGcHdIZjJJUFpfTlBrbXd5c2M0eWhlSVdaanM4N0FYdlZtaU4yaF9nNEpwMWc0VUZCMFdqc1Z0NEUxc096OWE4QlRaRmc2Q045RWR4SzJObTlWNDZ2S1NMb2o0eDB2M3BMUDJHS1NwSVRucTQxTjdfcW91UGRpMlBOYXllZ3ZBaEFnYlQ4bVY2TQ?oc=5",
-      "published": "2026-11-27T16:15:02+00:00",
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "VIDÉO. Crime de Pantin : l’assassinat de huit membres d’une famille qui a bouleversé la France en 1869 - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSHY2RXFPRDl0RGszc1Z5S29rNmlHUFVkYTBIUzVFakdYRDgxVmk3VTRiUTRsUVV1YThuTWpjWEZmX2NWSTBtNHJGRGRGQnhRcDluVkdKUTBZR2lzSk83VzQxTU9VTko1T1JOZVNkRHlxZHZtQ1BPZllWazJKN3IxamF3d0ZGNFpNUXB1OFlyNlJkOWpRdHlSOVduME9GQlAwWE84dlM3QkVTVGdlVDlYbVZQT0g2U0JWck0tRWdiTl9WT29RMmVtN3FPWmFhVkJvOTRjemlsdVhWdUxvUmZlcVZab2k4Ukg4NG1CMG1EMmQ4SjhwUTI1MlpmTHd4TkplbjFVRjlYa2FWaWdERmV0Zw?oc=5",
+      "published": "2026-11-27T16:05:40+00:00",
+      "source": "Ouest-France",
+      "summary": "VIDÉO. Crime de Pantin : l’assassinat de huit membres d’une famille qui a bouleversé la France en 1869 Ouest-France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "La France délivre un mandat d’arrêt contre un Allemand soupçonné d’avoir vendu des canots à des migrants pour traverser la Manche - Le marin",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOQjQ4VFhuTFpVdmZidUJVSHp2dUo1SFR3UGpOOEdMRHd4VEM2c3p6UEQ1X1FhNWJYZWNnMHlIcmJhWGk1Z3ZSNHAwRWVUMi1QRDFHNTFtZGVVaWFNUlRpcUZiZkxtV25Gb0dIdXdCeS1hRUJmTVhWbmU0bG1wTGMwNllLUEJaZ3ZOOWNtV2NFZDRfR2Y4MlZzVXBFT1lzWmJVUmtFbW5zd0dCaUhGLUQ0c2xJTXpGYUxHRzlnYjh5N2gwSmhSSmFRTDhtU0ctSDN0eGJmbnpuNlJuOWtHcG5DdS1pTk56RU12aklBUU1TdTh2RVlDZnp2eS1mZ211TWxxSHVobHBDX2JPdEpySGJjelB5LTJlR25sRkVWNFhMZ0FpUEpLR0dCZG9renNzVmZ3a3hyaTlB?oc=5",
+      "published": "2026-11-27T15:29:03+00:00",
+      "source": "Le marin",
+      "summary": "La France délivre un mandat d’arrêt contre un Allemand soupçonné d’avoir vendu des canots à des migrants pour traverser la Manche Le marin"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "« Le projet est toujours d’actualité » : déboutés par la justice, des agriculteurs de l’Orne veulent produire du gaz avec la méthanisation - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPei00VEt2cHU1Y3hGY045NDZvS0lPUHIwVWpfUXNmR1pXcGV3TktWNzlqQXBiTGM5Smp2SjBPbXZnNnV0S0k4cGtNS2F6eUZHMzFlTkFKNm1tb3ZaZ2RlZXJ3cFNpY1pkVGQySE5zU3R4QnpURU1saG5SRGZYcmVHVEMwQ3hGbHR5cGFBZWZ4TzhFYUNpOEV5RlZGN2hpdUdRU3hMYzMyUUpIa3NSaS1RSmtjeUl3bkJSb2NSekFyUjE4bXZpcV9qbWV6SXFUUnYzd2xqVzdaU3ZqODlqZ2J3SWc1cW83bGNvUGFiZ0ZvV3llOHpXaTJTUjM3bVJObkh4b1lqN1AtRG81clN1djNOS01UZXB2bklrNUhyMHowOE5MVUVqNEp6dnJMUEJzdHl1SWV3ZQ?oc=5",
+      "published": "2026-11-27T15:26:03+00:00",
+      "source": "Ouest-France",
+      "summary": "« Le projet est toujours d’actualité » : déboutés par la justice, des agriculteurs de l’Orne veulent produire du gaz avec la méthanisation Ouest-France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "Une camionnette percute un poids lourd en Maine-et-Loire: un blessé en urgence absolue, le trafic interrompu sur l’A85 entre Angers et Tours - Ouest-France",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNT3oxcmhrOUYydHFjUHRYVWFvbEcwTTZjcGFvUTdtWWNtZEJHeldLZWliTXlOVzZUWDlPZGJsbEhmUTVFVWs5R250d3JEVzZBdWI1X3BiR3Y2MnUxZjJaWHpPSUY1cXdtVXRFeENQQkE5OFdmQUtQd3VBa0tvUEpPbUltbC1NeEZFLVpici1MRzFnT3RhWElCQURRLVFmaDNWLXdrNjlmTGtGNXVsZk1ySGliOXpheThOV1R1bEk5T0FMMF9scmNpdTg4Tl9xb1J5NjBTN3o5VzR5N25ra196Z3dkMms0cXdlaVlFZ1RnUjBDYnNuMlY3MENDVWlaYXQ4VjU1OV9RblVmcDlYQ3lJd1lvNmFLQVdNTkdFS19FNjF2aVlMRW9MSk5oR1pIWlpES29YSzF3?oc=5",
+      "published": "2026-11-27T15:23:57+00:00",
+      "source": "Ouest-France",
+      "summary": "Une camionnette percute un poids lourd en Maine-et-Loire: un blessé en urgence absolue, le trafic interrompu sur l’A85 entre Angers et Tours Ouest-France"
+    },
+    {
+      "category": "faits_divers",
+      "topic": "FAITS DIVERS",
+      "title": "LCI en direct : info du jour en direct - TF1 Info",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mRGd5UklDQ2I5eDMxOTR3ZzFLRkJJcEtPOUxCdmJWeEg5R3B0c29nbHItd1VSNWlRRVFycm9rREtqZzFV?oc=5",
+      "published": "2026-11-27T15:16:14+00:00",
+      "source": "TF1 Info",
+      "summary": "LCI en direct : info du jour en direct TF1 Info"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Budget 2027, le pari risqué du gouvernement pour éviter l’impasse - 24matins",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWtUdUloM1hOQ19ldHN5WXVEaXljQmhyNl9aSzVJaUV4T0hoTEpDMWJUUDFNSXMtNUhKT0VYTnVLOExqSDI5a3lraGNIeXM1WWduUV9McWltdFN2Qy1CYTFNanhIZ2ljc0hPcW02bTYzbDFFQUJHcEpCbGEwNTdwMkR6WUtiOEE4Rld5Q19iZENVTXYwVVFwcEtPdw?oc=5",
+      "published": "2026-11-27T14:00:40+00:00",
+      "source": "24matins",
+      "summary": "Budget 2027, le pari risqué du gouvernement pour éviter l’impasse 24matins"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Quartier \"La Négresse\" à Biarritz, le tribunal administratif de Pau rejette le recours en référé d'une association - Outre-mer La 1ère",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZmVBZlRXaUx4T2hNTkl0LTcyN0RfdlNXUDBCSW1MTnM1MmI5bDlMUjFLUGhWbHJwR1Iyd3lkbVBDcEp4SFpfTGdhOE9BZFRYU0J1ajRuRk5IOGdNdjM5MVMxbms2c2o4QURyLS13XzhaZTVJQW5mMWg4ZnRSeE5YdkhRSDFaaFB2U2tCY3VGSDhnTi1YQmNKSkRnZm5uYUFlSm1raXE5T19vbGJaak9JYlhRaDY2eW5kRlE2RHlLTUl3NjQzeWl1WDRxczZRTnRlSWlPd2pUWm1NTDBNOEZacVlGRlpJZVpj?oc=5",
+      "published": "2026-11-27T13:38:52+00:00",
+      "source": "Outre-mer La 1ère",
+      "summary": "Quartier \"La Négresse\" à Biarritz, le tribunal administratif de Pau rejette le recours en référé d'une association Outre-mer La 1ère"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Procédure arbitrale : simplification et modernisation - www.weblex.fr",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmppelNtN2NFMDNaNGdQVXpJWG9qeXZwbkc1SE45cVZxUl9Sb0NlVzZydTFLemxhYjlmdS1TYjhGQU5uY2hCVTNBcFZlVWZ3RDZQcVR1MG1kejQ4a0xyM0d0RFdqdGpYYTV4cUdGSG9qelBZeWxMcGl4T096alJsdVZxM0ZNNkdwaHNvaDBFdzgwbXNV?oc=5",
+      "published": "2026-11-27T12:30:28+00:00",
+      "source": "www.weblex.fr",
+      "summary": "Procédure arbitrale : simplification et modernisation www.weblex.fr"
+    },
+    {
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Espèces protégées, recours rejeté et travaux toujours suspendus : l'interminable feuilleton judiciaire du futur centre commercial Super U à Pluvigner - France 3 Régions",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQXzZwVjdHNnN2NXUzRUpZZ0JMeVlreGltSnpHMktRd0J1SXNTSlRzZXZRWHRGY1hETXlqOFZSdFlDNXVhRG55anoxR3p5YWY1bnFycjhHRVEzY2Y3SWJjNk9MRkphQ3NoaEptaEk0eWl1WGJ0WG9GdldBTlR3VGpLVWk2cVc0WHZ4d2E2YWwtRDAtUnVrb1JRZjlDRWQxWml6WklOelZzZjF6ZDRhUzU1V0tUT3FDOHNockc3Zm9tblFLSVVhTTAtOGtZckswY19lanVPcXU4QmR6VFFOa3B5QTh6d3pQcTM5eUVEeU1HVkRaZFZpY1daVjVPWGpiYTl0X2ZNVDBQd3ZqQnFZZHFlU0Y4Si1ReVI3akF3WDA2bEVtNERVT01mLWtBZ0tJOGdOOF96VHNQUGExeUlkMjVkQUFuUUtSQQ?oc=5",
+      "published": "2026-11-27T11:58:25+00:00",
       "source": "France 3 Régions",
-      "summary": "\"Pour quitter un conjoint violent, il faut un toit\" : à Bordeaux, la ministre Aurore Bergé annonce de nouvelles mesures contre les violences faites aux femmes France 3 Régions"
+      "summary": "Espèces protégées, recours rejeté et travaux toujours suspendus : l'interminable feuilleton judiciaire du futur centre commercial Super U à Pluvigner France 3 Régions"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "À Pornic, un banc touge pour briser le silence sur les féminicides « et ne pas oublier celles qui ne sont plus là » - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPUFZ2VFNpRWJPdFdUU0Z1NF9CVk1VY054dlprSmhNd0l1d0VHaTh6N3dEWExXdDlzeGJHY2FrcG4talFmeXFVcFRXTzJHNXFvT3pJa0VOWVRZQ21hYTJ0VWRNanREd3pjVVBPWnFGQ3E3cmNyRlVMX3JmbXpMaU5nU0M4aWtTN01ORGxDUzdnb0Z5NUFFcFgxTDdHN0ZOOU9zQi1WcTVhWjV3cDVwLTRtYWJrVUtHWG9LRTVZeHExN0hKbGVXcnlVSlduOGtCTGluMEJUQW5YSFZ6Q0I0aFMxT2FrUzAwbmJ4UHdGTmF6aHpqSFZ5SlptdWpRbEtQQ0dMQXd5cm5FQ3E1NlZtT3VMeXlWUVFFdDRTai1MV19xa2JEOGdCRE9UX2NBbnZlZw?oc=5",
-      "published": "2026-11-27T16:14:01+00:00",
-      "source": "Ouest-France",
-      "summary": "À Pornic, un banc touge pour briser le silence sur les féminicides « et ne pas oublier celles qui ne sont plus là » Ouest-France"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Un garagiste est bien responsable en cas de défaillance d’une pièce qu’il a changée, tranche la justice - Yahoo Actualités",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHo4dlBjR0wzc1hxbUd5MXJWd2E1ejgzUjRGQWk2ajJ1WWtaUHhhWkp3azN1OXJBa0Y0VnF3OVZDRXdTWEhfd3BXVkVLaDBCVnhCOGdHZ2h2VTV1bXdDV2VPTFd6bW1UdHd1S2dQTURsaG5TMGNjR011Z3BzZGN3TnhlUUNWVkRrN0NqNlhLaXFlZw?oc=5",
+      "published": "2026-11-27T11:51:07+00:00",
+      "source": "Yahoo Actualités",
+      "summary": "Un garagiste est bien responsable en cas de défaillance d’une pièce qu’il a changée, tranche la justice Yahoo Actualités"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Le 25 novembre, Journée internationale pour l’élimination de la violence à l’égard des femmes depuis 1999 - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOajRySzFDcExIR2c4ajRwcEJHYzVtak5OYWJ1T0J6M2dGemNhSDMtdUVjX2tTMGZ3aGF0LTBGYjA4dXhEdDdkd0p3YXhvY1AwR29CemFYVkNhY0JzT01kVXpSVHJHcXEtSUFyX1J3QkNNWWxjY0tmdENaYmxzR0hVcHZlQVJCd2dJdHpvNERZekxuZmtiOXpLM3FEMG02dWZQdWJvV09HWmkwMlpPbXpqbTVpc1BTSlhqTG5xaDFBSnJMNEx4V09tdlRySXk3SDlCdHJSY0EyUDFUYzhuRWEzWGVGME5tOVBhc0ozWTA1VmZXUFlZUnNZcHJjZ3ZpaWlqTnVBTnA0bWU5RkRGbHZhUi1vU1BKTWt6b3k5N0xiVDd6MEpPUDBr?oc=5",
-      "published": "2026-11-27T16:13:23+00:00",
-      "source": "Ouest-France",
-      "summary": "Le 25 novembre, Journée internationale pour l’élimination de la violence à l’égard des femmes depuis 1999 Ouest-France"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Affaire Abra : l’audition d’Ahmad al-Assir reportée au 27 avril - Libnanews",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd290VVc4cWQ1QXVJSWE1endXM1dtMUp4MU1aMHNZS0U1dTlBXzkxLThYWEtoUGd3dkF5V0hPQnYwQ2lqRno4QW5TTTJEa0k0Z3hJamhvOWp3NmJnb3JmYmlQOG9Ha1g5WEJUZTdRUTl2UElwckdEcFdyTnhZdmV6VlRlY2NmOHRYVUE?oc=5",
+      "published": "2026-11-27T11:35:00+00:00",
+      "source": "Libnanews",
+      "summary": "Affaire Abra : l’audition d’Ahmad al-Assir reportée au 27 avril Libnanews"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Anthropic a trouvé le moyen de piéger un Claude désobéissant - 01net.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb05ndXBONVREaHE4UG5ScDh3QUQ1NEtsMnlaa0VlQ2VWMW02SExTcXE2NmVNMlNFZEtza1oxWUkySXY2STllandiN0pqdnAyUFdfYXlrNWN0TUR0X01HRjBWdFBZdl81bkJCb2ViMEwtWm04SFNYNEcySk1oeGxoSFR6aDdwcHktYUdBa3NQcVlHMXNZQlFIMnZsR25ab00?oc=5",
-      "published": "2026-11-27T16:00:19+00:00",
-      "source": "01net.com",
-      "summary": "Anthropic a trouvé le moyen de piéger un Claude désobéissant 01net.com"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Droits voisins de la presse : quand l’Arcom pourra-t-elle imposer une rémunération ? - Juriguide",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY3FjRk9JYUM2Znk2XzdNbnpybTlXTndYRzJfS3NiUjNXQzJHbm1QWjBGV0FCM1QzVmUtMEprMk1BVm1XWDNUTHRHdnM2QlBDQTNkdjZEczBGbEI4bGRqUTdnZXZBVi12Y3dBYmYtVmZaLVc1YVo0Y1lWYWo2dkVJOXE1WnBQUQ?oc=5",
+      "published": "2026-11-27T11:33:27+00:00",
+      "source": "Juriguide",
+      "summary": "Droits voisins de la presse : quand l’Arcom pourra-t-elle imposer une rémunération ? Juriguide"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "A Vichy, un banc rouge pour ne pas oublier les violences faites aux femmes - mesinfos",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQndBQUtTMlpCMVRuWnYwNmtzRVNFUGp5SzctVkk5OUVQU3A2UlduVXk2SHFTUTk4cXVLTVl2bDFPa0REejNTQ1prdVNsVGhaa3JmOWUxQVFjNFI1SXROVFFncDk3aDNRUkx6NndGVEtVT19ITS1VdFNHb3VZQldWMnRIV0dVZWU0c0ZxelV1cWxveFJYbHBWSDM5eDlNRjZGcm9jaUFiUlpoYzRUVTFGNDU0NzcwUW5E?oc=5",
-      "published": "2026-11-27T15:56:00+00:00",
-      "source": "mesinfos",
-      "summary": "A Vichy, un banc rouge pour ne pas oublier les violences faites aux femmes mesinfos"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Le notaire Renaud Nirdé obtient l'annulation de sa destitution en cassation - martinique.franceantilles.fr",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU3g5bi1haXNtcjFGOXhBY2JRS3h0OXBRLXFuMWdFY0ZkNTJ1QjJBckc4eGoxcE1MOWZISzgyMFlYaG05QmJ2ZG03cWdHcHkxR0RyenowMnBfbHRmejBlUFZGVkVXTTZzUG10YUdhZkpvUDhUOFpIdC1ZakVXYTVVRDR5bHRPaXB6QXY4a1NzRFUtRExRSzNKUGpVR3dkd09OeExPdW03ald0dmd5NjY2b3lqQ1pDaG96ZkIzV1lwNEdMeUlvdGt5M010N2hiM1EwaWVUcVRLU05YeHFTT3c?oc=5",
+      "published": "2026-11-27T11:09:35+00:00",
+      "source": "martinique.franceantilles.fr",
+      "summary": "Le notaire Renaud Nirdé obtient l'annulation de sa destitution en cassation martinique.franceantilles.fr"
     },
     {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "\"Si vous attendez de moi que je sache tout, ça n'arrivera jamais\": Teddy Riner, candidat à l'élection présidentielle, veut rassembler \"une équipe de France pour remettre le bateau à flot\" - BFM",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNbDBsdjI4X1RxMmRlaXV4X0gtOW93ZTFqNC13UGdTTU55bExXZFBhZnE1VmJnclJoZ1ptRmRGSU8zeDZrSFNQa1FBbmJ1TWE4cWJMcktzTWo5b2VuWk9mRmFHNmc5VHZhNlV2SERlcTZSc3FFR0JQN01LN2kwdXQzSG5JRzZxSmlkTTB3dU9kWW40U24wTjBaVVhJMG5jY25zME1xaUU3M0VQRnhtcWN5dkdRWVBrRFNvMkQtWDQzZGprMV9BeFlxb2JtS2tBLXhITl9jNjFvakdoVDVPb0FsTWFVdTVfd2liZmNTbFR5WTFSMUlpMEttak1DMi04Y01jbnFweUlLQUJ5VUtZN19IS2FFRVl5NUdsWGJmajRZSWhGdHo1NFlIYTJEb3JNcGJobktFdUdQTlY5d1RkZ2l1WXhVc2RYZUUyT1RBa1F2MDU4NE96TDFmTmNmQlZybjRTS09IS1FsU05EaFI0MDZrOGtoLVNHM0RPZUZz?oc=5",
-      "published": "2026-11-27T15:44:28+00:00",
-      "source": "BFM",
-      "summary": "\"Si vous attendez de moi que je sache tout, ça n'arrivera jamais\": Teddy Riner, candidat à l'élection présidentielle, veut rassembler \"une équipe de France pour remettre le bateau à flot\" BFM"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "La semaine de l’actualité pénale - Éditions Francis Lefebvre",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZm42Sk5BZk5ONU9fZVlzaXNsb2c3ZEc4VENhbE5xRk14RlpkeFQwVS1nMWlOWGRPbEFGa2xOaHpIT1plcnIwYktOdjZad3RHVG1BdkpZRjR4UnY2cjhQUmJTVUZ4bGFXeUhRTjFmTU94aUFZR0dsX0dDa182T18zN2pmaXZuRmFtTXdDNTJvNTR4QUxNdEE?oc=5",
+      "published": "2026-11-27T11:05:44+00:00",
+      "source": "Éditions Francis Lefebvre",
+      "summary": "La semaine de l’actualité pénale Éditions Francis Lefebvre"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "KERING Client BI Technical Lead - Kering",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDZaY3g4YVZ1bnhSU0tQcEhLU3BSb0c4YjF1T1l3MTN0OV85X3VTNEM4ZnVUR2pRekhfUnVqX1VuOWUwMzhLbEhuOTdQNjJwV0xKdEdZalVNMDZXVDFHNTZ6Qld1QUlDQTh3Q3dPMWNiUzBncy1TbFExTGNGSGdQdzZJSmVaYmsyd0tRWTJOUQ?oc=5",
-      "published": "2026-11-27T15:38:36+00:00",
-      "source": "Kering",
-      "summary": "KERING Client BI Technical Lead Kering"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Incarcéré à Corbas depuis le 10 septembre, Gaël Perdriau pourrait être fixé sur son sort mi-décembre - TL7, Télévision loire 7",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORTVWcUM1VFg0NVhnY3VDT1RrXzZ3aUpRakhnZkNPbi12OEVmY2k2SFBaQVh2akxGYjJBMGRWRWwwRklHMGFRaWNrM1BfZjRJZWNBYUhDbVNqWEwtRnNZdUJBcVYxZ2hWeWlGa3pwX1pQRHZfSWJ5RXZrdEpTaUVSUUcwWFdaSlVpanhkZnlpdWdTV2x2VXYtSjRGRFBKdUZaTU1VZm5XakNSQmpxX1hPSGJNZE93MkJLdzBwYUx1bExjMlBjelVzOEV0ZUFUalR3STgtU3ZUX1hlazhDM3FreUNZWHlzN2NrQ0lVT2ozSUhzRndZR2ZLcmJvSFA?oc=5",
+      "published": "2026-11-27T10:07:16+00:00",
+      "source": "TL7, Télévision loire 7",
+      "summary": "Incarcéré à Corbas depuis le 10 septembre, Gaël Perdriau pourrait être fixé sur son sort mi-décembre TL7, Télévision loire 7"
     },
     {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Femmes réfugiées : moins de financements, moins de protection face aux violences - UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zNjlUS0xxVGxXbk1EM2F1RjJhdlg5U29YNFRHdmlfQ2FEVDhoMXZsQ204Z0ZVSXBFcUQ2TTVhT3VmM3dtbFlxNnAyRE14aEw5b3ZhaFVsNA?oc=5",
-      "published": "2026-11-27T15:33:02+00:00",
-      "source": "UN News",
-      "summary": "Femmes réfugiées : moins de financements, moins de protection face aux violences UN News"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Le Sénat sauve l'abattement sur les retraites mais durcit le texte en contrepartie - Investir Les Echos",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRVZlS2hyTXhlT09NemZfRFVPQkE1YUdBcXM2MWJ4MWlPc3R2WGtQcHA2WGYzNzh6YkNPd281UTkwZTBIS3YycXdBaExxRjUyX1lSMHdWTWJlSzhfQU1WYlNvNDc4T1BMTmE0OTdfQ3V1TUNlUEpBWG5XQm8wTTNDUjFqR0ZTckNHQmEtRlhQSHlvQzVkQUJqZmpoTlZKZFFiQjlkOGVOWDJ1a2Q4eFl1MzYtWGUxc0dzYmNjNA?oc=5",
+      "published": "2026-11-27T09:13:37+00:00",
+      "source": "Investir Les Echos",
+      "summary": "Le Sénat sauve l'abattement sur les retraites mais durcit le texte en contrepartie Investir Les Echos"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "« SACEM de l’IA » : Berlin veut faire payer ChatGPT et Gemini, la France soutient la mesure - Frandroid",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQ1RtdFhEZThtb19KS1pwbVhFZjkzVWFESE5iMVFhQjBUbEhicllfalR5blJiTUd4M0JBS1J3TTNPb2ZOZEVUd2FJbk1QVGxOeF80RVozZV9ULUNLTjBNM09veWt4N3V4QzdlR2ZqMlRSMl9IU2dSTTVKZ29zdkVQTHJ2Y09TSnRtMEhTY3F3a2FzalNTRGZ4RXNRZXZVNnAtSlUwTFUzYWJ4SXA4a3BxQkthTHNMWjhoMXdPSU1jaUNoTE50eGlQcE5fLURzeVFOaUhJcXdwR0Q0akN5eldoNEQyaUJrZHhpZmtfSA?oc=5",
-      "published": "2026-11-27T15:31:13+00:00",
-      "source": "Frandroid",
-      "summary": "« SACEM de l’IA » : Berlin veut faire payer ChatGPT et Gemini, la France soutient la mesure Frandroid"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Parrainage présidentielle : les 500 signatures pour 2027 - MinuteNews",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDazlJVWZDRV90V3JISWZocnRVNXZiNVpNXzNRcTRvSXdUMnNvQXZIRlJIRjFsVy1TcWNxaVJZS2Y4el9nSHJfVUhtVmNHOW8ySlFZTXF6OFBPZW1TRkdDUFBMUGMxbFU2ak9CaTlMc3hOeW8?oc=5",
+      "published": "2026-11-27T07:00:00+00:00",
+      "source": "MinuteNews",
+      "summary": "Parrainage présidentielle : les 500 signatures pour 2027 MinuteNews"
     },
     {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "OpenAI prépare ChatGPT à piloter Android, dont les appels, les SMS et la lecture d’écran - Frandroid",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYjY0RWtDYk45ODhXaEgxYmNHY0lrZEpCenpjNzhaeGRlS2dnVXh6TnJSaDVRZllxYkp3Q0w5NWRkaVJfQktJSmxwQ20xbzFGRU5CZXg4ZnJmeUtIOWkxaG5qZC1yU1VrT01MQl9BaF9iaFV4UFlpcWpEVHVWekh3Tk9KOHl1SGhPY3JfMjlReWFDNmw0eGJuT20yWVhHX25qWmRUbGdCbW9PUEFwLVI1YVY1Zm9DOFpMeVBuMjVIa0ZtZ0t2TFpFdTNLenlXSU5CdUZZaGdqTndGbEJwOTBrTkptSlF0ZzlKaU1pYmtIT1RzSUhjbjc0eFhmTUE4V2ZBMkdn?oc=5",
-      "published": "2026-11-27T15:25:12+00:00",
-      "source": "Frandroid",
-      "summary": "OpenAI prépare ChatGPT à piloter Android, dont les appels, les SMS et la lecture d’écran Frandroid"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "L’IA générative récompense ceux qui osent se réorganiser - Silicon.fr",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSm5iSXl3YnlRZ2dSODNDLTRlQmVjVGZxNms5dUNEQ241eFFjVE9pRGp1VHhjVDdlcGQ1OTk1ejVSSTNlZjRHTHlHcjNZd1ZYM0p6bkRVSjUySGRFUjZ2azRUQXJyeVRkNzR6YXhvdDRETGJ5OV9XaXFNSEg0UEZYS2w5X2RTSUFFOHZ2cnlRNVFfLXg3S2RTa0oyQTdWZFN2TXRhUNIBpAFBVV95cUxOSm5iSXl3YnlRZ2dSODNDLTRlQmVjVGZxNms5dUNEQ241eFFjVE9pRGp1VHhjVDdlcGQ1OTk1ejVSSTNlZjRHTHlHcjNZd1ZYM0p6bkRVSjUySGRFUjZ2azRUQXJyeVRkNzR6YXhvdDRETGJ5OV9XaXFNSEg0UEZYS2w5X2RTSUFFOHZ2cnlRNVFfLXg3S2RTa0oyQTdWZFN2TXRhUA?oc=5",
-      "published": "2026-11-27T15:19:57+00:00",
-      "source": "Silicon.fr",
-      "summary": "L’IA générative récompense ceux qui osent se réorganiser Silicon.fr"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "La FCC autorise SpaceX à lancer jusqu'à un million de satellites data centers - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFlKQzRhaGcwUUdjMUVDS1lFZGVsNnFuMzFIdW1qWEF0d083WDc0OUZJMWMyWFo0N0lNZGRBVzhKRURjY19neXNmSEVTV1hSUTVoVU04OXF6S2VLZHBNV0dOS2xHc2VNOF93ZVlKTTRhTndDemh4U0VTZkpiZGVHME05YUpmeHA3R2J3bmMzR3UtMHJUUkVXUFFxbw?oc=5",
-      "published": "2026-11-27T15:19:45+00:00",
-      "source": "Pasquale Pillitteri",
-      "summary": "La FCC autorise SpaceX à lancer jusqu'à un million de satellites data centers Pasquale Pillitteri"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "En Irak, le recul des droits des femmes chiites sous l'effet du code jaafarite - Focus - France 24",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdllBQW5FcTh5aHBHU1V5VWx6U1dHMmtaZWxKbFFzeHNRUUItV2E4X1FNWHE5c19CUEV2VDRJcGVjLUlmSGpqVWhJVVR6N1pWczJqVWREWDFMYzhBZTdNMVZGeGs3X3RvRlB5VklMRzc1U0I3M2xsYTM1UXB5NHFoT2NoS2YyUkdtWUk5Nm1sNGpxSUh0eUM0T0t3NmZNUEY3R2MySGdCVEdDSGI1TkVxQ2RMRmxjN0g4UzhtZE1qbTFiZ1ptS2d5ZnpR?oc=5",
-      "published": "2026-11-27T15:11:23+00:00",
-      "source": "France 24",
-      "summary": "En Irak, le recul des droits des femmes chiites sous l'effet du code jaafarite - Focus France 24"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Gemini dans Chrome consommait plus de 5 Go de mémoire vive - Brief IA",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWnlQa1A4RVlPSjg1S1dmY2pfVWx0YUFWMVJWTnFkano1cnRZd3MxTVJWdWNoOVEzRDZVMUI4T2g0V3dvX0ZhOVowRV8zbWtvVldJdlQxRHRmZ2ViQTBONnpqRFJOLVdLaktWUTh2T3dDQjFLbl9PdkFVcDltYXlMa2FEaC1lVE1jbHhKUWJCNFRvWnc?oc=5",
-      "published": "2026-11-27T15:06:52+00:00",
-      "source": "Brief IA",
-      "summary": "Gemini dans Chrome consommait plus de 5 Go de mémoire vive Brief IA"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Israël : Eisenkot Prend Ses Distances Avec Le Likoud Et Le Gouvernement D'Union - i24NEWS",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmtEX2RPTFBuVERERUVablhHQWVWLTZSckZxOWdWS09ZYUVaNGFZVTl2UkY4R1JxaEpnVU5CSVVWYXZmSFZMM19veEJ6RkZjZVI0NE55MUE2c1c0X253UzdJaXFWa0F5NFZublZVSk0yWWFHQlVZX3hjQ2FoRnJHdkFMeUhVV2ZJbmVwOFBwNEx2QlRHZ0NxUVlFS1ZmaXNySkR4RUFYLU1STGRkNEF3WW9IVnBPWHFpWFl2bw?oc=5",
-      "published": "2026-11-27T14:41:02+00:00",
-      "source": "i24NEWS",
-      "summary": "Israël : Eisenkot Prend Ses Distances Avec Le Likoud Et Le Gouvernement D'Union i24NEWS"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Le Costa Rica refuse l’entrée à Francesca Albanese, venue recevoir un titre honorifique - Courrier international",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEdFcUhVeE1aQkNqRU4wSnFXVVFqYkZKSFNaMWtnU3NPLXhGSXkxTGZUdElSR3B2VFNXMzcxRWtiU3RZTDJwczB2VWw5Tld4R0kxTVlvclpmRk5RZ2wwWllTTjhtU1hyMWhTdGVoZlIzMzRmbE5KZzJrdDhEMGdyZTZjdWtMdHJjMkRZYkh1UUI1UjRvYUR5LWVvQWlNbUdqbW9QNmJGLTAzakdTNmNJek13NUFwaF9pZURxSEJsZVM2WnlKTHJxZjhTM0syc1pURTh4VkwyUTRMd0YyRTBabDVXR2w?oc=5",
-      "published": "2026-11-27T14:40:10+00:00",
-      "source": "Courrier international",
-      "summary": "Le Costa Rica refuse l’entrée à Francesca Albanese, venue recevoir un titre honorifique Courrier international"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "5 postes de développeurs, techniciens et commerciaux à pourvoir chez MyUnisoft à Rabat - Dreamjob.ma",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDVRZ0pPaFpaeWhQMjRlWUh2MmlZMzBINjlCMm92VXFMYk9EV3BGWXljQmJkUVlFOVJxNDJWOGRtRU8wLVQzc1g2WWlyRmF3b0l1eHpIeXlyeG41bXhiYmJpc0g1VDJQZjBhdXNxa09tSUEwZXlhTlVCdnBjdVg1SXNuS1NTaHdHWUZfS2M0SzBjYVR5N1lKcjZCYVY4Nzc3dzNQdXdoelhRei12MWZIY3VuRTRHU05Z?oc=5",
-      "published": "2026-11-27T14:37:01+00:00",
-      "source": "Dreamjob.ma",
-      "summary": "5 postes de développeurs, techniciens et commerciaux à pourvoir chez MyUnisoft à Rabat Dreamjob.ma"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "L'universitaire Radomir Saicic, novice en politique, désigné candidat du mouvement étudiant à l'élection présidentielle en Serbie - franceinfo",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGFKNEpWSUd0Y21Ja0gxemZvWl8yY2RWZVdXR2E2dkxkLU43d0FwSmtUVzY3bHd5VVVWVHEtbTNqaC1rOWRfZnBTYnNJWU9pQkEtblJ5ZWpuUzF6a1NuNjBJREd3cnJ5M0FCMGJQOFpZQ0tJR0FKd0Rka3VRYTRTZTRxLTdxZmxvWnVmNG5UX3BiVmhFb2JQdU84ZldybjBQbVVlV3VKLU1iZlJhVUpuTlFJeWswQ0tob0RqaWNfV3ppMFg1Y1VUcDljdk4wWjJMZzhSWDhXay1oMkhZQjlzNjZ0SEwyc1Q0aTZPa1ZBWmhuZ0JBeDZXSzhkQnkwTU52?oc=5",
-      "published": "2026-11-27T14:17:18+00:00",
-      "source": "franceinfo",
-      "summary": "L'universitaire Radomir Saicic, novice en politique, désigné candidat du mouvement étudiant à l'élection présidentielle en Serbie franceinfo"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Conseil de sécurité de l’Onu : Le Liberia affiche ses priorités pour décembre - FratMat",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRUlPSkh5UldsajFjaFlPYkpKVHhOeTN2YmNCQ25LclVtdS1HdWg3WTdHNzBMTWpBNjJWdlE0dlFtbk1ESXNOUW0zNWl4eGptWnpSXzE3amNkbFF6RFIxSkxKQ1dyd2Jtd21UQ1FocVpkaVVSUUpkdXlUYURQWXRhZlB0Vk5xaGMxSXlmVjEwbTBUUGpyczdRMEp0ODAtME91RENUREtHR2FqTWtSQ3ctMnJLcWtBel83aF9wc0NKZHp2QQ?oc=5",
-      "published": "2026-11-27T14:17:00+00:00",
-      "source": "FratMat",
-      "summary": "Conseil de sécurité de l’Onu : Le Liberia affiche ses priorités pour décembre FratMat"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Des hackers ont piraté la plateforme Cloud One de l’US Air Force : des données militaires menacées - Root-Nation.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkZtVk5QS2lqcE51YUt2cGc2MWdlUnhnWUU1R0NOZXdVb0pVLXVzV19TeVZ3dzRLMUpZakRmODVJMzdQTkN2M0JiWFFvNmtwWmlXWGJ3QVFKOGtOY3M5djJhdnc5cnNRY0RNdWtiSW5zeTJfa1VoNzBrMmxvOUQ4cjdCV19nZUhvemlweGVSZEI?oc=5",
-      "published": "2026-11-27T14:14:21+00:00",
-      "source": "Root-Nation.com",
-      "summary": "Des hackers ont piraté la plateforme Cloud One de l’US Air Force : des données militaires menacées Root-Nation.com"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Les médias d'État iraniens menacent Amazon, Microsoft et SpaceX - FourWeekMBA",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXZQVjIyUnkzNzF1U2NXUy1kM1Q4b2E4OWFWQ19QRnNXLUdpVk5rdUFEUHVmc2hjT3U3aFkwdExWQ2F0dWtRWV90WG9FcXd0cFYycE1XYlR0dnh3ZFdPWkhrbTE4WjcwVU1VdkJQZ2lGMjVJb3ZxZmQ4UGthcE9UQzJnVDRNcEp4QTEzblV3?oc=5",
-      "published": "2026-11-27T14:11:09+00:00",
-      "source": "FourWeekMBA",
-      "summary": "Les médias d'État iraniens menacent Amazon, Microsoft et SpaceX FourWeekMBA"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Les organisations syndicales appellent à une nouvelle mobilisation au Mans « pour les salaires et les pensions » - Ouest-France",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRndhSmpUVXBROTJVYmlVUXJaSFNmRHFrOHR5QzRDQk96MVAtTHpHd2NYVjFTcnVlTzFtVk9iMm02dFJjY1NXdTkzNC1rNWMzX3JFSU1mamowYnM3cTdhRkt5Y01QdmlmaW1yMzdXVjdfdFZZbmVrNTBWZnRTU2RBTTh0X2d6eGE2bVhQS0RkT1EyUFNPOWtIaXVZNDk0cURtVUkyUE40YTZkY1o1bURvU2ExVFQ3QkpxWkZwNmw5ZW14NzZJWmRoQ25YR0NmVjdrbDR0dFl2WWdnYjE1aVptaDJMczZOOFNRbGJjVms4V2t4MlJqUFZYVGVtcnJlWXhQUXlSSEtIUHdqeVNScnRuN0xuMmJHb2E1YTA5R0ZtQkQ?oc=5",
-      "published": "2026-11-27T14:05:03+00:00",
-      "source": "Ouest-France",
-      "summary": "Les organisations syndicales appellent à une nouvelle mobilisation au Mans « pour les salaires et les pensions » Ouest-France"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Comment les communes agissent contre la précarité menstruelle - La Gazette des Communes",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNR3g1emczWVRiSjBZWHVOQnV2UUpwalloZHAwOVFxWkNCbFE4TXp1bkx0TmFsTExjWkRXcTZybFhmMTJDWXpvRmRlWUkwRkhCWG9zOVFQc3FkX0VlOXIycmR5WkhxdzdiZ00xYkNPOXZBVnhNV2gzX2dzdDN0MHlQNzBvNG15Y0JEdnVHQm1jVi1CQkZSbFNNcXBpSWF5RTB4MkhqV09nZ1BRZHZ6TlU4bVdLdEZFNzRsdFAtbEtuUUxna1ZyMnBVSnNNZno2V2ttZFB6VVFDZGVDMFlaSWxIbDY3bVpieDdVeHhqQnBaMXJ6ZDBFMnVac2NKU29tWGNtSUJ5TkpvZzBoY3p5QXBSMA?oc=5",
-      "published": "2026-11-27T14:04:36+00:00",
-      "source": "La Gazette des Communes",
-      "summary": "Comment les communes agissent contre la précarité menstruelle La Gazette des Communes"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "FSE+ : la commission de l’Emploi et des Affaires Sociales adopte sa position - Occitanie Europe",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFVfYTZzUW9iZ21pSUVjZU44WEZYaXNzZThJdEdPd3d6Nk51WlpaOEY1bnc4alBtS3ZyaUY5T051SU5Tdi1Rellxc1hIWGF6TC1Uekh3V2RyQUZZUHpQRkJaRWJzbVFPaTYySW1zT2VkZ0JDRFhKeG9fbHkxUHpFQ0E2TnAzcHhOeUIxNDFWcU9KUG14ZUo2aEdiWnp3ZVNRSzJr?oc=5",
-      "published": "2026-11-27T14:01:32+00:00",
-      "source": "Occitanie Europe",
-      "summary": "FSE+ : la commission de l’Emploi et des Affaires Sociales adopte sa position Occitanie Europe"
-    },
-    {
-      "category": "tech",
-      "topic": "TECH & IA",
-      "title": "Qui sera élue Miss France 2027 ? De ChatGPT à Claude, l’IA livre ses pronostics - TV Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbzZ0UVdyUlI1clBJU3c4NmZCaFlNSkNRVWNjUTJYSzdQbTFUb2xhb1l2VnNtNXBLTXZkRzFxMWRUV24wWTQ2a1hCSEFtZDh3TmpKdFpSM0VXVHQ3UEYwWGx3eG0yN3U4d2lnZndtbTBKOVc4VExiTW9CQXJiRVUzZFMtTkVzOHZPVGxUa0REMFF1NUQyOWhjcW4wbWF2UmFpT2hiVjhkbmtkZHJxZGd0cVpZZVYyeVdreU9tOGFlOFh0TXVPNVlqYzdKNnRPQmVKWkE?oc=5",
-      "published": "2026-11-27T14:00:04+00:00",
-      "source": "TV Magazine",
-      "summary": "Qui sera élue Miss France 2027 ? De ChatGPT à Claude, l’IA livre ses pronostics TV Magazine"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Sénégal : la justice veut agir avant les féminicides - APAnews - Agence de Presse Africaine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOGxCTGtmNG9iMVNMTExManU0V2p6Sl91cUVrNjdnMGtEN2h5T1dDRWFyZThFQU4tcmRBbE5idXpCdHY1N1RjbkZadE1nM2RtX29hS0ZmSW5QOTRwZVBQazZ3Vnh0dFhYTkZIM05xeVQyR2FWVW90a0w3dXdWNUdJbWpDcldubEFpRGlEVg?oc=5",
-      "published": "2026-11-27T13:57:37+00:00",
-      "source": "APAnews - Agence de Presse Africaine",
-      "summary": "Sénégal : la justice veut agir avant les féminicides APAnews - Agence de Presse Africaine"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Produits français en Algérie : Ahmed Attaf démonte la thèse d’un boycott politique - La Nouvelle Tribune",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVXpXYThoQm1NZjhYRVZucDBLdlhmbzNyWnVpVFFJdW1jcFJEcEVXVm1zaXNQaWxaVHd2dDFCaXlxazZKZnE3Y2dxNmM5bW9pc0h1SE92Z3JuN1pXUUFnZkVxVUdUY3dDWGZ5MHBuQXlGTGlyNzQyQjBTUHBxMzNMNDdYM1drS1YyNEY2RzF6d0ktWjF1MV9QQVhoWndRU2JzdzJId05zWGljTjlrQ3pFbEszT2VqdTc2YmUw?oc=5",
-      "published": "2026-11-27T13:56:51+00:00",
-      "source": "La Nouvelle Tribune",
-      "summary": "Produits français en Algérie : Ahmed Attaf démonte la thèse d’un boycott politique La Nouvelle Tribune"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Belfort : trois femmes interpellées pour des injections clandestines de botox - France 24",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPczRQSU1iWU5QSGswQ3o4c21sRFFTMnpBd2Zzb2dmWTNkSGpGZy1JX0hBWVlINzBDdE82bkF2cFRKU2c0M1p6VGRXcnJWZDFudDNvVUdTVWVEd29kaGVrM0tsM2M0MjlYbmJiajhmYlhMei02Z2ZkR3pOTllfZnlab2hocVZsSWZKZ3pHRUVkUHdFdGZhLWc4bXRGMXlTNmpwV2ZSTUNuT1JfS0kwV2w3WXZOdnY5QmotVFVLbGRScXFieFU0aHVrZEUtekF5Zw?oc=5",
-      "published": "2026-11-27T13:49:26+00:00",
-      "source": "France 24",
-      "summary": "Belfort : trois femmes interpellées pour des injections clandestines de botox France 24"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "\"Annonces gouvernementales largement insuffisantes\" : les syndicats appellent de nouveau à se mobiliser à Niort - lanouvellerepublique.fr",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRUx6d1lZQW1oU3BZVzN2ZmVXVDhZWUFRd2JJRU9Oakc4TUFuNnljNkNmUF80dlhISEMzMVlHUm4zbUVaM3hfQ0I5S3VMY3RhdUpFX1VqVWRwblUwLXNZZXNqMUcwVXVhTzFZOUhLRGQ4R2wzOFFhRlNocU42S01kUWlZMGRRYzV5MW1KQ1RNUlNBX1VDRDdYd0Q4eDRacFhxbFQ4R08yaHllZ3h2RXZSS0QxRTZHN3FaME1sREF3bXJwdzlBY25QbkNrU2tpVHZaSDl0VTIwQ25pNTdaVndRem9BQTZPUjR5elhBc1pVVVk4dw?oc=5",
-      "published": "2026-11-27T13:24:38+00:00",
-      "source": "lanouvellerepublique.fr",
-      "summary": "\"Annonces gouvernementales largement insuffisantes\" : les syndicats appellent de nouveau à se mobiliser à Niort lanouvellerepublique.fr"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Les négociations sur le budget français de la sécurité sociale pour 2027 sont au point mort en raison d'un désaccord sur la réforme des retraites - Business AM",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmhlSGxfeHBrZFpRRXBlbkxjbEZkSmNJZTdaUHJ2WlNkeWdkTzNzb3FxNWRQQkJhd01walRBSk1OVWl1UGpYdTJOMzJkOW8wYzJ4LU1wTW01T0lmc0lucGpDWkVqejBVa0lyeXJ6c0R0QWE4Z3BxMnhMUVQ1aXRYN01nZnJvR2ZlZUFRVVVDNHVXWjRhUXF3NEdpaWF2YUFTR3JaNFA4NU9xMmRFV1J0OHRZa0J4SnNPZTlYLXdmdUFCTTQwYlNPOExtX0tRR01SRjJhbDRDT24?oc=5",
-      "published": "2026-11-27T12:44:00+00:00",
-      "source": "Business AM",
-      "summary": "Les négociations sur le budget français de la sécurité sociale pour 2027 sont au point mort en raison d'un désaccord sur la réforme des retraites Business AM"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Vlad Voiculescu soutient l’examen de l’instrument européen anti-coercition en réponse à la politique pharmaceutique américaine - Informat.ro",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSTZsRUZaSWsyQTdnV1ByNWUzTmNiYkRPODNRbEhJc1hkWGFiMC1Ea2dGRTczNDdPTm5JbEkzV2R5VDBsQWFWcVY3UHFmczVTREhLakdKZTA2ZzZoNFN3eThBNDR2aGlnRUM4aE1SQVRjLWpMcTZGQ0I0NVNZLVphZ2ItR1pCSy1wNnJTMDQwYnNLTmxNU3djcXZ6d1h2dm1zWm5zR0R4OWd6T1VqR0ZMQTRTVklOTFJSODNSN3d6dUxlNWprTlJLQ0dTaG1acXFQYkhJUURxRlVhWERNZ2ZvZXpKR0V1S0RXUkFsM3J3?oc=5",
-      "published": "2026-11-27T12:33:52+00:00",
-      "source": "Informat.ro",
-      "summary": "Vlad Voiculescu soutient l’examen de l’instrument européen anti-coercition en réponse à la politique pharmaceutique américaine Informat.ro"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Les étudiants s'affrontent sur le terrain, mettant à l'épreuve leurs connaissances et leurs compétences diplomatiques, lors du DIP Game 2026. - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzdWN3hmaF9fS2FtMjJtVzNjLWZNc2djQXdqcmZ2TzVFbEoxc1VCNUVhTWg2Y09Wb2Vjak1xXzc1UWMxRTNEYzgxQXprT3RFRWFLOGZfV0dfelFFR3M4aTl6V0U1alFVUG1VdndfWW9SM1BNRnFwRjlDOHJlM0lBR2NjalZIZ2o2WDdMVm1kTng0Vm9GRDJjdXUtemE0QzRTbzZwNW9BTQ?oc=5",
-      "published": "2026-11-27T12:25:17+00:00",
-      "source": "Vietnam.vn",
-      "summary": "Les étudiants s'affrontent sur le terrain, mettant à l'épreuve leurs connaissances et leurs compétences diplomatiques, lors du DIP Game 2026. Vietnam.vn"
-    },
-    {
-      "category": "politique",
-      "topic": "POLITIQUE",
-      "title": "Budget de l’UE et de la PAC : pas d’accord au Conseil européen, Macron pose un « ultimatum » au 31 décembre - Réussir",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNellYbklyUUN0QTlYeEE0QUhrQklQWi1MMUkxcmRXaktielM2YldJTFZnNjRtMGtfRDVjS0JhbFZlU3VnVXJaRjU3cWNoOWtvcm1NeEsxMENDQnltX3VIRkRjNlFqRnNOV0F1QndxREFyTVVmQ2ZNUzNyamJ0Zk5YTUhGcVZVLXMza2p2T2E5cE9tYl9zMHJIb01URmN2UkZrVTVhRDBrTTVuUW85Ql9MNzVBMF8tMHQ0UmgxaWJR?oc=5",
-      "published": "2026-11-27T12:10:49+00:00",
-      "source": "Réussir",
-      "summary": "Budget de l’UE et de la PAC : pas d’accord au Conseil européen, Macron pose un « ultimatum » au 31 décembre Réussir"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "L'actualité vue par Ali Dilem 2026-11-27 - tv5monde",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjYyVmxTN1p6UHhFcnhHd1g0QjR5WTJvX2hfaWVzT1V0QUsyLWJsQkVUbWVmdmFCanZFdGs1cEtaMjZ6dGNYbnBWUVYzaDdlMnlPR09BV284bTFVZnBfbkZZQVZ5TjBFajlmS25COXJVOHV6M0J2bG5idFAyNmNFLUd4ZHJFa2dL?oc=5",
-      "published": "2026-11-27T12:00:00+00:00",
-      "source": "tv5monde",
-      "summary": "L'actualité vue par Ali Dilem 2026-11-27 tv5monde"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Seine-Saint-Denis : comment l’analyse des féminicides permet de mieux protéger - Citoyens.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcm8teDdTMnViMHQteWxWSjRnWGNoRDZwbE1xNG9ia3NtM0FuWGNSNzBXSFVkY2RXWElidWNKTHdkTi1BV2MtVDRDTEpyZXdGaF9EM3dibXI5c0JuV1hoMU1fWEs1bkFkNWYyMmdVN2VqenctYlRQUTNZckVveW01UUs3TWMwc29jNklWWEZBY0lmUFhHSVItaGp0eHFDOXZYNVN1U0JFQ2NrZFozMzJBNUJNckJMa3JN?oc=5",
-      "published": "2026-11-27T11:47:26+00:00",
-      "source": "Citoyens.com",
-      "summary": "Seine-Saint-Denis : comment l’analyse des féminicides permet de mieux protéger Citoyens.com"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "VIH : le contrôle du corps des femmes, un frein au dépistage - SeneNews",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdzFzUmJxOWltTkJ1czZSVHdrcDBsZ19EU19veG1kU3ZhTktxQW1mS2xqZUU3ZW5nMmpyWERGcERfNTVSYmt0X3FmNEZNR1JuSklQeTA5MG11OWs3NWhkTV9QOE0xR0lyNEtxbVVEUWk5V3JPUnAwLWpUOEJGWmVadXlSVkRMRG5BVlBUWjZ5eE1MakphNF9IUHhlZ3hpQWgybldrMVNqc3M?oc=5",
-      "published": "2026-11-27T10:53:35+00:00",
-      "source": "SeneNews",
-      "summary": "VIH : le contrôle du corps des femmes, un frein au dépistage SeneNews"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Lutte contre le sida : la Dr Safiatou Thiam réclame des budgets concrets au-delà des slogans - Seneweb",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNVVLNXA0cnBMcEVET1NVajRIM1BrdGgwT2xiV05yRTZ1cThTbjV5aXVhMFNlc3oxbkZRcnZEcEdnckw2UFA5ZU5TNGxZdTBOYVBXUF9xVVBvaTJuR2RXclcza09JTEItWlNxWWVORnF2M3JlVXlXN1lFSUpvQkVtNHk0R2Q2U1RST3N5U1BDcm91VFNBc0tCWFgyV2IyaHlBNXhjT2I1RUxDVVJGaFF5a2ZZdjVfRWI3elFlckE2b2owWHl5VWUwM1lUWThyUW5LRnowZEg4QkZhb3JxUnc?oc=5",
-      "published": "2026-11-27T10:32:13+00:00",
-      "source": "Seneweb",
-      "summary": "Lutte contre le sida : la Dr Safiatou Thiam réclame des budgets concrets au-delà des slogans Seneweb"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "« L’extrême-droite n’est jamais l’alliée des droits des femmes », un collectif dénonce cette réunion à La Flèche - Actu.fr",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWDlJbmZLRTNaX3kwdlc3WHh4eUlpeXRPcGdmeFUyRmN1WkZSSXFGNDRTUXBLSEJDM3g3alFQYms1Y0NBeVZUYVdtOVU1REZuSzA4WnBTMmxrOHNsX3VZZFVISTExSDZKbDJ1MkI5azJTQmlKYW9uYk96VEhMM2VmaHlWZzEzMzI2aEhzLWxJNktLR1ZHX3ZuQm82QUdQdDJiUWt2QkdGLXl2WmdJcTlCNldoSWs4TzJ5bUZPbGtYWVg2bVdzSlFQeGJWdVY5bDlXZDZYRWVqak5yWThLQ1VFdUxwMDNrRS05emd0WEV4VVczN1dJRWU3R1BzMA?oc=5",
-      "published": "2026-11-27T09:54:08+00:00",
-      "source": "Actu.fr",
-      "summary": "« L’extrême-droite n’est jamais l’alliée des droits des femmes », un collectif dénonce cette réunion à La Flèche Actu.fr"
-    },
-    {
-      "category": "feminisme",
-      "topic": "FÉMINISME",
-      "title": "Le badge « Open to Work » de LinkedIn détourné en demande d’égalité salariale - Creapills",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZUlpUk1uZ1ExRXZYLTBUdXVCcFNRRmJZNUYtbXp6eUFuMS1MTHBKYXdSdmppLWYtUjRwZkRjMnFWUURleXVTeUxXdU5oRVQwU24wNVdoWWlxeHVUVVhBT2s4cjZzWXBiTVZrWTNSNUlLQ19EYXJXMmpGLTFSR2V6SlZBbzk?oc=5",
-      "published": "2026-11-27T09:01:48+00:00",
-      "source": "Creapills",
-      "summary": "Le badge « Open to Work » de LinkedIn détourné en demande d’égalité salariale Creapills"
+      "category": "justice",
+      "topic": "JUSTICE & LOIS FRANÇAISES",
+      "title": "Devoir conjugal : quand la justice française sanctionnait le droit de dire non - Juriguide",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN3NvWjZSbDZvSEJKb2NIVzJDZG44R0l2eE0wNG16a2pZclFLQ2NpcmMzOGlMQjRxcmtQOHlDclk4UTJuZXRVU1hjMWlER3h5dHFHRFhsbmRzQkVNRGlvcHg4UkdqTWlnZXdPd2U3ajRMZ3NKR0pLZ3lueDAwcTBvTTZzWk03ZGg3SDBiMEJVMVF2bWZK?oc=5",
+      "published": "2026-11-27T05:55:00+00:00",
+      "source": "Juriguide",
+      "summary": "Devoir conjugal : quand la justice française sanctionnait le droit de dire non Juriguide"
     }
   ],
   "counts": {
     "tech": 30,
     "finance": 30,
     "politique": 30,
-    "feminisme": 30
+    "feminisme": 30,
+    "faits_divers": 30,
+    "justice": 30
   },
   "note": "Articles issus de flux RSS publics. Les résumés reprennent les extraits fournis par les sources. Consulter les articles originaux pour vérifier les informations."
 }
