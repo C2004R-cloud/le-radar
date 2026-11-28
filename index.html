@@ -112,7 +112,7 @@ footer{max-width:980px;margin:auto;padding:18px;color:var(--muted);font-size:12p
 
 <h1>LE RADAR 👑</h1>
 
-<p>Ta veille. Tes décisions. Ton avance.</p>
+<p>Ta veille. Tes décisions. Ton avancée.</p>
 
 </header>
 
@@ -128,6 +128,9 @@ footer{max-width:980px;margin:auto;padding:18px;color:var(--muted);font-size:12p
 
 <button class="tab" data-tab="feminisme">FÉMINISME</button>
 
+<button class="tab" data-tab="faits_divers">🚨 FAITS DIVERS</button>
+<button class="tab" data-tab="justice">⚖️ JUSTICE & LOIS FRANÇAISES</button>
+ 
 <button class="tab" data-tab="todo">QUEEN TO DO</button>
 
 </nav>
@@ -225,6 +228,46 @@ footer{max-width:980px;margin:auto;padding:18px;color:var(--muted);font-size:12p
 </div>
 
 <div class="feed" id="feminisme-feed"></div>
+
+</section>
+ 
+<section class="panel" id="faits_divers">
+
+<div class="intro">
+<h2>🚨 FAITS DIVERS</h2>
+<div class="muted">Enquêtes, affaires criminelles, disparitions, accidents graves, incendies et procès marquants en France.</div>
+<div class="meta" id="faits_divers-updated">Chargement…</div>
+</div>
+
+<div class="toolbar">
+<button onclick="loadFeed()">↻ Actualiser</button>
+<button onclick="setFilter('faits_divers','all')">Tout</button>
+<button onclick="setFilter('faits_divers','enquetes')">Enquêtes</button>
+<button onclick="setFilter('faits_divers','accidents')">Accidents & catastrophes</button>
+<button onclick="setFilter('faits_divers','criminalite')">Affaires criminelles</button>
+</div>
+
+<div class="feed" id="faits_divers-feed"></div>
+
+</section>
+
+<section class="panel" id="justice">
+
+<div class="intro">
+<h2>⚖️ JUSTICE & LOIS FRANÇAISES</h2>
+<div class="muted">Nouvelles lois, décrets, projets de loi, votes parlementaires, 49.3, motions de censure et grandes décisions de justice.</div>
+<div class="meta" id="justice-updated">Chargement…</div>
+</div>
+
+<div class="toolbar">
+<button onclick="loadFeed()">↻ Actualiser</button>
+<button onclick="setFilter('justice','all')">Tout</button>
+<button onclick="setFilter('justice','lois')">Lois & décrets</button>
+<button onclick="setFilter('justice','49.3')">49.3 & censure</button>
+<button onclick="setFilter('justice','justice')">Décisions de justice</button>
+</div>
+
+<div class="feed" id="justice-feed"></div>
 
 </section>
 
